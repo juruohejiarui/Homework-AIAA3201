@@ -7,7 +7,7 @@ cd "$script_dir/.."
 case "${1:-}" in
   plan|download|verify|extract)
     exec conda run --no-capture-output -n aiaa3201 \
-      python -m explore_a.download.nyu "$@"
+      python -m depth_project.data.download.nyu "$@"
     ;;
 esac
 # Keep the earlier --mode / --plan interface available for existing scripts.

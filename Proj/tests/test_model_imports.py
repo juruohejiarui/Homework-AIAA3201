@@ -28,8 +28,7 @@ def test_provenance_import_does_not_load_adapters():
 
         sys.meta_path.insert(0, RejectAdapters())
         from depth_project.models.provenance import source_signature
-        from explore_a.remote_online.sync import ensure_synchronized
-        assert callable(source_signature) and callable(ensure_synchronized)
+        assert callable(source_signature)
     """)
 
 
@@ -40,7 +39,7 @@ def test_parallel_metadata_and_adapter_imports_keep_public_api():
         from threading import Barrier
 
         names = ("depth_project.models.da2", "depth_project.models.provenance",
-                 "depth_project.models.vda", "explore_a.remote_online.sync")
+                 "depth_project.models.vda", "depth_project.models.unidepth")
         barrier = Barrier(len(names))
         def load(name):
             barrier.wait(timeout=10)

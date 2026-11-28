@@ -1,0 +1,20 @@
+{
+  "role": "UniDepthV2 two-frame metric fusion protocol",
+  "frontend": "unidepthv2",
+  "precision": "float32",
+  "input": "strict independent current/previous RGB",
+  "manifest": "outputs/part3_b_video_v2/data.json",
+  "protocol": "outputs/part3_b_video_v2/protocol.json",
+  "calibration": {
+    "nyuv2": "outputs/explore_b/video_fusion/nyuv2/scales.json",
+    "tum": "outputs/explore_b/video_fusion/tum/scales.json"
+  },
+  "weights": "checkpoints/unidepth-v2-vits14",
+  "flow_control": "farneback",
+  "sampling_mode": "shuffled_recording_batches_v1",
+  "training_config": "configs/explore_b/video_training.json",
+  "datasets": [
+    "nyuv2",
+    "tum"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "manifest": "storage/part3_b/kitti_eigen_single_image.json.gz",
+  "weights": "checkpoints/unidepth-v2-vitl14",
+  "output": "outputs/explore_b/kitti_eigen_public_vitl14",
+  "resolution_levels": {"upstream_default": null, "level9": 9},
+  "paper_table_vi": {
+    "abs_rel": 0.0373,
+    "rmse": 1.71,
+    "rmse_log": 0.061,
+    "d1": 0.989,
+    "d2": 0.998,
+    "d3": 0.999
+  }
+}

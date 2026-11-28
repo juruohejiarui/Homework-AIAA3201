@@ -1,0 +1,41 @@
+[
+  {
+    "distance": 0.0029993831315150224,
+    "bad": {
+      "group": "rgbd_dataset_freiburg1_360_validation",
+      "frame": "1305033229.127229",
+      "delta": 0.10462960228323942
+    },
+    "good": {
+      "group": "rgbd_dataset_freiburg3_long_office_household_validation",
+      "frame": "1341848220.723020",
+      "delta": -0.2922701835632324
+    }
+  },
+  {
+    "distance": 0.003909271997571709,
+    "bad": {
+      "group": "rgbd_dataset_freiburg1_360_validation",
+      "frame": "1305033206.155555",
+      "delta": 0.0810993760824203
+    },
+    "good": {
+      "group": "rgbd_dataset_freiburg3_structure_notexture_near_validation",
+      "frame": "1341836915.117718",
+      "delta": -0.2047739028930664
+    }
+  },
+  {
+    "distance": 0.0045955767675911864,
+    "bad": {
+      "group": "rgbd_dataset_freiburg3_cabinet_validation",
+      "frame": "1341841432.142275",
+      "delta": 0.10106744617223741
+    },
+    "good": {
+      "group": "rgbd_dataset_freiburg2_rpy_validation",
+      "frame": "1311867625.155036",
+      "delta": -0.08232367038726798
+    }
+  }
+]

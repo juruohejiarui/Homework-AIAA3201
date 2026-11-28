@@ -1,0 +1,695 @@
+{
+  "manifest_sha256": "2c648805cc3cbf74ef9c554c360eaae6135919e53482bc5420f2514b25202752",
+  "protocol_sha256": "5314fd4385c5615ed7dc86380a71a39a4ce805acf92fa10758502482e41bbde1",
+  "datasets": {
+    "nyuv2": {
+      "splits": {
+        "train": {
+          "groups": 196,
+          "declared_groups": 198,
+          "declared_without_pairs": [
+            "bedroom_0010",
+            "office_0000"
+          ],
+          "recordings": 226,
+          "pairs": 38503,
+          "unique_frames": 38729,
+          "rgb_paths": 38729,
+          "gt_paths": 38729
+        },
+        "dev": {
+          "groups": 49,
+          "declared_groups": 49,
+          "declared_without_pairs": [],
+          "recordings": 54,
+          "pairs": 8801,
+          "unique_frames": 8855,
+          "rgb_paths": 8855,
+          "gt_paths": 8855
+        },
+        "test": {
+          "groups": 215,
+          "declared_groups": 215,
+          "declared_without_pairs": [],
+          "recordings": 240,
+          "pairs": 42024,
+          "unique_frames": 42264,
+          "rgb_paths": 42264,
+          "gt_paths": 42264
+        }
+      },
+      "intersections": {
+        "train/dev": {
+          "groups": 0,
+          "seqs": 0,
+          "rgb": 0,
+          "gt": 0,
+          "any_rgb_or_gt_path": 0,
+          "physical_rooms": 0
+        },
+        "train/test": {
+          "groups": 0,
+          "seqs": 0,
+          "rgb": 0,
+          "gt": 0,
+          "any_rgb_or_gt_path": 0,
+          "physical_rooms": 0
+        },
+        "dev/test": {
+          "groups": 0,
+          "seqs": 0,
+          "rgb": 0,
+          "gt": 0,
+          "any_rgb_or_gt_path": 0,
+          "physical_rooms": 0
+        }
+      }
+    },
+    "tum": {
+      "splits": {
+        "train": {
+          "groups": 38,
+          "declared_groups": 38,
+          "declared_without_pairs": [],
+          "recordings": 38,
+          "pairs": 59643,
+          "unique_frames": 61792,
+          "rgb_paths": 61792,
+          "gt_paths": 59710
+        },
+        "dev": {
+          "groups": 9,
+          "declared_groups": 9,
+          "declared_without_pairs": [],
+          "recordings": 9,
+          "pairs": 17967,
+          "unique_frames": 18776,
+          "rgb_paths": 18776,
+          "gt_paths": 18005
+        },
+        "test": {
+          "groups": 33,
+          "declared_groups": 33,
+          "declared_without_pairs": [],
+          "recordings": 33,
+          "pairs": 46949,
+          "unique_frames": 48284,
+          "rgb_paths": 48284,
+          "gt_paths": 46991
+        }
+      },
+      "intersections": {
+        "train/dev": {
+          "groups": 0,
+          "seqs": 0,
+          "rgb": 0,
+          "gt": 0,
+          "any_rgb_or_gt_path": 0,
+          "rgb_timestamp_overlap": 0,
+          "depth_timestamp_overlap": 0
+        },
+        "train/test": {
+          "groups": 0,
+          "seqs": 0,
+          "rgb": 0,
+          "gt": 0,
+          "any_rgb_or_gt_path": 0,
+          "rgb_timestamp_overlap": 0,
+          "depth_timestamp_overlap": 0
+        },
+        "dev/test": {
+          "groups": 0,
+          "seqs": 0,
+          "rgb": 0,
+          "gt": 0,
+          "any_rgb_or_gt_path": 0,
+          "rgb_timestamp_overlap": 0,
+          "depth_timestamp_overlap": 0
+        }
+      },
+      "test_base_name_overlap": {
+        "train": [
+          "rgbd_dataset_freiburg1_360_validation",
+          "rgbd_dataset_freiburg1_desk2_validation",
+          "rgbd_dataset_freiburg1_desk_validation",
+          "rgbd_dataset_freiburg1_rpy_validation",
+          "rgbd_dataset_freiburg1_xyz_validation",
+          "rgbd_dataset_freiburg2_360_hemisphere_validation",
+          "rgbd_dataset_freiburg2_360_kidnap_validation",
+          "rgbd_dataset_freiburg2_desk_validation",
+          "rgbd_dataset_freiburg2_pioneer_360_validation",
+          "rgbd_dataset_freiburg2_xyz_validation",
+          "rgbd_dataset_freiburg3_large_cabinet_validation",
+          "rgbd_dataset_freiburg3_nostructure_notexture_far_validation",
+          "rgbd_dataset_freiburg3_nostructure_notexture_near_withloop_validation",
+          "rgbd_dataset_freiburg3_nostructure_texture_far_validation",
+          "rgbd_dataset_freiburg3_nostructure_texture_near_withloop_validation",
+          "rgbd_dataset_freiburg3_sitting_halfsphere_validation",
+          "rgbd_dataset_freiburg3_sitting_rpy_validation",
+          "rgbd_dataset_freiburg3_sitting_static_validation",
+          "rgbd_dataset_freiburg3_sitting_xyz_validation",
+          "rgbd_dataset_freiburg3_structure_notexture_far_validation",
+          "rgbd_dataset_freiburg3_structure_notexture_near_validation",
+          "rgbd_dataset_freiburg3_structure_texture_far_validation",
+          "rgbd_dataset_freiburg3_structure_texture_near_validation",
+          "rgbd_dataset_freiburg3_walking_halfsphere_validation",
+          "rgbd_dataset_freiburg3_walking_rpy_validation",
+          "rgbd_dataset_freiburg3_walking_static_validation"
+        ],
+        "dev": [
+          "rgbd_dataset_freiburg1_plant_validation",
+          "rgbd_dataset_freiburg1_room_validation",
+          "rgbd_dataset_freiburg2_desk_with_person_validation",
+          "rgbd_dataset_freiburg2_rpy_validation",
+          "rgbd_dataset_freiburg3_cabinet_validation",
+          "rgbd_dataset_freiburg3_long_office_household_validation",
+          "rgbd_dataset_freiburg3_walking_xyz_validation"
+        ]
+      },
+      "matching_name_recording_intervals": [
+        {
+          "test": "rgbd_dataset_freiburg3_walking_xyz_validation",
+          "ordinary": "rgbd_dataset_freiburg3_walking_xyz",
+          "ordinary_split": "dev",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341846361.788774,
+            1341846392.950023
+          ],
+          "ordinary_interval": [
+            1341846313.553992,
+            1341846342.416195
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg1_xyz_validation",
+          "ordinary": "rgbd_dataset_freiburg1_xyz",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1305033300.268264,
+            1305033337.672228
+          ],
+          "ordinary_interval": [
+            1305031102.175304,
+            1305031128.747363
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg2_desk_with_person_validation",
+          "ordinary": "rgbd_dataset_freiburg2_desk_with_person",
+          "ordinary_split": "dev",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1311870625.872721,
+            1311870761.001565
+          ],
+          "ordinary_interval": [
+            1311870427.199132,
+            1311870568.838136
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg1_room_validation",
+          "ordinary": "rgbd_dataset_freiburg1_room",
+          "ordinary_split": "dev",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1305032922.38113,
+            1305033001.189382
+          ],
+          "ordinary_interval": [
+            1305031910.765238,
+            1305031956.104901
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg2_desk_validation",
+          "ordinary": "rgbd_dataset_freiburg2_desk",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1311868911.882251,
+            1311869028.439221
+          ],
+          "ordinary_interval": [
+            1311868164.363181,
+            1311868263.185529
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_structure_texture_far_validation",
+          "ordinary": "rgbd_dataset_freiburg3_structure_texture_far",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341839262.029624,
+            1341839288.741691
+          ],
+          "ordinary_interval": [
+            1341839113.657637,
+            1341839145.329591
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg2_360_hemisphere_validation",
+          "ordinary": "rgbd_dataset_freiburg2_360_hemisphere",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1311875244.232329,
+            1311875313.078126
+          ],
+          "ordinary_interval": [
+            1311874903.322796,
+            1311874994.266585
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_sitting_xyz_validation",
+          "ordinary": "rgbd_dataset_freiburg3_sitting_xyz",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341845877.255659,
+            1341845906.4837
+          ],
+          "ordinary_interval": [
+            1341845820.751833,
+            1341845863.315718
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg2_xyz_validation",
+          "ordinary": "rgbd_dataset_freiburg2_xyz",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1311867349.329539,
+            1311867473.759261
+          ],
+          "ordinary_interval": [
+            1311867170.46229,
+            1311867292.756178
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg1_plant_validation",
+          "ordinary": "rgbd_dataset_freiburg1_plant",
+          "ordinary_split": "dev",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1305032461.61081,
+            1305032505.214837
+          ],
+          "ordinary_interval": [
+            1305032353.993165,
+            1305032391.99827
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg2_360_kidnap_validation",
+          "ordinary": "rgbd_dataset_freiburg2_360_kidnap",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1311875019.636618,
+            1311875081.211535
+          ],
+          "ordinary_interval": [
+            1311875132.418527,
+            1311875180.089529
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_sitting_rpy_validation",
+          "ordinary": "rgbd_dataset_freiburg3_sitting_rpy",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341846135.286456,
+            1341846162.097885
+          ],
+          "ordinary_interval": [
+            1341846092.023798,
+            1341846119.565854
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_nostructure_notexture_near_withloop_validation",
+          "ordinary": "rgbd_dataset_freiburg3_nostructure_notexture_near_withloop",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341840994.062601,
+            1341841031.902494
+          ],
+          "ordinary_interval": [
+            1341840942.986428,
+            1341840980.865369
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg1_rpy_validation",
+          "ordinary": "rgbd_dataset_freiburg1_rpy",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1305033247.997201,
+            1305033280.298061
+          ],
+          "ordinary_interval": [
+            1305031229.528748,
+            1305031253.598121
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_nostructure_texture_near_withloop_validation",
+          "ordinary": "rgbd_dataset_freiburg3_nostructure_texture_near_withloop",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341840197.615282,
+            1341840258.238128
+          ],
+          "ordinary_interval": [
+            1341840083.789974,
+            1341840140.362068
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg1_desk_validation",
+          "ordinary": "rgbd_dataset_freiburg1_desk",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1305033030.861473,
+            1305033068.67081
+          ],
+          "ordinary_interval": [
+            1305031453.323682,
+            1305031473.196069
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_nostructure_notexture_far_validation",
+          "ordinary": "rgbd_dataset_freiburg3_nostructure_notexture_far",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341840868.278391,
+            1341840881.318369
+          ],
+          "ordinary_interval": [
+            1341840839.193463,
+            1341840855.07438
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_long_office_household_validation",
+          "ordinary": "rgbd_dataset_freiburg3_long_office_household",
+          "ordinary_split": "dev",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341848149.066823,
+            1341848239.291204
+          ],
+          "ordinary_interval": [
+            1341847980.722988,
+            1341848067.862808
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_nostructure_texture_far_validation",
+          "ordinary": "rgbd_dataset_freiburg3_nostructure_texture_far",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341839884.410016,
+            1341839900.22612
+          ],
+          "ordinary_interval": [
+            1341839845.462023,
+            1341839861.082003
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_walking_rpy_validation",
+          "ordinary": "rgbd_dataset_freiburg3_walking_rpy",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341846700.990278,
+            1341846728.276124
+          ],
+          "ordinary_interval": [
+            1341846647.766393,
+            1341846678.439991
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_structure_texture_near_validation",
+          "ordinary": "rgbd_dataset_freiburg3_structure_texture_near",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341839397.465666,
+            1341839433.393776
+          ],
+          "ordinary_interval": [
+            1341839327.392692,
+            1341839364.385786
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_large_cabinet_validation",
+          "ordinary": "rgbd_dataset_freiburg3_large_cabinet",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341841649.718739,
+            1341841684.610751
+          ],
+          "ordinary_interval": [
+            1341841599.91869,
+            1341841634.002732
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg2_pioneer_360_validation",
+          "ordinary": "rgbd_dataset_freiburg2_pioneer_360",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1311876671.976711,
+            1311876772.723476
+          ],
+          "ordinary_interval": [
+            1311876800.398168,
+            1311876872.49228
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_structure_notexture_near_validation",
+          "ordinary": "rgbd_dataset_freiburg3_structure_notexture_near",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341836898.920537,
+            1341836937.269827
+          ],
+          "ordinary_interval": [
+            1341836644.464304,
+            1341836680.960521
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg1_360_validation",
+          "ordinary": "rgbd_dataset_freiburg1_360",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1305033200.823052,
+            1305033231.091265
+          ],
+          "ordinary_interval": [
+            1305031790.645155,
+            1305031815.817442
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg1_desk2_validation",
+          "ordinary": "rgbd_dataset_freiburg1_desk2",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1305033146.712753,
+            1305033167.950473
+          ],
+          "ordinary_interval": [
+            1305031526.671473,
+            1305031547.976482
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg2_rpy_validation",
+          "ordinary": "rgbd_dataset_freiburg2_rpy",
+          "ordinary_split": "dev",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1311867543.978189,
+            1311867659.361141
+          ],
+          "ordinary_interval": [
+            1311867718.64171,
+            1311867828.300837
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_sitting_static_validation",
+          "ordinary": "rgbd_dataset_freiburg3_sitting_static",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341845731.435859,
+            1341845756.303822
+          ],
+          "ordinary_interval": [
+            1341845688.561749,
+            1341845712.289935
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_sitting_halfsphere_validation",
+          "ordinary": "rgbd_dataset_freiburg3_sitting_halfsphere",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341846004.27378,
+            1341846037.389803
+          ],
+          "ordinary_interval": [
+            1341845948.747856,
+            1341845986.042156
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_walking_halfsphere_validation",
+          "ordinary": "rgbd_dataset_freiburg3_walking_halfsphere",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341846491.586514,
+            1341846532.81008
+          ],
+          "ordinary_interval": [
+            1341846434.710184,
+            1341846470.606133
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_walking_static_validation",
+          "ordinary": "rgbd_dataset_freiburg3_walking_static",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341846265.031918,
+            1341846292.438048
+          ],
+          "ordinary_interval": [
+            1341846226.81792,
+            1341846251.749907
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_cabinet_validation",
+          "ordinary": "rgbd_dataset_freiburg3_cabinet",
+          "ordinary_split": "dev",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341841404.122708,
+            1341841436.0946
+          ],
+          "ordinary_interval": [
+            1341841278.842669,
+            1341841317.455692
+          ]
+        },
+        {
+          "test": "rgbd_dataset_freiburg3_structure_notexture_far_validation",
+          "ordinary": "rgbd_dataset_freiburg3_structure_notexture_far",
+          "ordinary_split": "train",
+          "timestamp_ranges_overlap": false,
+          "test_interval": [
+            1341836833.937111,
+            1341836865.640533
+          ],
+          "ordinary_interval": [
+            1341836537.655662,
+            1341836565.035467
+          ]
+        }
+      ]
+    }
+  },
+  "nyu_group_mismatch": [],
+  "pair_sequence_mismatch": [],
+  "mat_mapping": {
+    "counts": {
+      "calibration": 632,
+      "static_dev": 138,
+      "static_test": 654
+    },
+    "excluded_train_ids": [
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ],
+    "actual_room_intersections": {
+      "calibration/static_dev": [],
+      "calibration/static_test": [],
+      "static_dev/static_test": []
+    },
+    "raw_room_name_differences": {
+      "calibration": {
+        "actual_extra": [
+          "nyu_office_0",
+          "nyu_office_1"
+        ],
+        "declared_only": [
+          "office_0000"
+        ]
+      },
+      "static_dev": {
+        "actual_extra": [],
+        "declared_only": []
+      },
+      "static_test": {
+        "actual_extra": [],
+        "declared_only": []
+      }
+    }
+  }
+}

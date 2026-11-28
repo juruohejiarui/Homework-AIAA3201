@@ -1,0 +1,60 @@
+{
+  "da2": {
+    "recomputed_scores_match": true,
+    "fresh_vs_reference": {
+      "execution": "fresh full-clip inference",
+      "utc": "2026-11-19T15:07:22.110279+00:00",
+      "shape": [
+        70,
+        360,
+        640
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min": 0.0,
+      "max": 3.8177082538604736,
+      "reference_exact": true,
+      "reference_mae": 0.0,
+      "reference_max_abs": 0.0,
+      "new_sha256": "57914e2989781faeba3565691afa63ebcc4b7278e8d591aa1421a5aab400faf4"
+    }
+  },
+  "vda": {
+    "recomputed_scores_match": true,
+    "fresh_vs_reference": {
+      "execution": "fresh full-clip inference",
+      "utc": "2026-11-19T15:08:43.559233+00:00",
+      "shape": [
+        70,
+        360,
+        640
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min": 0.0,
+      "max": 7.437250137329102,
+      "reference_exact": true,
+      "reference_mae": 0.0,
+      "reference_max_abs": 0.0,
+      "new_sha256": "c55914f0b869685c20e0cf789ea2a3ad889c82ee44fedf230a6ffa6c242ba7cc"
+    }
+  },
+  "video": {
+    "decoded_frames": 70,
+    "fps": 24.0,
+    "rgb_panel_max_compression_mae_255": 3.475402199074074,
+    "codec": "H.264, yuv420p, crf18",
+    "frame_ids": "0..69, no padding/resampling"
+  },
+  "coverage": {
+    "pairs_min_mean": [
+      0.8892534722222222,
+      0.917686065821256
+    ],
+    "triples_min_mean": [
+      0.7977951388888889,
+      0.8463913143382352
+    ]
+  },
+  "passed": true
+}

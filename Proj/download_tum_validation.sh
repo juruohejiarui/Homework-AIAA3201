@@ -2,4 +2,4 @@
 set -euo pipefail
 project_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 export PYTHONPATH="$project_dir/src${PYTHONPATH:+:$PYTHONPATH}"
-exec python -m explore_a.download.tum_validation "$@"
+exec python -m depth_project.data.download.tum_validation "$@"

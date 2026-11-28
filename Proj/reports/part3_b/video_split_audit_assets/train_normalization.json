@@ -1,0 +1,26 @@
+{
+  "nyuv2": {
+    "valid_training_frames": 38729,
+    "total_training_frames": 38729,
+    "checks": {
+      "2026/base": 0.0,
+      "2026/amplified": 0.0,
+      "42/base": 0.0,
+      "42/amplified": 0.0,
+      "114/base": 0.0,
+      "114/amplified": 0.0
+    }
+  },
+  "tum": {
+    "valid_training_frames": 59589,
+    "total_training_frames": 61792,
+    "checks": {
+      "2026/base": 0.0,
+      "2026/amplified": 0.0,
+      "42/base": 0.0,
+      "42/amplified": 0.0,
+      "114/base": 0.0,
+      "114/amplified": 0.0
+    }
+  }
+}

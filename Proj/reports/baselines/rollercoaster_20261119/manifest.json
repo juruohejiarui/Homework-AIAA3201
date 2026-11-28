@@ -1,0 +1,214 @@
+{
+  "outputs/baselines/rollercoaster_20261119/audit.log": {
+    "bytes": 40,
+    "sha256": "a90fec1beef04d8d4bb5bcc966e849c4327d3db3953441861292c809b5fcccc2"
+  },
+  "outputs/baselines/rollercoaster_20261119/cache_audit.json": {
+    "bytes": 2932,
+    "sha256": "611654f42d7fdd8dd09a1180364752167f5b5b04a8710ffcd1247ba9fc70e0dd"
+  },
+  "outputs/baselines/rollercoaster_20261119/comparison_da2.json": {
+    "bytes": 380,
+    "sha256": "2a092a64e759294e3a3b1e7b23778bace9667dec57eecba9a9eae375da924d1c"
+  },
+  "outputs/baselines/rollercoaster_20261119/comparison_vda.json": {
+    "bytes": 379,
+    "sha256": "76bf4f3f42b028c6cda0a06ba966b46d811143f6ec97fb2d0699f8e14f07dfa8"
+  },
+  "outputs/baselines/rollercoaster_20261119/efficiency/da2.json": {
+    "bytes": 1814,
+    "sha256": "ed751337286c93bbb6d81c3d5e1c85c261d470ec962f454e1c1e9b7b9b5d57cd"
+  },
+  "outputs/baselines/rollercoaster_20261119/efficiency/vda.json": {
+    "bytes": 1828,
+    "sha256": "075336b65b409f6728ac7eb9fbc2c40fe2d1130386e5983f25f6469411d03d19"
+  },
+  "outputs/baselines/rollercoaster_20261119/environment.json": {
+    "bytes": 2193,
+    "sha256": "fc41f51989d424da8bfa8d1e373980d7ce02636886953be48433049418a1dff3"
+  },
+  "outputs/baselines/rollercoaster_20261119/evaluate.log": {
+    "bytes": 1943,
+    "sha256": "bcfd9825f57c182032e6b223c70022d218744bf49c719a42468f2d10da31b49d"
+  },
+  "outputs/baselines/rollercoaster_20261119/infer_da2.log": {
+    "bytes": 525,
+    "sha256": "0fb8032eb8ddc980e9251a03cc2c7cb7ee3fb379e926b6260812cc386cff907d"
+  },
+  "outputs/baselines/rollercoaster_20261119/infer_vda.log": {
+    "bytes": 2122,
+    "sha256": "5f4bbbe0a9a94644701a0f8376e510f5339de01504398e901539eb09a2db544d"
+  },
+  "outputs/baselines/rollercoaster_20261119/masks.npz": {
+    "bytes": 1220377,
+    "sha256": "c856a1ae1f88332c56290baeb8a3825813f0457910d052614640d6e44f5d01d9"
+  },
+  "outputs/baselines/rollercoaster_20261119/metrics.json": {
+    "bytes": 2512,
+    "sha256": "69a93dbcfe5e2c42d46303fc9275d3890999d07b39fb7f4837e5d110e874f81a"
+  },
+  "outputs/baselines/rollercoaster_20261119/pairs.csv": {
+    "bytes": 8918,
+    "sha256": "6a3b1f4d35b7f43e976f6ed371cf811c25bbade7bfcb0664e23949e8dd4e0092"
+  },
+  "outputs/baselines/rollercoaster_20261119/rgb_flow.npz": {
+    "bytes": 237036030,
+    "sha256": "d27fbb658fdc087ffd0b0206f63936a23d2f058202c7a9529144b053d276f80b"
+  },
+  "outputs/baselines/rollercoaster_20261119/source/davis_rollercoaster.mp4": {
+    "bytes": 1809560,
+    "sha256": "7268cbecd9806a1e90a416de50dc02e50b4ae01428d5971837cf679dd0c87cb8"
+  },
+  "outputs/baselines/rollercoaster_20261119/tests.log": {
+    "bytes": 98,
+    "sha256": "89ce5277a1df44291e0a5a76ad701a436208ac37531c4ee47a23dd930e2a9e4b"
+  },
+  "outputs/baselines/rollercoaster_20261119/triples.csv": {
+    "bytes": 14490,
+    "sha256": "683b864625be858bab8a03cb57647ee69e7ccbee1d98bcd609360c5fddbb9332"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/da2/identity.json": {
+    "bytes": 5803,
+    "sha256": "f7a4370f53856133b07b34b076f09da44460d1dad8b9a2e373d6d0a6dc19b935"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/da2/predictions.npy": {
+    "bytes": 64512128,
+    "sha256": "57914e2989781faeba3565691afa63ebcc4b7278e8d591aa1421a5aab400faf4"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/da2/relative_depth.npz": {
+    "bytes": 15706456,
+    "sha256": "b546dadea64a0b795fb33acd25329d83d8bf04f2a009e3fc5d459c881917c5a2"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/da2/run.json": {
+    "bytes": 298,
+    "sha256": "00e8c2c6072c84fefa2409a3462a5e8c82c0529b07d3df130df19cb881e8e6d3"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/frames.npz": {
+    "bytes": 21634937,
+    "sha256": "bc8b1d7aeee8935e542e47c4fbf8cc3e1c28417c962c5de83d292ff6bf25f277"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/source.json": {
+    "bytes": 2436,
+    "sha256": "066779c7a17fbce6274867ab6e62eb23ed42fe8ee76ee1f27004a079f3066f04"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/vda/identity.json": {
+    "bytes": 5812,
+    "sha256": "e432641f350d27d46209b08de29ffa39e46f21ec52f19a5e0ef45e2269de0a62"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/vda/predictions.npy": {
+    "bytes": 64512128,
+    "sha256": "c55914f0b869685c20e0cf789ea2a3ad889c82ee44fedf230a6ffa6c242ba7cc"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/vda/relative_depth.npz": {
+    "bytes": 15617131,
+    "sha256": "6bf8b8af900d61720a6437b7810b2516e8c71d5abe510d7d67ca30de6cccb985"
+  },
+  "outputs/baselines/rollercoaster_20261119/video/vda/run.json": {
+    "bytes": 297,
+    "sha256": "34521d29744106576fcad1f0214f13ce077b5fff2ce3b94e9b4f0ec194a74d2f"
+  },
+  "reports/baselines/rollercoaster_20261119/README.md": {
+    "bytes": 11183,
+    "sha256": "b6cfb5a8e2e8a41e9fd514e706ebdfad82bd388fec79734fcd57f4d0569ee641"
+  },
+  "reports/baselines/rollercoaster_20261119/case_000.png": {
+    "bytes": 1786265,
+    "sha256": "ec8b2fefd62c9540fb8b7c921ef4005469be28223423626cfe58fc40d66ae814"
+  },
+  "reports/baselines/rollercoaster_20261119/case_066.png": {
+    "bytes": 1922720,
+    "sha256": "f3ba56402dd37297adb4dab830c590d15c8ae712a27c72ee03bc5e40d4229404"
+  },
+  "reports/baselines/rollercoaster_20261119/case_068.png": {
+    "bytes": 1932454,
+    "sha256": "a014e21d7704eccb7c6b0aae32e514959633772c548d37a1d9160f886765cbf4"
+  },
+  "reports/baselines/rollercoaster_20261119/cases.json": {
+    "bytes": 261,
+    "sha256": "05de1d74086164ff878712b32e64b0db354121fc02e1f067d748851a2b99b7b8"
+  },
+  "reports/baselines/rollercoaster_20261119/curves.png": {
+    "bytes": 292725,
+    "sha256": "6a03ecffa431ccbb1d3d1e1246bdcf2a99015867d26c0193c71912ab264d738e"
+  },
+  "reports/baselines/rollercoaster_20261119/metrics.json": {
+    "bytes": 2512,
+    "sha256": "69a93dbcfe5e2c42d46303fc9275d3890999d07b39fb7f4837e5d110e874f81a"
+  },
+  "reports/baselines/rollercoaster_20261119/pairs.csv": {
+    "bytes": 8918,
+    "sha256": "6a3b1f4d35b7f43e976f6ed371cf811c25bbade7bfcb0664e23949e8dd4e0092"
+  },
+  "reports/baselines/rollercoaster_20261119/records/audit.log": {
+    "bytes": 40,
+    "sha256": "a90fec1beef04d8d4bb5bcc966e849c4327d3db3953441861292c809b5fcccc2"
+  },
+  "reports/baselines/rollercoaster_20261119/records/cache_audit.json": {
+    "bytes": 2932,
+    "sha256": "611654f42d7fdd8dd09a1180364752167f5b5b04a8710ffcd1247ba9fc70e0dd"
+  },
+  "reports/baselines/rollercoaster_20261119/records/comparison_da2.json": {
+    "bytes": 380,
+    "sha256": "2a092a64e759294e3a3b1e7b23778bace9667dec57eecba9a9eae375da924d1c"
+  },
+  "reports/baselines/rollercoaster_20261119/records/comparison_vda.json": {
+    "bytes": 379,
+    "sha256": "76bf4f3f42b028c6cda0a06ba966b46d811143f6ec97fb2d0699f8e14f07dfa8"
+  },
+  "reports/baselines/rollercoaster_20261119/records/efficiency/da2.json": {
+    "bytes": 1814,
+    "sha256": "ed751337286c93bbb6d81c3d5e1c85c261d470ec962f454e1c1e9b7b9b5d57cd"
+  },
+  "reports/baselines/rollercoaster_20261119/records/efficiency/vda.json": {
+    "bytes": 1828,
+    "sha256": "075336b65b409f6728ac7eb9fbc2c40fe2d1130386e5983f25f6469411d03d19"
+  },
+  "reports/baselines/rollercoaster_20261119/records/environment.json": {
+    "bytes": 2193,
+    "sha256": "fc41f51989d424da8bfa8d1e373980d7ce02636886953be48433049418a1dff3"
+  },
+  "reports/baselines/rollercoaster_20261119/records/evaluate.log": {
+    "bytes": 1943,
+    "sha256": "bcfd9825f57c182032e6b223c70022d218744bf49c719a42468f2d10da31b49d"
+  },
+  "reports/baselines/rollercoaster_20261119/records/infer_da2.log": {
+    "bytes": 525,
+    "sha256": "0fb8032eb8ddc980e9251a03cc2c7cb7ee3fb379e926b6260812cc386cff907d"
+  },
+  "reports/baselines/rollercoaster_20261119/records/infer_vda.log": {
+    "bytes": 2122,
+    "sha256": "5f4bbbe0a9a94644701a0f8376e510f5339de01504398e901539eb09a2db544d"
+  },
+  "reports/baselines/rollercoaster_20261119/records/tests.log": {
+    "bytes": 98,
+    "sha256": "89ce5277a1df44291e0a5a76ad701a436208ac37531c4ee47a23dd930e2a9e4b"
+  },
+  "reports/baselines/rollercoaster_20261119/rgb_da2_vda.json": {
+    "bytes": 253,
+    "sha256": "2aa7268a8c39a586c7e9bbacea524bdde0d97ce6dfa9902c8c30d7cecb4dce86"
+  },
+  "reports/baselines/rollercoaster_20261119/rgb_da2_vda.mp4": {
+    "bytes": 2316488,
+    "sha256": "1df02d23dbd0dabd5dfed4ce2ef6408ec586e2a4f16933e4ce81bb8f4d4cdbb6"
+  },
+  "reports/baselines/rollercoaster_20261119/summary.csv": {
+    "bytes": 415,
+    "sha256": "42fe3a19301f1a6c3aeee1c7912e2a26ead90314830b5bc63c3c161b992da804"
+  },
+  "reports/baselines/rollercoaster_20261119/triples.csv": {
+    "bytes": 14490,
+    "sha256": "683b864625be858bab8a03cb57647ee69e7ccbee1d98bcd609360c5fddbb9332"
+  },
+  "reports/baselines/rollercoaster_20261119/verification.json": {
+    "bytes": 1459,
+    "sha256": "12d15c99bbdc4802728acc6005d855a3d94e7581833c73dd4df8a456c636fe17"
+  },
+  "reports/baselines/rollercoaster_20261119/zoom_000.png": {
+    "bytes": 842023,
+    "sha256": "7b6552fabc45792f237004d520f5d8c8a81bf7252e3ed4b2b9538dc330c131e7"
+  },
+  "reports/baselines/rollercoaster_20261119/zoom_066.png": {
+    "bytes": 1033440,
+    "sha256": "149510ad4ba67ca5299ca3c06d09c455f4b9f05b5dcd0a41eb786933701819a5"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "source_official_sha256": "7268cbecd9806a1e90a416de50dc02e50b4ae01428d5971837cf679dd0c87cb8",
+  "decoded_rgb_exact": true,
+  "frame_ids_exact": true,
+  "reference_identity_current_file_checks": {
+    "da2": {
+      "src/depth_project/course/__init__.py": true,
+      "src/depth_project/course/__main__.py": true,
+      "src/depth_project/course/common.py": true,
+      "src/depth_project/course/delivery.py": true,
+      "src/depth_project/course/efficiency.py": true,
+      "src/depth_project/course/experiments.py": true,
+      "src/depth_project/models/__init__.py": false,
+      "src/depth_project/models/api.py": true,
+      "src/depth_project/models/attention.py": true,
+      "src/depth_project/models/da2.py": true,
+      "src/depth_project/models/provenance.py": false,
+      "src/depth_project/models/serialization.py": true,
+      "src/depth_project/models/unidepth.py": true,
+      "src/depth_project/models/vda.py": true,
+      "src/depth_project/models/video_stream.py": true,
+      "src/depth_project/stereo/__init__.py": true,
+      "src/depth_project/stereo/__main__.py": true,
+      "src/depth_project/stereo/geometry.py": true,
+      "src/depth_project/stereo/matching.py": true,
+      "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/checkpoints/depth_anything_v2_vits.pth": true,
+      "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/course_part1_part2/source/davis_rollercoaster.mp4": true
+    },
+    "vda": {
+      "src/depth_project/course/__init__.py": true,
+      "src/depth_project/course/__main__.py": true,
+      "src/depth_project/course/common.py": true,
+      "src/depth_project/course/delivery.py": true,
+      "src/depth_project/course/efficiency.py": true,
+      "src/depth_project/course/experiments.py": true,
+      "src/depth_project/models/__init__.py": false,
+      "src/depth_project/models/api.py": true,
+      "src/depth_project/models/attention.py": true,
+      "src/depth_project/models/da2.py": true,
+      "src/depth_project/models/provenance.py": false,
+      "src/depth_project/models/serialization.py": true,
+      "src/depth_project/models/unidepth.py": true,
+      "src/depth_project/models/vda.py": true,
+      "src/depth_project/models/video_stream.py": true,
+      "src/depth_project/stereo/__init__.py": true,
+      "src/depth_project/stereo/__main__.py": true,
+      "src/depth_project/stereo/geometry.py": true,
+      "src/depth_project/stereo/matching.py": true,
+      "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/checkpoints/video_depth_anything_vits.pth": true,
+      "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/course_part1_part2/source/davis_rollercoaster.mp4": true
+    }
+  },
+  "reference_prediction_hashes": {
+    "da2": "57914e2989781faeba3565691afa63ebcc4b7278e8d591aa1421a5aab400faf4",
+    "vda": "c55914f0b869685c20e0cf789ea2a3ad889c82ee44fedf230a6ffa6c242ba7cc"
+  },
+  "historical_report_video_hash_matches": true
+}

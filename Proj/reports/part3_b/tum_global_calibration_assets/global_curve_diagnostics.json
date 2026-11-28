@@ -1,0 +1,50 @@
+{
+  "train": {
+    "diagnostic_frame_weighted_opt_scale": 0.8889943361282349,
+    "diagnostic_frame_weighted_opt_abs_rel": 0.2896178347188957,
+    "diagnostic_group_weighted_opt_scale": 0.8863504563423585,
+    "diagnostic_group_weighted_opt_abs_rel": 0.29940662939382745,
+    "group_weighted_anchor_abs_rel": 0.2994166596937356,
+    "group_weighted_refit_abs_rel": 0.29940662939382745,
+    "normalized_feature_clip_fraction": [
+      0.004312876537616003,
+      0.00030206917384080956,
+      0.0,
+      0.0001845978284582725,
+      0.029200020137944923,
+      0.0
+    ]
+  },
+  "dev": {
+    "diagnostic_frame_weighted_opt_scale": 0.8309581952842285,
+    "diagnostic_frame_weighted_opt_abs_rel": 0.40366380308273436,
+    "diagnostic_group_weighted_opt_scale": 0.8081766692074862,
+    "diagnostic_group_weighted_opt_abs_rel": 0.4066380548230865,
+    "group_weighted_anchor_abs_rel": 0.41433984844065086,
+    "group_weighted_refit_abs_rel": 0.4138119656951253,
+    "normalized_feature_clip_fraction": [
+      0.0,
+      0.0006664815329075256,
+      0.0,
+      0.0,
+      0.0004998611496806443,
+      0.0
+    ]
+  },
+  "test": {
+    "diagnostic_frame_weighted_opt_scale": 0.9510838621643966,
+    "diagnostic_frame_weighted_opt_abs_rel": 0.23661364676056143,
+    "diagnostic_group_weighted_opt_scale": 0.9454352047031532,
+    "diagnostic_group_weighted_opt_abs_rel": 0.24422876733946491,
+    "group_weighted_anchor_abs_rel": 0.2514966405787025,
+    "group_weighted_refit_abs_rel": 0.2521942504943795,
+    "normalized_feature_clip_fraction": [
+      0.0026065591282982588,
+      0.00014955667129580173,
+      0.0,
+      0.0,
+      0.027625253712210234,
+      0.0
+    ]
+  }
+}

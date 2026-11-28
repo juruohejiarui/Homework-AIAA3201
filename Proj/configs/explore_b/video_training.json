@@ -1,0 +1,27 @@
+{
+  "lr": 0.0001,
+  "gate_lr": 0.0003,
+  "gate_epochs": 10,
+  "residual_lr": 0.0001,
+  "residual_optimization": {
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "factor": 0.5,
+    "scheduler_patience": 0,
+    "min_delta": 0.0002,
+    "min_lr": 0.00001,
+    "early_stop_patience": 3
+  },
+  "precision": "float32",
+  "tf32": false,
+  "microbatch": 8,
+  "grad_accum": 2,
+  "fusion_epochs": 5,
+  "validate_every": 1000,
+  "save_every": 1000,
+  "eval_batch_size": 8,
+  "prefetch": 4,
+  "depth_limits": [0.1, 10.0],
+  "seeds": [2026, 42, 114],
+  "dgx": "Dgx-e"
+}

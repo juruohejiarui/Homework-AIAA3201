@@ -1,0 +1,8 @@
+{
+  "mat": "data/nyuv2/nyu_depth_v2_labeled.mat",
+  "split": "data/nyuv2/splits.mat",
+  "weights": "checkpoints/unidepth-v2-vits14",
+  "output": "outputs/explore_b/nyu_mat_20261118",
+  "seed": 2026,
+  "validation_fraction": 0.2
+}

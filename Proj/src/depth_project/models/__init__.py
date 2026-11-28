@@ -20,6 +20,9 @@ def adapter_type(name):
     if name == "vda":
         from depth_project.models.vda import VideoDepthAdapter
         return VideoDepthAdapter
+    if name == "depthpro":
+        from depth_project.models.depthpro import DepthProAdapter
+        return DepthProAdapter
     if name == "unidepthv2":
         from depth_project.models.unidepth import UniDepthAdapter
         return UniDepthAdapter
@@ -46,6 +49,8 @@ def load_model(name, weights, fp32=True, input_size=518, backend="upstream", met
     if name == "unidepthv2":
         from depth_project.models.unidepth import UniDepthAdapter
         return UniDepthAdapter(weights, fp32)
+    if name == "depthpro":
+        return adapter_type(name)(weights, fp32)
     if name == "vda":
         return adapter_type(name)(weights, fp32, input_size, backend, metric)
     raise ValueError(f"Unknown model: {name}")

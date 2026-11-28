@@ -1,0 +1,8 @@
+{
+  "manifest": "storage/part3_b/kitti_eigen_single_image.json.gz",
+  "weights": "checkpoints/unidepth-v2-vitl14",
+  "output": "outputs/explore_b/kitti_eigen_calibration_vitl14_stride5_20261118",
+  "resolution_level": 9,
+  "frame_stride": 5,
+  "batch_size": 4
+}

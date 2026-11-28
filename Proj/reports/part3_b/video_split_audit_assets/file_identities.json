@@ -1,0 +1,14 @@
+{
+  "referenced_paths": 343406,
+  "distinct_file_inodes": 343406,
+  "cross_split_same_inode": [],
+  "missing": [],
+  "paths_per_split": {
+    "nyuv2/train": 38729,
+    "nyuv2/dev": 8855,
+    "tum/test": 95275,
+    "tum/train": 121502,
+    "tum/dev": 36781,
+    "nyuv2/test": 42264
+  }
+}

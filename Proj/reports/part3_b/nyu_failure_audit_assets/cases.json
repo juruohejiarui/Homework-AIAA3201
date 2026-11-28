@@ -1,0 +1,1641 @@
+[
+  {
+    "id": "9",
+    "group": "office_0005",
+    "reasons": [
+      "still_worse_amplified:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.05831243060942241,
+      "fixed": 0.07222999882783693,
+      "latent_bi": 0.05831243060942241,
+      "latent_multi": 0.07858406297234558,
+      "latent_margin": 0.07858406297234558,
+      "spatial": 0.05268364634895022
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9745403916303301
+    },
+    "sensor_valid_fraction": 0.9662097585513079,
+    "gt_median_m": 1.7321965098381042,
+    "raw_median_ratio": 1.0354620079212948,
+    "semantic_classes": []
+  },
+  {
+    "id": "14",
+    "group": "office_0007",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.23198702170321758,
+      "fixed": 0.13114420559371337,
+      "latent_bi": 0.13427625007959348,
+      "latent_multi": 0.13427625007959348,
+      "latent_margin": 0.13427625007959348,
+      "spatial": 0.15864112469261
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9403520737739482
+    },
+    "sensor_valid_fraction": 0.4835513078470825,
+    "gt_median_m": 2.774634838104248,
+    "raw_median_ratio": 1.2105712190059605,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "35",
+    "group": "office_0014",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.08225309072123077,
+      "fixed": 0.11423368979182333,
+      "latent_bi": 0.11222088373123003,
+      "latent_multi": 0.11222088373123003,
+      "latent_margin": 0.11222088373123003,
+      "spatial": 0.09554698219951696
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9443561772208119
+    },
+    "sensor_valid_fraction": 0.7598633467471496,
+    "gt_median_m": 5.068642616271973,
+    "raw_median_ratio": 1.0041037977330665,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "46",
+    "group": "bathroom_0003",
+    "reasons": [
+      "introduced:router/latent_multi_margin",
+      "all_latent_new_harm"
+    ],
+    "scores": {
+      "raw": 0.16663027336723973,
+      "fixed": 0.09273782669841085,
+      "latent_bi": 0.16663027336723973,
+      "latent_multi": 0.2079283613041416,
+      "latent_margin": 0.2079283613041416,
+      "spatial": 0.11050347753973461
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9406113920301505
+    },
+    "sensor_valid_fraction": 0.7625754527162978,
+    "gt_median_m": 1.1779946684837341,
+    "raw_median_ratio": 1.1556052131935797,
+    "semantic_classes": [
+      "mirror"
+    ]
+  },
+  {
+    "id": "47",
+    "group": "bathroom_0004",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.1942275184951179,
+      "fixed": 0.1493973666224439,
+      "latent_bi": 0.15072790963617533,
+      "latent_multi": 0.15072790963617533,
+      "latent_margin": 0.15072790963617533,
+      "spatial": 0.158330153303534
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9392434266341524
+    },
+    "sensor_valid_fraction": 0.9346118376928236,
+    "gt_median_m": 1.6031739711761475,
+    "raw_median_ratio": 1.1541622874637176,
+    "semantic_classes": [
+      "mirror"
+    ]
+  },
+  {
+    "id": "88",
+    "group": "bookstore_0001",
+    "reasons": [
+      "top8_raw_error"
+    ],
+    "scores": {
+      "raw": 0.45754021100446973,
+      "fixed": 0.3838571255464335,
+      "latent_bi": 0.38608988565934826,
+      "latent_multi": 0.39938707397336215,
+      "latent_margin": 0.38608988565934826,
+      "spatial": 0.4365684458196605
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9357704143021844,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9756464999315692
+    },
+    "sensor_valid_fraction": 0.6732142857142858,
+    "gt_median_m": 1.6220101118087769,
+    "raw_median_ratio": 1.4923848913728877,
+    "semantic_classes": []
+  },
+  {
+    "id": "90",
+    "group": "bookstore_0001",
+    "reasons": [
+      "top8_raw_error"
+    ],
+    "scores": {
+      "raw": 0.3571402700746694,
+      "fixed": 0.27389024986045934,
+      "latent_bi": 0.2764405493615559,
+      "latent_multi": 0.2764405493615559,
+      "latent_margin": 0.2764405493615559,
+      "spatial": 0.3304820662507393
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9708720286572284
+    },
+    "sensor_valid_fraction": 0.6829015761234071,
+    "gt_median_m": 3.0608783960342407,
+    "raw_median_ratio": 1.2616536359224306,
+    "semantic_classes": []
+  },
+  {
+    "id": "168",
+    "group": "living_room_0013",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.20385881149442878,
+      "fixed": 0.10513614650423722,
+      "latent_bi": 0.10822531115874291,
+      "latent_multi": 0.10822531115874291,
+      "latent_margin": 0.10822531115874291,
+      "spatial": 0.1290169774216764
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9378204942335892
+    },
+    "sensor_valid_fraction": 0.9629359490274984,
+    "gt_median_m": 1.5426721572875977,
+    "raw_median_ratio": 1.1975065985499707,
+    "semantic_classes": [
+      "glass_objects"
+    ]
+  },
+  {
+    "id": "183",
+    "group": "bedroom_0006",
+    "reasons": [
+      "kept_neutral:router/latent_bi",
+      "kept_neutral:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.2165123612265631,
+      "fixed": 0.1168714086280601,
+      "latent_bi": 0.2165123612265631,
+      "latent_multi": 0.2165123612265631,
+      "latent_margin": 0.2165123612265631,
+      "spatial": 0.15485806071767827
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0,
+      "latent_margin": 1.0,
+      "spatial": 0.9500797010359383
+    },
+    "sensor_valid_fraction": 0.9959926224010731,
+    "gt_median_m": 2.0139893293380737,
+    "raw_median_ratio": 1.1897268324851247,
+    "semantic_classes": []
+  },
+  {
+    "id": "186",
+    "group": "bedroom_0006",
+    "reasons": [
+      "top8_raw_error"
+    ],
+    "scores": {
+      "raw": 0.3734511433311416,
+      "fixed": 0.27435732704001775,
+      "latent_bi": 0.2774443455472479,
+      "latent_multi": 0.2774443455472479,
+      "latent_margin": 0.2774443455472479,
+      "spatial": 0.29845242768661323
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9385586168360495
+    },
+    "sensor_valid_fraction": 0.8153755868544601,
+    "gt_median_m": 2.1752333641052246,
+    "raw_median_ratio": 1.3781207116976857,
+    "semantic_classes": [
+      "mirror"
+    ]
+  },
+  {
+    "id": "189",
+    "group": "bedroom_0007",
+    "reasons": [
+      "kept_improved_strict:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.294120686157891,
+      "fixed": 0.18841511778486053,
+      "latent_bi": 0.1917209289863872,
+      "latent_multi": 0.21132133878675197,
+      "latent_margin": 0.21132133878675197,
+      "spatial": 0.2222819722747065
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9357704143021844,
+      "latent_margin": 0.9357704143021844,
+      "spatial": 0.9445586364046689
+    },
+    "sensor_valid_fraction": 0.9665744466800805,
+    "gt_median_m": 1.9903685450553894,
+    "raw_median_ratio": 1.2080136027311286,
+    "semantic_classes": []
+  },
+  {
+    "id": "194",
+    "group": "kitchen_0002",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.056369594505363003,
+      "fixed": 0.04841903472180669,
+      "latent_bi": 0.047491444142440845,
+      "latent_multi": 0.042820132678815646,
+      "latent_margin": 0.042820132678815646,
+      "spatial": 0.03962915715384731
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9357704143021844,
+      "latent_margin": 0.9357704143021844,
+      "spatial": 0.9393578528320193
+    },
+    "sensor_valid_fraction": 0.9635521462105969,
+    "gt_median_m": 1.5306105017662048,
+    "raw_median_ratio": 1.0386198773164723,
+    "semantic_classes": [
+      "glass_objects"
+    ]
+  },
+  {
+    "id": "264",
+    "group": "living_room_0021",
+    "reasons": [
+      "top8_raw_error"
+    ],
+    "scores": {
+      "raw": 0.37910772923981545,
+      "fixed": 0.2660517597797259,
+      "latent_bi": 0.26958789791156573,
+      "latent_multi": 0.26958789791156573,
+      "latent_margin": 0.26958789791156573,
+      "spatial": 0.297047233545783
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9402160551913687
+    },
+    "sensor_valid_fraction": 0.9518276324614353,
+    "gt_median_m": 2.7124767303466797,
+    "raw_median_ratio": 1.2991863464714095,
+    "semantic_classes": []
+  },
+  {
+    "id": "279",
+    "group": "study_room_0006",
+    "reasons": [
+      "top8_raw_error"
+    ],
+    "scores": {
+      "raw": 0.38336885744243776,
+      "fixed": 0.29056710957030074,
+      "latent_bi": 0.29344520951470826,
+      "latent_multi": 0.29344520951470826,
+      "latent_margin": 0.29344520951470826,
+      "spatial": 0.3254772804873908
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9458491862600592
+    },
+    "sensor_valid_fraction": 0.7454896042924212,
+    "gt_median_m": 4.329491853713989,
+    "raw_median_ratio": 1.3946781773306096,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "300",
+    "group": "classroom_0008",
+    "reasons": [
+      "raw_high_improved_but_high_residual:router/latent_bi"
+    ],
+    "scores": {
+      "raw": 0.2698522911600701,
+      "fixed": 0.16801535649798288,
+      "latent_bi": 0.17116735042485892,
+      "latent_multi": 0.17116735042485892,
+      "latent_margin": 0.17116735042485892,
+      "spatial": 0.199171834254804
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.943358767310292
+    },
+    "sensor_valid_fraction": 0.9010647216633132,
+    "gt_median_m": 4.2328996658325195,
+    "raw_median_ratio": 1.261730663007664,
+    "semantic_classes": []
+  },
+  {
+    "id": "311",
+    "group": "classroom_0014",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.1391010451437797,
+      "fixed": 0.06030548245336824,
+      "latent_bi": 0.1391010451437797,
+      "latent_multi": 0.0759623029220531,
+      "latent_margin": 0.0759623029220531,
+      "spatial": 0.1094682525865749
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 0.9357704143021844,
+      "latent_margin": 0.9357704143021844,
+      "spatial": 0.9698805063236701
+    },
+    "sensor_valid_fraction": 0.9096118376928236,
+    "gt_median_m": 2.9044238328933716,
+    "raw_median_ratio": 1.1335104246240946,
+    "semantic_classes": [
+      "glass_pane"
+    ]
+  },
+  {
+    "id": "312",
+    "group": "classroom_0015",
+    "reasons": [
+      "rescued_to_raw:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.025865773767113936,
+      "fixed": 0.08309574959425885,
+      "latent_bi": 0.025865773767113936,
+      "latent_multi": 0.025865773767113936,
+      "latent_margin": 0.025865773767113936,
+      "spatial": 0.0497128034758181
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0,
+      "latent_margin": 1.0,
+      "spatial": 0.9524869287383622
+    },
+    "sensor_valid_fraction": 0.918075117370892,
+    "gt_median_m": 3.9973682165145874,
+    "raw_median_ratio": 1.0041726000336437,
+    "semantic_classes": []
+  },
+  {
+    "id": "315",
+    "group": "classroom_0017",
+    "reasons": [
+      "initially_good_calibrated_worse:router/latent_bi"
+    ],
+    "scores": {
+      "raw": 0.039360896973856266,
+      "fixed": 0.07664737450691506,
+      "latent_bi": 0.07411254884590297,
+      "latent_multi": 0.07411254884590297,
+      "latent_margin": 0.07411254884590297,
+      "spatial": 0.04287265919825995
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.960396281718748
+    },
+    "sensor_valid_fraction": 0.9579309188464118,
+    "gt_median_m": 3.122558355331421,
+    "raw_median_ratio": 1.0212128516344046,
+    "semantic_classes": []
+  },
+  {
+    "id": "325",
+    "group": "classroom_0023",
+    "reasons": [
+      "raw_high_improved_but_high_residual:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.2612388515749638,
+      "fixed": 0.15797790721665966,
+      "latent_bi": 0.16120478691801446,
+      "latent_multi": 0.16120478691801446,
+      "latent_margin": 0.16120478691801446,
+      "spatial": 0.20146804329669385
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9525211100752005
+    },
+    "sensor_valid_fraction": 0.9874455063715627,
+    "gt_median_m": 2.44198739528656,
+    "raw_median_ratio": 1.2609829071121268,
+    "semantic_classes": []
+  },
+  {
+    "id": "327",
+    "group": "classroom_0023",
+    "reasons": [
+      "introduced:router/latent_multi_margin",
+      "all_latent_new_harm"
+    ],
+    "scores": {
+      "raw": 0.15450192696357135,
+      "fixed": 0.1276885287966869,
+      "latent_bi": 0.15450192696357135,
+      "latent_multi": 0.1914871782427569,
+      "latent_margin": 0.1914871782427569,
+      "spatial": 0.13991580050589272
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9579750068556528
+    },
+    "sensor_valid_fraction": 0.7712357478202548,
+    "gt_median_m": 3.43655788898468,
+    "raw_median_ratio": 1.0653308184963253,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "329",
+    "group": "classroom_0024",
+    "reasons": [
+      "kept_improved_strict:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.2662863724614337,
+      "fixed": 0.16458917065974063,
+      "latent_bi": 0.16771770957609825,
+      "latent_multi": 0.18634803711279643,
+      "latent_margin": 0.18634803711279643,
+      "spatial": 0.2356690836257506
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9357704143021844,
+      "latent_margin": 0.9357704143021844,
+      "spatial": 0.9755407410496609
+    },
+    "sensor_valid_fraction": 0.7863975519785379,
+    "gt_median_m": 2.136871576309204,
+    "raw_median_ratio": 1.2558292501519193,
+    "semantic_classes": []
+  },
+  {
+    "id": "335",
+    "group": "computer_lab_0001",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.09289197765635523,
+      "fixed": 0.13450221117348102,
+      "latent_bi": 0.09289197765635523,
+      "latent_multi": 0.09289197765635523,
+      "latent_margin": 0.09289197765635523,
+      "spatial": 0.10875946542374816
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0,
+      "latent_margin": 1.0,
+      "spatial": 0.961979163250443
+    },
+    "sensor_valid_fraction": 0.81030348759222,
+    "gt_median_m": 4.1744704246521,
+    "raw_median_ratio": 0.9486689393213026,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "352",
+    "group": "foyer_0001",
+    "reasons": [
+      "introduced:router/latent_multi_margin",
+      "all_latent_new_harm"
+    ],
+    "scores": {
+      "raw": 0.0826064719806834,
+      "fixed": 0.03790690542708972,
+      "latent_bi": 0.0826064719806834,
+      "latent_multi": 0.11713973726703134,
+      "latent_margin": 0.11713973726703134,
+      "spatial": 0.06697021058740239
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9761397144113634
+    },
+    "sensor_valid_fraction": 0.8030181086519115,
+    "gt_median_m": 3.3240545988082886,
+    "raw_median_ratio": 1.0856958434228283,
+    "semantic_classes": []
+  },
+  {
+    "id": "414",
+    "group": "office_kitchen_0002",
+    "reasons": [
+      "rescued_strict:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.044281302785868455,
+      "fixed": 0.08814346020777374,
+      "latent_bi": 0.044281302785868455,
+      "latent_multi": 0.044281302785868455,
+      "latent_margin": 0.044281302785868455,
+      "spatial": 0.042663770908474646
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0,
+      "latent_margin": 1.0,
+      "spatial": 0.9744865239424417
+    },
+    "sensor_valid_fraction": 0.924958081824279,
+    "gt_median_m": 2.8718279600143433,
+    "raw_median_ratio": 1.0116993114305113,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "431",
+    "group": "playroom_0005",
+    "reasons": [
+      "still_worse_reduced:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.07460047638747169,
+      "fixed": 0.12073382324272794,
+      "latent_bi": 0.11828723396034237,
+      "latent_multi": 0.11828723396034237,
+      "latent_margin": 0.11828723396034237,
+      "spatial": 0.09293146677331213
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9483066595307091
+    },
+    "sensor_valid_fraction": 0.7239227028839705,
+    "gt_median_m": 3.2392953634262085,
+    "raw_median_ratio": 1.0045835803968441,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "469",
+    "group": "study_0001",
+    "reasons": [
+      "kept_improved_strict:router/latent_bi",
+      "raw_high_improved_but_high_residual:router/latent_bi",
+      "raw_high_improved_but_high_residual:router/latent_multi_margin",
+      "raw_high_improved_but_high_residual:router/unet_soft_ensemble",
+      "top8_raw_error"
+    ],
+    "scores": {
+      "raw": 0.6745194141029675,
+      "fixed": 0.5473240494188429,
+      "latent_bi": 0.5512969428959025,
+      "latent_multi": 0.5512969428959025,
+      "latent_margin": 0.5512969428959025,
+      "spatial": 0.5796312229256301
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9388601120837864
+    },
+    "sensor_valid_fraction": 0.9136150234741784,
+    "gt_median_m": 2.7731748819351196,
+    "raw_median_ratio": 1.44974143897449,
+    "semantic_classes": []
+  },
+  {
+    "id": "517",
+    "group": "bedroom_0133",
+    "reasons": [
+      "top8_raw_error"
+    ],
+    "scores": {
+      "raw": 0.41392448703541823,
+      "fixed": 0.3327010999486151,
+      "latent_bi": 0.33427011039582244,
+      "latent_multi": 0.33427011039582244,
+      "latent_margin": 0.33427011039582244,
+      "spatial": 0.3441084347159051
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9392491541670461
+    },
+    "sensor_valid_fraction": 0.9509934607645876,
+    "gt_median_m": 2.242831826210022,
+    "raw_median_ratio": 1.111688486793834,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "537",
+    "group": "bedroom_0139",
+    "reasons": [
+      "kept_improved_strict:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.05822193568305849,
+      "fixed": 0.0517353297472068,
+      "latent_bi": 0.05040593955873512,
+      "latent_multi": 0.05040593955873512,
+      "latent_margin": 0.05040593955873512,
+      "spatial": 0.031191231781102707
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9487980937255015
+    },
+    "sensor_valid_fraction": 0.8868670355466131,
+    "gt_median_m": 2.2303922176361084,
+    "raw_median_ratio": 1.0386579938930751,
+    "semantic_classes": []
+  },
+  {
+    "id": "555",
+    "group": "home_office_0014",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.040404719550931965,
+      "fixed": 0.062210568711381566,
+      "latent_bi": 0.06024780025795976,
+      "latent_multi": 0.06024780025795976,
+      "latent_margin": 0.06024780025795976,
+      "spatial": 0.03902834472885775
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9463742176473486
+    },
+    "sensor_valid_fraction": 0.8897132796780685,
+    "gt_median_m": 2.6600284576416016,
+    "raw_median_ratio": 1.0229465818098742,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "580",
+    "group": "living_room_0081",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.143644822158988,
+      "fixed": 0.058589943480640005,
+      "latent_bi": 0.060421508515179904,
+      "latent_multi": 0.060421508515179904,
+      "latent_margin": 0.060421508515179904,
+      "spatial": 0.07643132618962786
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9405749216352617
+    },
+    "sensor_valid_fraction": 0.8352531857813548,
+    "gt_median_m": 3.215620756149292,
+    "raw_median_ratio": 1.131971560510149,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "686",
+    "group": "bathroom_0025",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.17188877862055543,
+      "fixed": 0.2394105446745903,
+      "latent_bi": 0.17188877862055543,
+      "latent_multi": 0.13601536957868232,
+      "latent_margin": 0.13601536957868232,
+      "spatial": 0.21898269024560876
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9427615687404334
+    },
+    "sensor_valid_fraction": 0.9426475519785379,
+    "gt_median_m": 2.7963011264801025,
+    "raw_median_ratio": 0.8407496999123618,
+    "semantic_classes": [
+      "window",
+      "mirror"
+    ]
+  },
+  {
+    "id": "709",
+    "group": "bathroom_0037",
+    "reasons": [
+      "still_worse_amplified:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.06298121855194151,
+      "fixed": 0.06951446353956746,
+      "latent_bi": 0.06298121855194151,
+      "latent_multi": 0.09061403802363527,
+      "latent_margin": 0.09061403802363527,
+      "spatial": 0.06409829443674236
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9550453646518681
+    },
+    "sensor_valid_fraction": 0.8239646210596915,
+    "gt_median_m": 1.8864404559135437,
+    "raw_median_ratio": 1.0375268644865172,
+    "semantic_classes": []
+  },
+  {
+    "id": "731",
+    "group": "bathroom_0046",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.33964161590361724,
+      "fixed": 0.2873639781156375,
+      "latent_bi": 0.28892775919127517,
+      "latent_multi": 0.28892775919127517,
+      "latent_margin": 0.28892775919127517,
+      "spatial": 0.31206629645166606
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9568162335178249
+    },
+    "sensor_valid_fraction": 0.9000670690811536,
+    "gt_median_m": 1.9545754790306091,
+    "raw_median_ratio": 1.2120537421132038,
+    "semantic_classes": [
+      "mirror"
+    ]
+  },
+  {
+    "id": "734",
+    "group": "bathroom_0047",
+    "reasons": [
+      "still_worse_reduced:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.05774145116314395,
+      "fixed": 0.12196789100074609,
+      "latent_bi": 0.05774145116314395,
+      "latent_multi": 0.06774133267172179,
+      "latent_margin": 0.06774133267172179,
+      "spatial": 0.09914317559102535
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9430057698081643
+    },
+    "sensor_valid_fraction": 0.7234490274983233,
+    "gt_median_m": 1.0699306726455688,
+    "raw_median_ratio": 0.9916781503741213,
+    "semantic_classes": [
+      "mirror"
+    ]
+  },
+  {
+    "id": "762",
+    "group": "kitchen_0022",
+    "reasons": [
+      "still_worse_reduced:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.07766338529180285,
+      "fixed": 0.15237769290674905,
+      "latent_bi": 0.15002079747331099,
+      "latent_multi": 0.1360805861102409,
+      "latent_margin": 0.1360805861102409,
+      "spatial": 0.12532862157734237
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9357704143021844,
+      "latent_margin": 0.9357704143021844,
+      "spatial": 0.947927331302474
+    },
+    "sensor_valid_fraction": 0.6921696847753186,
+    "gt_median_m": 2.5879193544387817,
+    "raw_median_ratio": 0.9428825392108033,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "772",
+    "group": "kitchen_0024",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.1155872782825703,
+      "fixed": 0.14629577617676007,
+      "latent_bi": 0.14485784432747956,
+      "latent_multi": 0.14485784432747956,
+      "latent_margin": 0.14485784432747956,
+      "spatial": 0.1379962563134807
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9506672163912641
+    },
+    "sensor_valid_fraction": 0.6633970489604293,
+    "gt_median_m": 2.423081874847412,
+    "raw_median_ratio": 0.9636081316449223,
+    "semantic_classes": [
+      "window",
+      "glass_objects"
+    ]
+  },
+  {
+    "id": "777",
+    "group": "kitchen_0025",
+    "reasons": [
+      "still_worse_reduced:router/latent_bi"
+    ],
+    "scores": {
+      "raw": 0.03965535559141961,
+      "fixed": 0.04799132956912624,
+      "latent_bi": 0.0453642050589544,
+      "latent_multi": 0.030136011048460684,
+      "latent_margin": 0.030136011048460684,
+      "spatial": 0.023883936097286784
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9357704143021844,
+      "latent_margin": 0.9357704143021844,
+      "spatial": 0.9432790136431558
+    },
+    "sensor_valid_fraction": 0.9113388665325285,
+    "gt_median_m": 2.5329909324645996,
+    "raw_median_ratio": 1.0388218596890604,
+    "semantic_classes": []
+  },
+  {
+    "id": "782",
+    "group": "kitchen_0026",
+    "reasons": [
+      "kept_neutral:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.06944309913980466,
+      "fixed": 0.03905292913926385,
+      "latent_bi": 0.06944309913980466,
+      "latent_multi": 0.06944309913980466,
+      "latent_margin": 0.06944309913980466,
+      "spatial": 0.03219744848022954
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0,
+      "latent_margin": 1.0,
+      "spatial": 0.954004232740005
+    },
+    "sensor_valid_fraction": 0.9260772971160295,
+    "gt_median_m": 3.73030686378479,
+    "raw_median_ratio": 1.0617424107258742,
+    "semantic_classes": []
+  },
+  {
+    "id": "802",
+    "group": "kitchen_0030",
+    "reasons": [
+      "rescued_strict:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.05460986267105888,
+      "fixed": 0.07005136660030888,
+      "latent_bi": 0.05460986267105888,
+      "latent_multi": 0.05460986267105888,
+      "latent_margin": 0.05460986267105888,
+      "spatial": 0.04889909731510803
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0,
+      "latent_margin": 1.0,
+      "spatial": 0.9468771898976188
+    },
+    "sensor_valid_fraction": 0.7796654929577465,
+    "gt_median_m": 3.923925757408142,
+    "raw_median_ratio": 1.0348450176279331,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "821",
+    "group": "kitchen_0034",
+    "reasons": [
+      "kept_improved_strict:router/latent_bi"
+    ],
+    "scores": {
+      "raw": 0.09762545516080615,
+      "fixed": 0.08161313261863214,
+      "latent_bi": 0.0800383494825924,
+      "latent_multi": 0.0800383494825924,
+      "latent_margin": 0.0800383494825924,
+      "spatial": 0.07805692986224513
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.950872400169911
+    },
+    "sensor_valid_fraction": 0.8617706237424547,
+    "gt_median_m": 2.4714478254318237,
+    "raw_median_ratio": 1.0528540408227034,
+    "semantic_classes": []
+  },
+  {
+    "id": "837",
+    "group": "kitchen_0039",
+    "reasons": [
+      "kept_neutral:router/latent_bi"
+    ],
+    "scores": {
+      "raw": 0.10582447418262533,
+      "fixed": 0.054432101668572444,
+      "latent_bi": 0.10582447418262533,
+      "latent_multi": 0.059727407083347686,
+      "latent_margin": 0.059727407083347686,
+      "spatial": 0.08460665825444515
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 0.9357704143021844,
+      "latent_margin": 0.9357704143021844,
+      "spatial": 0.9702788065057085
+    },
+    "sensor_valid_fraction": 0.6826081488933602,
+    "gt_median_m": 2.444852590560913,
+    "raw_median_ratio": 1.0913377573452776,
+    "semantic_classes": []
+  },
+  {
+    "id": "857",
+    "group": "kitchen_0044",
+    "reasons": [
+      "still_worse_reduced:router/latent_bi"
+    ],
+    "scores": {
+      "raw": 0.059663339890282496,
+      "fixed": 0.07724802971488637,
+      "latent_bi": 0.07510288038648297,
+      "latent_multi": 0.06426878263006171,
+      "latent_margin": 0.06426878263006171,
+      "spatial": 0.05506164303211183
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9357704143021844,
+      "latent_margin": 0.9357704143021844,
+      "spatial": 0.9744734172236026
+    },
+    "sensor_valid_fraction": 0.7244634473507713,
+    "gt_median_m": 1.761346697807312,
+    "raw_median_ratio": 1.0256563968804109,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "870",
+    "group": "kitchen_0046",
+    "reasons": [
+      "rescued_strict:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.07119300394659156,
+      "fixed": 0.14514491859729817,
+      "latent_bi": 0.07119300394659156,
+      "latent_multi": 0.03572165084972509,
+      "latent_margin": 0.03572165084972509,
+      "spatial": 0.10909678085200218
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.957541342650884
+    },
+    "sensor_valid_fraction": 0.8954476861167002,
+    "gt_median_m": 3.2088866233825684,
+    "raw_median_ratio": 0.9359023889276117,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "919",
+    "group": "bedroom_0027",
+    "reasons": [
+      "initially_good_calibrated_worse:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.06606043058397398,
+      "fixed": 0.11088442597222405,
+      "latent_bi": 0.10935952603413775,
+      "latent_multi": 0.10935952603413775,
+      "latent_margin": 0.10935952603413775,
+      "spatial": 0.08742207014538068
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9486468627630811
+    },
+    "sensor_valid_fraction": 0.8960890342052313,
+    "gt_median_m": 2.9011662006378174,
+    "raw_median_ratio": 0.9858727849891382,
+    "semantic_classes": []
+  },
+  {
+    "id": "970",
+    "group": "bedroom_0048",
+    "reasons": [
+      "initially_good_calibrated_worse:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.025814758963082683,
+      "fixed": 0.10276238318887292,
+      "latent_bi": 0.025814758963082683,
+      "latent_multi": 0.025814758963082683,
+      "latent_margin": 0.025814758963082683,
+      "spatial": 0.0772887985909809
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0,
+      "latent_margin": 1.0,
+      "spatial": 0.9442218102389819
+    },
+    "sensor_valid_fraction": 0.9347753185781355,
+    "gt_median_m": 3.5148446559906006,
+    "raw_median_ratio": 0.9807297331953304,
+    "semantic_classes": []
+  },
+  {
+    "id": "1034",
+    "group": "bedroom_0068",
+    "reasons": [
+      "kept_improved_strict:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.05872754458564063,
+      "fixed": 0.034271655560225614,
+      "latent_bi": 0.0322032079534763,
+      "latent_multi": 0.0322032079534763,
+      "latent_margin": 0.0322032079534763,
+      "spatial": 0.017501661700199768
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.950442681200894
+    },
+    "sensor_valid_fraction": 0.9668175720992622,
+    "gt_median_m": 2.4311243295669556,
+    "raw_median_ratio": 1.0577751762621581,
+    "semantic_classes": []
+  },
+  {
+    "id": "1082",
+    "group": "bedroom_0085",
+    "reasons": [
+      "initially_good_calibrated_worse:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.050611736802780194,
+      "fixed": 0.0846760971781165,
+      "latent_bi": 0.08273506148433867,
+      "latent_multi": 0.08273506148433867,
+      "latent_margin": 0.08273506148433867,
+      "spatial": 0.0579879149780867
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9523115994181778
+    },
+    "sensor_valid_fraction": 0.8019408115358819,
+    "gt_median_m": 3.2957488298416138,
+    "raw_median_ratio": 1.0052738641089596,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "1088",
+    "group": "bedroom_0087",
+    "reasons": [
+      "top8_raw_error"
+    ],
+    "scores": {
+      "raw": 0.37125895470640496,
+      "fixed": 0.2660375707603183,
+      "latent_bi": 0.2692336491197097,
+      "latent_multi": 0.2692336491197097,
+      "latent_margin": 0.2692336491197097,
+      "spatial": 0.300161906626829
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9447701527514921
+    },
+    "sensor_valid_fraction": 0.9347837022132797,
+    "gt_median_m": 2.4480788707733154,
+    "raw_median_ratio": 1.3687444922650074,
+    "semantic_classes": []
+  },
+  {
+    "id": "1152",
+    "group": "bedroom_0110",
+    "reasons": [
+      "rescued_strict:router/latent_multi_margin",
+      "raw_high_still_worse:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.25856655689631003,
+      "fixed": 0.3193548971163446,
+      "latent_bi": 0.25856655689631003,
+      "latent_multi": 0.22623020594257692,
+      "latent_margin": 0.22623020594257692,
+      "spatial": 0.3004219399464267
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9433870674049111
+    },
+    "sensor_valid_fraction": 0.98564302481556,
+    "gt_median_m": 2.5925503969192505,
+    "raw_median_ratio": 0.7386065489277629,
+    "semantic_classes": []
+  },
+  {
+    "id": "1162",
+    "group": "bedroom_0114",
+    "reasons": [
+      "initially_good_calibrated_worse:router/latent_bi",
+      "initially_good_calibrated_worse:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.04440403000033741,
+      "fixed": 0.12057612906565834,
+      "latent_bi": 0.11812188631165378,
+      "latent_multi": 0.11812188631165378,
+      "latent_margin": 0.11812188631165378,
+      "spatial": 0.09090211688160885
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9490327311203752
+    },
+    "sensor_valid_fraction": 0.916721160295104,
+    "gt_median_m": 2.4469070434570312,
+    "raw_median_ratio": 0.9550377467504179,
+    "semantic_classes": []
+  },
+  {
+    "id": "1181",
+    "group": "bedroom_0122",
+    "reasons": [
+      "still_worse_reduced:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.07274105972443357,
+      "fixed": 0.1482105001102242,
+      "latent_bi": 0.07274105972443357,
+      "latent_multi": 0.07274105972443357,
+      "latent_margin": 0.07274105972443357,
+      "spatial": 0.09402457757746127
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0,
+      "latent_margin": 1.0,
+      "spatial": 0.9768413542666785
+    },
+    "sensor_valid_fraction": 0.9402959423205902,
+    "gt_median_m": 2.2184102535247803,
+    "raw_median_ratio": 0.9384078666811508,
+    "semantic_classes": []
+  },
+  {
+    "id": "1206",
+    "group": "living_room_0027",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.17437759659475158,
+      "fixed": 0.24191835020015715,
+      "latent_bi": 0.17437759659475158,
+      "latent_multi": 0.13858918799768144,
+      "latent_margin": 0.13858918799768144,
+      "spatial": 0.20898934663223437
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9579216606307858
+    },
+    "sensor_valid_fraction": 0.6603286384976526,
+    "gt_median_m": 4.206545829772949,
+    "raw_median_ratio": 0.8343593901603784,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "1208",
+    "group": "living_room_0027",
+    "reasons": [
+      "raw_high_still_worse:router/unet_soft_ensemble"
+    ],
+    "scores": {
+      "raw": 0.23699781991841706,
+      "fixed": 0.29699432707490214,
+      "latent_bi": 0.23699781991841706,
+      "latent_multi": 0.20582325114506644,
+      "latent_margin": 0.20582325114506644,
+      "spatial": 0.25164889719603095
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9791188311229049
+    },
+    "sensor_valid_fraction": 0.71545523138833,
+    "gt_median_m": 3.4341388940811157,
+    "raw_median_ratio": 0.7423327582208661,
+    "semantic_classes": []
+  },
+  {
+    "id": "1250",
+    "group": "living_room_0041",
+    "reasons": [
+      "rescued_to_raw:router/latent_bi",
+      "rescued_to_raw:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.04508920474798392,
+      "fixed": 0.12314024267060919,
+      "latent_bi": 0.04508920474798392,
+      "latent_multi": 0.04508920474798392,
+      "latent_margin": 0.04508920474798392,
+      "spatial": 0.09648900192796264
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0,
+      "latent_margin": 1.0,
+      "spatial": 0.9459193250594552
+    },
+    "sensor_valid_fraction": 0.9643737424547284,
+    "gt_median_m": 3.8746564388275146,
+    "raw_median_ratio": 0.9553339207658191,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "1280",
+    "group": "living_room_0049",
+    "reasons": [
+      "rescued_to_raw:router/latent_bi"
+    ],
+    "scores": {
+      "raw": 0.11951018052384134,
+      "fixed": 0.18164986072220068,
+      "latent_bi": 0.11951018052384134,
+      "latent_multi": 0.09126188908438172,
+      "latent_margin": 0.09126188908438172,
+      "spatial": 0.15467308759107734
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9511370639361086
+    },
+    "sensor_valid_fraction": 0.8025905432595574,
+    "gt_median_m": 4.090149402618408,
+    "raw_median_ratio": 0.8739124429013859,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "1337",
+    "group": "living_room_0079",
+    "reasons": [
+      "still_worse_amplified:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.06707263510825522,
+      "fixed": 0.07599199498647509,
+      "latent_bi": 0.06707263510825522,
+      "latent_multi": 0.10178429526825819,
+      "latent_margin": 0.10178429526825819,
+      "spatial": 0.05865400854366686
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 1.0,
+      "latent_multi": 1.0436599046846504,
+      "latent_margin": 1.0436599046846504,
+      "spatial": 0.9698499610762908
+    },
+    "sensor_valid_fraction": 0.7874371227364185,
+    "gt_median_m": 3.3020033836364746,
+    "raw_median_ratio": 1.0268622945407113,
+    "semantic_classes": []
+  },
+  {
+    "id": "1353",
+    "group": "dining_room_0005",
+    "reasons": [
+      "raw_high_improved_but_high_residual:router/latent_multi_margin"
+    ],
+    "scores": {
+      "raw": 0.23580642982197603,
+      "fixed": 0.1802624674592176,
+      "latent_bi": 0.18106227111997802,
+      "latent_multi": 0.18106227111997802,
+      "latent_margin": 0.18106227111997802,
+      "spatial": 0.19354248038037242
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.950891963645013
+    },
+    "sensor_valid_fraction": 0.6707956069751845,
+    "gt_median_m": 2.651274085044861,
+    "raw_median_ratio": 1.100099246370681,
+    "semantic_classes": [
+      "window"
+    ]
+  },
+  {
+    "id": "1412",
+    "group": "dining_room_0026",
+    "reasons": [
+      "visually_reviewed_material"
+    ],
+    "scores": {
+      "raw": 0.1196084589142083,
+      "fixed": 0.06132281776246117,
+      "latent_bi": 0.06189413429260913,
+      "latent_multi": 0.06189413429260913,
+      "latent_margin": 0.06189413429260913,
+      "spatial": 0.07648719750096138
+    },
+    "scales": {
+      "raw": 1.0,
+      "fixed": 0.9179947683679869,
+      "latent_bi": 0.9205608669201252,
+      "latent_multi": 0.9205608669201252,
+      "latent_margin": 0.9205608669201252,
+      "spatial": 0.9492034469953312
+    },
+    "sensor_valid_fraction": 0.6720908786049631,
+    "gt_median_m": 3.337517499923706,
+    "raw_median_ratio": 1.098133662232787,
+    "semantic_classes": [
+      "glass_objects"
+    ]
+  }
+]

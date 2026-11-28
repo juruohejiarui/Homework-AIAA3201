@@ -7,6 +7,7 @@ __pycache__/
 
 # C extensions
 *.so
+Proj/.archive
 
 # Distribution / packaging
 .Python
@@ -251,5 +252,3 @@ lab_week*/*.pdf
 /Proj/storage/nyuv2/*.aria2.txt
 /Proj/storage/nyuv2/*.verified.json
 /Proj/storage/nyuv2/*.metadata/
-/Proj/storage/eth3d/*_plan.json
-/Proj/storage/eth3d/archive_header_inventory.json

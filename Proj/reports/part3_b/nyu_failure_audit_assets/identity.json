@@ -1,0 +1,88 @@
+{
+  "dataset": "nyu",
+  "scope": "held-out only; no training or metric changes",
+  "input_sha256": {
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/configs/explore_b/scale_calibration.json": "b5395b0eec46f65dbceb449e93f436a14f336fa153527adf8135560b1e773d76",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/scale_calibration/nyu/frozen.json": "5b26ea48f2b089cb2c59bce962c1f1d0a0b8e4243c2c2838d912ed09fcfa9410",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/scale_calibration/nyu/test.json": "6fc1902d1ccbf2b7a191de5b2fe1466f5beed69117f9e8cbc80db98c43a4586b",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/scale_calibration/nyu/test_per_image.json": "92d2879de50fac0d071a34762f375d49b0bad6fe6e44b2de99b3055051826db6",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/scale_calibration_ensemble/nyu/identity.json": "8a1068a3c93c95f3a7b75c2f70c7b242559b7926c2d7c253d62e8c70fb44b8b0",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/scale_calibration_ensemble/nyu/test.json": "da27a41a6f6fff129af829438014465437737acf1be85025a91386c419345ad9",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/scale_calibration_ensemble/nyu/test_per_image.json": "ab51b45dd3ae90535f26a136d7a362e0ba5bff7e7423d1b20b5124542ee057c3",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/data/nyuv2/nyu_depth_v2_labeled.mat": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/src/explore_b/static/nyu_failure_audit.py": "b0438141455bc4e07874936afdc401b292c44632e90247283832684f935fd46b",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/src/explore_b/static/nyu_failure_audit_report.py": "65d6073c9cf95b98d0240ac0be8de9b5fee26c0983e42590b1b1239e1845eb89"
+  },
+  "roi_boxes": {
+    "35": {
+      "glass_interior": [
+        425,
+        175,
+        525,
+        260
+      ],
+      "door_frame": [
+        390,
+        165,
+        407,
+        260
+      ]
+    },
+    "1206": {
+      "glass_table": [
+        135,
+        300,
+        240,
+        326
+      ],
+      "window": [
+        405,
+        55,
+        510,
+        160
+      ]
+    },
+    "731": {
+      "mirror_center": [
+        180,
+        80,
+        350,
+        210
+      ]
+    },
+    "47": {
+      "mirror_center": [
+        380,
+        130,
+        465,
+        210
+      ]
+    },
+    "686": {
+      "shower_glass": [
+        240,
+        100,
+        285,
+        220
+      ],
+      "adjacent_tile": [
+        170,
+        100,
+        205,
+        220
+      ]
+    },
+    "14": {
+      "window": [
+        410,
+        85,
+        520,
+        210
+      ]
+    }
+  },
+  "sensor_support": "rawDepths finite and .001 < depth < 10; additional diagnostic, not new benchmark mask",
+  "high_error_definition": "top decile of original per-image AbsRel, before any model inspection",
+  "transition_reference": "router/fixed_best; worse means model AbsRel > same Raw, strict comparison",
+  "visual_review": "RGB, filled GT, sensor GT, raw/corrected depth, signed and relative errors; semantic labels are candidates, not verified material masks"
+}

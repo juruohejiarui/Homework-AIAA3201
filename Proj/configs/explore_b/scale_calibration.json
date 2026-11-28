@@ -1,0 +1,122 @@
+{
+  "output": "outputs/explore_b/scale_calibration",
+  "resolution_level": 9,
+  "frontend_batch": 4,
+  "batch_size": 16,
+  "epochs": 30,
+  "seeds": [
+    2026,
+    42,
+    114
+  ],
+  "learning_rate": 0.0003,
+  "train_pixels": 4096,
+  "bootstrap_reps": 2000,
+  "datasets": {
+    "nyu": {
+      "weights": "checkpoints/unidepth-v2-vits14",
+      "protocol": "outputs/explore_b/scale_calibration/nyu/protocol.json",
+      "mat": "data/nyuv2/nyu_depth_v2_labeled.mat",
+      "official": "data/nyuv2/splits.mat",
+      "canvas": [
+        96,
+        128
+      ]
+    },
+    "kitti": {
+      "weights": "checkpoints/unidepth-v2-vitl14",
+      "protocol": "outputs/explore_b/scale_calibration/kitti/protocol.json",
+      "manifest": "storage/part3_b/kitti_eigen_single_image.json.gz",
+      "canvas": [
+        64,
+        192
+      ]
+    }
+  },
+  "shuffles": 20,
+  "ridge_penalties": [
+    0.05,
+    0.5,
+    5.0
+  ],
+  "risk_margins": [
+    0,
+    0.001,
+    0.003,
+    0.005
+  ],
+  "cost_unit": 0.01,
+  "region_loss_weight": 0.2,
+  "comparison": {
+    "reference": "router/fixed_best",
+    "raw": "router/raw",
+    "harm": "per-image abs_rel strictly greater than the same raw prediction",
+    "equal_is_harmed": false,
+    "practical_delta": 0.005,
+    "depth_bins_m": {
+      "nyu": [
+        0,
+        2,
+        3,
+        4,
+        10
+      ],
+      "kitti": [
+        0,
+        10,
+        20,
+        30,
+        80
+      ]
+    },
+    "bootstrap_reps": 2000,
+    "seed": 20261119
+  },
+  "sample_methods": [
+    "router/latent_bi",
+    "router/latent_multi",
+    "router/unet_soft_2026",
+    "router/unet_local_2026",
+    "router/risk_multi_2026",
+    "router/scale_target_2026",
+    "adaptive/multi_gate_2026",
+    "adaptive/unet_gate_2026"
+  ],
+  "sample_per_transition": 2,
+  "development_sample_images_per_split": 128,
+  "schema": "unified-scale-calibration-v1",
+  "latent_heads": "both_datasets",
+  "scene_labels": {
+    "kitti": {
+      "2011_09_26_drive_0002_sync": "tree_lined_arterial",
+      "2011_09_26_drive_0009_sync": "urban_commercial",
+      "2011_09_26_drive_0013_sync": "tree_lined_arterial",
+      "2011_09_26_drive_0020_sync": "tree_lined_arterial",
+      "2011_09_26_drive_0023_sync": "residential_local",
+      "2011_09_26_drive_0027_sync": "wooded_open_road",
+      "2011_09_26_drive_0029_sync": "wooded_open_road",
+      "2011_09_26_drive_0036_sync": "tree_lined_arterial",
+      "2011_09_26_drive_0046_sync": "residential_local",
+      "2011_09_26_drive_0048_sync": "urban_commercial",
+      "2011_09_26_drive_0052_sync": "dense_traffic",
+      "2011_09_26_drive_0056_sync": "tree_lined_arterial",
+      "2011_09_26_drive_0059_sync": "urban_commercial",
+      "2011_09_26_drive_0064_sync": "residential_local",
+      "2011_09_26_drive_0084_sync": "residential_local",
+      "2011_09_26_drive_0086_sync": "residential_local",
+      "2011_09_26_drive_0093_sync": "residential_local",
+      "2011_09_26_drive_0096_sync": "tree_lined_arterial",
+      "2011_09_26_drive_0101_sync": "highway_mixed_open_road",
+      "2011_09_26_drive_0106_sync": "urban_commercial",
+      "2011_09_26_drive_0117_sync": "campus_mixed",
+      "2011_09_28_drive_0002_sync": "tree_lined_arterial",
+      "2011_09_29_drive_0071_sync": "urban_commercial",
+      "2011_09_30_drive_0016_sync": "tree_lined_arterial",
+      "2011_09_30_drive_0018_sync": "residential_local",
+      "2011_09_30_drive_0027_sync": "residential_local",
+      "2011_10_03_drive_0027_sync": "residential_local",
+      "2011_10_03_drive_0047_sync": "highway_mixed_open_road"
+    }
+  },
+  "scene_label_provenance": "Manual visual labels from first, middle and last scored RGB thumbnails of each of the 28 drives; coarse audit labels, not official KITTI classes. Some drives contain transitions."
+}

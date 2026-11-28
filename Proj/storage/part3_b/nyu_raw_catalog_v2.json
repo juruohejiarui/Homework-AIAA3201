@@ -1,0 +1,4342 @@
+{
+  "status": "catalog_only",
+  "split_sha256": "a917921469076e684ce875601ad8a2f60550d24bb70dd78ed7bbd2ebbf8642af",
+  "rooms": [
+    "bathroom_0003",
+    "bathroom_0004",
+    "bathroom_0008",
+    "bathroom_0009",
+    "bathroom_0012",
+    "bathroom_0015",
+    "bathroom_0017",
+    "bathroom_0018",
+    "bathroom_0020",
+    "bathroom_0021",
+    "bathroom_0022",
+    "bathroom_0025",
+    "bathroom_0026",
+    "bathroom_0029",
+    "bathroom_0031",
+    "bathroom_0036",
+    "bathroom_0037",
+    "bathroom_0038",
+    "bathroom_0040",
+    "bathroom_0043",
+    "bathroom_0044",
+    "bathroom_0046",
+    "bathroom_0047",
+    "bathroom_0052",
+    "bathroom_0058",
+    "bathroom_0060",
+    "bedroom_0003",
+    "bedroom_0005",
+    "bedroom_0006",
+    "bedroom_0007",
+    "bedroom_0011",
+    "bedroom_0013",
+    "bedroom_0018",
+    "bedroom_0022",
+    "bedroom_0024",
+    "bedroom_0027",
+    "bedroom_0030",
+    "bedroom_0032",
+    "bedroom_0037",
+    "bedroom_0043",
+    "bedroom_0044",
+    "bedroom_0046",
+    "bedroom_0048",
+    "bedroom_0049",
+    "bedroom_0054",
+    "bedroom_0055",
+    "bedroom_0058",
+    "bedroom_0061",
+    "bedroom_0064",
+    "bedroom_0068",
+    "bedroom_0070",
+    "bedroom_0073",
+    "bedroom_0075",
+    "bedroom_0077",
+    "bedroom_0083",
+    "bedroom_0084",
+    "bedroom_0085",
+    "bedroom_0087",
+    "bedroom_0088",
+    "bedroom_0089",
+    "bedroom_0091",
+    "bedroom_0092",
+    "bedroom_0093",
+    "bedroom_0095",
+    "bedroom_0099",
+    "bedroom_0101",
+    "bedroom_0102",
+    "bedroom_0103",
+    "bedroom_0105",
+    "bedroom_0108",
+    "bedroom_0109",
+    "bedroom_0110",
+    "bedroom_0111",
+    "bedroom_0112",
+    "bedroom_0114",
+    "bedroom_0115",
+    "bedroom_0117",
+    "bedroom_0119",
+    "bedroom_0121",
+    "bedroom_0122",
+    "bedroom_0123",
+    "bedroom_0127",
+    "bedroom_0128",
+    "bedroom_0131",
+    "bedroom_0133",
+    "bedroom_0134",
+    "bedroom_0135",
+    "bedroom_0137",
+    "bedroom_0139",
+    "bookstore_0001",
+    "classroom_0001",
+    "classroom_0007",
+    "classroom_0008",
+    "classroom_0009",
+    "classroom_0014",
+    "classroom_0015",
+    "classroom_0017",
+    "classroom_0023",
+    "classroom_0024",
+    "classroom_0026",
+    "computer_lab_0001",
+    "dining_room_0003",
+    "dining_room_0005",
+    "dining_room_0006",
+    "dining_room_0009",
+    "dining_room_0011",
+    "dining_room_0017",
+    "dining_room_0018",
+    "dining_room_0020",
+    "dining_room_0021",
+    "dining_room_0022",
+    "dining_room_0025",
+    "dining_room_0026",
+    "dining_room_0030",
+    "dining_room_0032",
+    "dining_room_0035",
+    "dining_room_0036",
+    "dining_room_0038",
+    "foyer_0001",
+    "home_office_0001",
+    "home_office_0002",
+    "home_office_0003",
+    "home_office_0009",
+    "home_office_0010",
+    "home_office_0012",
+    "home_office_0014",
+    "kitchen_0002",
+    "kitchen_0004",
+    "kitchen_0005",
+    "kitchen_0007",
+    "kitchen_0009",
+    "kitchen_0015",
+    "kitchen_0021",
+    "kitchen_0022",
+    "kitchen_0023",
+    "kitchen_0024",
+    "kitchen_0025",
+    "kitchen_0026",
+    "kitchen_0027",
+    "kitchen_0030",
+    "kitchen_0032",
+    "kitchen_0034",
+    "kitchen_0038",
+    "kitchen_0039",
+    "kitchen_0040",
+    "kitchen_0042",
+    "kitchen_0044",
+    "kitchen_0046",
+    "kitchen_0054",
+    "kitchen_0055",
+    "kitchen_0056",
+    "kitchen_0057",
+    "kitchen_0058",
+    "living_room_0002",
+    "living_room_0003",
+    "living_room_0008",
+    "living_room_0009",
+    "living_room_0013",
+    "living_room_0014",
+    "living_room_0021",
+    "living_room_0025",
+    "living_room_0026",
+    "living_room_0027",
+    "living_room_0028",
+    "living_room_0030",
+    "living_room_0031",
+    "living_room_0034",
+    "living_room_0036",
+    "living_room_0041",
+    "living_room_0043",
+    "living_room_0044",
+    "living_room_0045",
+    "living_room_0048",
+    "living_room_0049",
+    "living_room_0051",
+    "living_room_0052",
+    "living_room_0053",
+    "living_room_0054",
+    "living_room_0056",
+    "living_room_0057",
+    "living_room_0059",
+    "living_room_0060",
+    "living_room_0061",
+    "living_room_0064",
+    "living_room_0066",
+    "living_room_0072",
+    "living_room_0075",
+    "living_room_0076",
+    "living_room_0079",
+    "living_room_0080",
+    "living_room_0081",
+    "living_room_0084",
+    "living_room_0087",
+    "office_0005",
+    "office_0007",
+    "office_0008",
+    "office_0010",
+    "office_0013",
+    "office_0014",
+    "office_0015",
+    "office_0016",
+    "office_0017",
+    "office_0020",
+    "office_0022",
+    "office_0027",
+    "office_kitchen_0002",
+    "playroom_0005",
+    "playroom_0007",
+    "playroom_0008",
+    "reception_room_0003",
+    "study_0001",
+    "study_0002",
+    "study_0007",
+    "study_room_0001",
+    "study_room_0006"
+  ],
+  "missing_rooms": [],
+  "archives": [
+    {
+      "archive": "basements.zip",
+      "rooms": [],
+      "members": 0,
+      "compressed_bytes": 0,
+      "extracted_bytes": 0,
+      "rgb_images": 0,
+      "depth_images": 0,
+      "all_recordings": {
+        "basement_0001a": {
+          "rgb_images": 1407,
+          "depth_images": 1405,
+          "compressed_bytes": 1260743506,
+          "extracted_bytes": 2159968190
+        },
+        "basement_0001b": {
+          "rgb_images": 342,
+          "depth_images": 342,
+          "compressed_bytes": 306067602,
+          "extracted_bytes": 525322944
+        },
+        "basement_0001c": {
+          "rgb_images": 278,
+          "depth_images": 278,
+          "compressed_bytes": 247800897,
+          "extracted_bytes": 426222257
+        }
+      }
+    },
+    {
+      "archive": "bathrooms_part1.zip",
+      "rooms": [
+        "bathroom_0003",
+        "bathroom_0004",
+        "bathroom_0008",
+        "bathroom_0009",
+        "bathroom_0012",
+        "bathroom_0015"
+      ],
+      "members": 5494,
+      "compressed_bytes": 2326784980,
+      "extracted_bytes": 4218332994,
+      "rgb_images": 2747,
+      "depth_images": 2747,
+      "all_recordings": {
+        "bathroom_0001": {
+          "rgb_images": 164,
+          "depth_images": 162,
+          "compressed_bytes": 139075523,
+          "extracted_bytes": 250405967
+        },
+        "bathroom_0002": {
+          "rgb_images": 352,
+          "depth_images": 353,
+          "compressed_bytes": 287407861,
+          "extracted_bytes": 541297681
+        },
+        "bathroom_0003": {
+          "rgb_images": 575,
+          "depth_images": 572,
+          "compressed_bytes": 471807675,
+          "extracted_bytes": 881375149
+        },
+        "bathroom_0004": {
+          "rgb_images": 389,
+          "depth_images": 390,
+          "compressed_bytes": 345612268,
+          "extracted_bytes": 598130865
+        },
+        "bathroom_0005": {
+          "rgb_images": 382,
+          "depth_images": 384,
+          "compressed_bytes": 323307969,
+          "extracted_bytes": 587993058
+        },
+        "bathroom_0006": {
+          "rgb_images": 446,
+          "depth_images": 447,
+          "compressed_bytes": 359044909,
+          "extracted_bytes": 685684689
+        },
+        "bathroom_0007": {
+          "rgb_images": 865,
+          "depth_images": 866,
+          "compressed_bytes": 731262700,
+          "extracted_bytes": 1329282097
+        },
+        "bathroom_0008": {
+          "rgb_images": 324,
+          "depth_images": 322,
+          "compressed_bytes": 259094037,
+          "extracted_bytes": 496171087
+        },
+        "bathroom_0009": {
+          "rgb_images": 320,
+          "depth_images": 321,
+          "compressed_bytes": 271329673,
+          "extracted_bytes": 491272194
+        },
+        "bathroom_0010": {
+          "rgb_images": 416,
+          "depth_images": 416,
+          "compressed_bytes": 331289797,
+          "extracted_bytes": 638419951
+        },
+        "bathroom_0011": {
+          "rgb_images": 349,
+          "depth_images": 348,
+          "compressed_bytes": 310035072,
+          "extracted_bytes": 535460751
+        },
+        "bathroom_0012": {
+          "rgb_images": 480,
+          "depth_images": 479,
+          "compressed_bytes": 426000991,
+          "extracted_bytes": 736680943
+        },
+        "bathroom_0013": {
+          "rgb_images": 527,
+          "depth_images": 528,
+          "compressed_bytes": 410285548,
+          "extracted_bytes": 809398754
+        },
+        "bathroom_0014a": {
+          "rgb_images": 584,
+          "depth_images": 580,
+          "compressed_bytes": 499256651,
+          "extracted_bytes": 894585020
+        },
+        "bathroom_0014b": {
+          "rgb_images": 584,
+          "depth_images": 580,
+          "compressed_bytes": 499256651,
+          "extracted_bytes": 894585020
+        },
+        "bathroom_0015": {
+          "rgb_images": 659,
+          "depth_images": 663,
+          "compressed_bytes": 552940336,
+          "extracted_bytes": 1014702756
+        }
+      }
+    },
+    {
+      "archive": "bathrooms_part2.zip",
+      "rooms": [
+        "bathroom_0017",
+        "bathroom_0018",
+        "bathroom_0020",
+        "bathroom_0021",
+        "bathroom_0022",
+        "bathroom_0025",
+        "bathroom_0026",
+        "bathroom_0029"
+      ],
+      "members": 5728,
+      "compressed_bytes": 2444155041,
+      "extracted_bytes": 4398274033,
+      "rgb_images": 2863,
+      "depth_images": 2865,
+      "all_recordings": {
+        "bathroom_0016": {
+          "rgb_images": 270,
+          "depth_images": 270,
+          "compressed_bytes": 245998244,
+          "extracted_bytes": 414728640
+        },
+        "bathroom_0017": {
+          "rgb_images": 853,
+          "depth_images": 855,
+          "compressed_bytes": 742205334,
+          "extracted_bytes": 1310849713
+        },
+        "bathroom_0018": {
+          "rgb_images": 104,
+          "depth_images": 107,
+          "compressed_bytes": 88380041,
+          "extracted_bytes": 161590579
+        },
+        "bathroom_0019": {
+          "rgb_images": 677,
+          "depth_images": 680,
+          "compressed_bytes": 549337408,
+          "extracted_bytes": 1041736915
+        },
+        "bathroom_0020": {
+          "rgb_images": 302,
+          "depth_images": 303,
+          "compressed_bytes": 263594977,
+          "extracted_bytes": 464496081
+        },
+        "bathroom_0021": {
+          "rgb_images": 185,
+          "depth_images": 186,
+          "compressed_bytes": 159424913,
+          "extracted_bytes": 284780337
+        },
+        "bathroom_0022": {
+          "rgb_images": 190,
+          "depth_images": 188,
+          "compressed_bytes": 178115225,
+          "extracted_bytes": 290617246
+        },
+        "bathroom_0023": {
+          "rgb_images": 143,
+          "depth_images": 150,
+          "compressed_bytes": 124780771,
+          "extracted_bytes": 223953495
+        },
+        "bathroom_0024": {
+          "rgb_images": 422,
+          "depth_images": 425,
+          "compressed_bytes": 352004711,
+          "extracted_bytes": 650048755
+        },
+        "bathroom_0025": {
+          "rgb_images": 319,
+          "depth_images": 318,
+          "compressed_bytes": 243288979,
+          "extracted_bytes": 489379791
+        },
+        "bathroom_0026": {
+          "rgb_images": 519,
+          "depth_images": 519,
+          "compressed_bytes": 426793011,
+          "extracted_bytes": 797200608
+        },
+        "bathroom_0028": {
+          "rgb_images": 1242,
+          "depth_images": 1244,
+          "compressed_bytes": 947018407,
+          "extracted_bytes": 1908980578
+        },
+        "bathroom_0029": {
+          "rgb_images": 391,
+          "depth_images": 389,
+          "compressed_bytes": 342352561,
+          "extracted_bytes": 599359678
+        },
+        "bathroom_0030": {
+          "rgb_images": 389,
+          "depth_images": 392,
+          "compressed_bytes": 328225747,
+          "extracted_bytes": 599359699
+        }
+      }
+    },
+    {
+      "archive": "bathrooms_part3.zip",
+      "rooms": [
+        "bathroom_0031",
+        "bathroom_0036",
+        "bathroom_0037",
+        "bathroom_0038",
+        "bathroom_0040",
+        "bathroom_0043",
+        "bathroom_0044"
+      ],
+      "members": 6792,
+      "compressed_bytes": 2774699959,
+      "extracted_bytes": 5214337126,
+      "rgb_images": 3392,
+      "depth_images": 3400,
+      "all_recordings": {
+        "bathroom_0031": {
+          "rgb_images": 479,
+          "depth_images": 477,
+          "compressed_bytes": 361436158,
+          "extracted_bytes": 734530494
+        },
+        "bathroom_0032": {
+          "rgb_images": 793,
+          "depth_images": 791,
+          "compressed_bytes": 712119473,
+          "extracted_bytes": 1216844542
+        },
+        "bathroom_0033": {
+          "rgb_images": 452,
+          "depth_images": 452,
+          "compressed_bytes": 366116271,
+          "extracted_bytes": 694220913
+        },
+        "bathroom_0034": {
+          "rgb_images": 632,
+          "depth_images": 630,
+          "compressed_bytes": 482647073,
+          "extracted_bytes": 969543390
+        },
+        "bathroom_0035": {
+          "rgb_images": 260,
+          "depth_images": 278,
+          "compressed_bytes": 237663732,
+          "extracted_bytes": 410427826
+        },
+        "bathroom_0036": {
+          "rgb_images": 587,
+          "depth_images": 591,
+          "compressed_bytes": 499820103,
+          "extracted_bytes": 904108452
+        },
+        "bathroom_0037": {
+          "rgb_images": 503,
+          "depth_images": 506,
+          "compressed_bytes": 425592797,
+          "extracted_bytes": 774467347
+        },
+        "bathroom_0038": {
+          "rgb_images": 517,
+          "depth_images": 517,
+          "compressed_bytes": 408446567,
+          "extracted_bytes": 794128544
+        },
+        "bathroom_0040": {
+          "rgb_images": 499,
+          "depth_images": 500,
+          "compressed_bytes": 428989096,
+          "extracted_bytes": 766910048
+        },
+        "bathroom_0041": {
+          "rgb_images": 615,
+          "depth_images": 619,
+          "compressed_bytes": 474231354,
+          "extracted_bytes": 947117348
+        },
+        "bathroom_0042": {
+          "rgb_images": 353,
+          "depth_images": 354,
+          "compressed_bytes": 302000137,
+          "extracted_bytes": 542833713
+        },
+        "bathroom_0043": {
+          "rgb_images": 469,
+          "depth_images": 470,
+          "compressed_bytes": 350420527,
+          "extracted_bytes": 720399008
+        },
+        "bathroom_0044": {
+          "rgb_images": 338,
+          "depth_images": 339,
+          "compressed_bytes": 299994711,
+          "extracted_bytes": 519793233
+        },
+        "bathroom_0045a": {
+          "rgb_images": 450,
+          "depth_images": 452,
+          "compressed_bytes": 347146961,
+          "extracted_bytes": 692443234
+        },
+        "bathroom_0045b": {
+          "rgb_images": 288,
+          "depth_images": 289,
+          "compressed_bytes": 242008051,
+          "extracted_bytes": 442991633
+        }
+      }
+    },
+    {
+      "archive": "bathrooms_part4.zip",
+      "rooms": [
+        "bathroom_0046",
+        "bathroom_0047",
+        "bathroom_0052",
+        "bathroom_0058",
+        "bathroom_0060"
+      ],
+      "members": 4974,
+      "compressed_bytes": 2057974095,
+      "extracted_bytes": 3818743492,
+      "rgb_images": 2486,
+      "depth_images": 2488,
+      "all_recordings": {
+        "bathroom_0046": {
+          "rgb_images": 381,
+          "depth_images": 382,
+          "compressed_bytes": 290863045,
+          "extracted_bytes": 585842609
+        },
+        "bathroom_0047": {
+          "rgb_images": 421,
+          "depth_images": 420,
+          "compressed_bytes": 321795171,
+          "extracted_bytes": 646055055
+        },
+        "bathroom_0048": {
+          "rgb_images": 736,
+          "depth_images": 738,
+          "compressed_bytes": 559831166,
+          "extracted_bytes": 1131146257
+        },
+        "bathroom_0049": {
+          "rgb_images": 453,
+          "depth_images": 449,
+          "compressed_bytes": 350953352,
+          "extracted_bytes": 693364828
+        },
+        "bathroom_0050": {
+          "rgb_images": 102,
+          "depth_images": 102,
+          "compressed_bytes": 72091965,
+          "extracted_bytes": 156060847
+        },
+        "bathroom_0051": {
+          "rgb_images": 413,
+          "depth_images": 411,
+          "compressed_bytes": 333265606,
+          "extracted_bytes": 633152382
+        },
+        "bathroom_0052": {
+          "rgb_images": 481,
+          "depth_images": 479,
+          "compressed_bytes": 404978528,
+          "extracted_bytes": 737602558
+        },
+        "bathroom_0053": {
+          "rgb_images": 410,
+          "depth_images": 407,
+          "compressed_bytes": 334893099,
+          "extracted_bytes": 627929869
+        },
+        "bathroom_0054": {
+          "rgb_images": 188,
+          "depth_images": 192,
+          "compressed_bytes": 168548457,
+          "extracted_bytes": 291231684
+        },
+        "bathroom_0055": {
+          "rgb_images": 436,
+          "depth_images": 438,
+          "compressed_bytes": 385837818,
+          "extracted_bytes": 670611091
+        },
+        "bathroom_0056": {
+          "rgb_images": 387,
+          "depth_images": 385,
+          "compressed_bytes": 326033739,
+          "extracted_bytes": 593215550
+        },
+        "bathroom_0057": {
+          "rgb_images": 244,
+          "depth_images": 247,
+          "compressed_bytes": 184987485,
+          "extracted_bytes": 376635059
+        },
+        "bathroom_0058": {
+          "rgb_images": 666,
+          "depth_images": 669,
+          "compressed_bytes": 593960238,
+          "extracted_bytes": 1024635748
+        },
+        "bathroom_0060": {
+          "rgb_images": 537,
+          "depth_images": 538,
+          "compressed_bytes": 446377113,
+          "extracted_bytes": 824607522
+        }
+      }
+    },
+    {
+      "archive": "bedrooms_part1.zip",
+      "rooms": [
+        "bedroom_0003",
+        "bedroom_0005",
+        "bedroom_0006",
+        "bedroom_0007",
+        "bedroom_0011",
+        "bedroom_0013",
+        "bedroom_0018"
+      ],
+      "members": 18931,
+      "compressed_bytes": 7662576489,
+      "extracted_bytes": 14537621271,
+      "rgb_images": 9462,
+      "depth_images": 9469,
+      "all_recordings": {
+        "bedroom_0001": {
+          "rgb_images": 115,
+          "depth_images": 116,
+          "compressed_bytes": 86573718,
+          "extracted_bytes": 177258097
+        },
+        "bedroom_0002": {
+          "rgb_images": 420,
+          "depth_images": 484,
+          "compressed_bytes": 326908568,
+          "extracted_bytes": 676231061
+        },
+        "bedroom_0003": {
+          "rgb_images": 2265,
+          "depth_images": 2272,
+          "compressed_bytes": 1990500269,
+          "extracted_bytes": 3483413399
+        },
+        "bedroom_0004": {
+          "rgb_images": 1366,
+          "depth_images": 1373,
+          "compressed_bytes": 1070400018,
+          "extracted_bytes": 2102520631
+        },
+        "bedroom_0005": {
+          "rgb_images": 857,
+          "depth_images": 858,
+          "compressed_bytes": 671968052,
+          "extracted_bytes": 1316993841
+        },
+        "bedroom_0006": {
+          "rgb_images": 1420,
+          "depth_images": 1419,
+          "compressed_bytes": 1128806169,
+          "extracted_bytes": 2180551023
+        },
+        "bedroom_0007": {
+          "rgb_images": 1422,
+          "depth_images": 1425,
+          "compressed_bytes": 1065714433,
+          "extracted_bytes": 2186080755
+        },
+        "bedroom_0008": {
+          "rgb_images": 115,
+          "depth_images": 116,
+          "compressed_bytes": 86573718,
+          "extracted_bytes": 177258097
+        },
+        "bedroom_0009": {
+          "rgb_images": 132,
+          "depth_images": 133,
+          "compressed_bytes": 104485981,
+          "extracted_bytes": 203370641
+        },
+        "bedroom_0010": {
+          "rgb_images": 889,
+          "depth_images": 896,
+          "compressed_bytes": 730654742,
+          "extracted_bytes": 1369259910
+        },
+        "bedroom_0011": {
+          "rgb_images": 424,
+          "depth_images": 422,
+          "compressed_bytes": 364551695,
+          "extracted_bytes": 650015951
+        },
+        "bedroom_0012": {
+          "rgb_images": 565,
+          "depth_images": 564,
+          "compressed_bytes": 419531374,
+          "extracted_bytes": 867243663
+        },
+        "bedroom_0013": {
+          "rgb_images": 1378,
+          "depth_images": 1379,
+          "compressed_bytes": 1085319855,
+          "extracted_bytes": 2116684864
+        },
+        "bedroom_0014": {
+          "rgb_images": 513,
+          "depth_images": 513,
+          "compressed_bytes": 442877338,
+          "extracted_bytes": 787320849
+        },
+        "bedroom_0015": {
+          "rgb_images": 746,
+          "depth_images": 749,
+          "compressed_bytes": 671572107,
+          "extracted_bytes": 1147211108
+        },
+        "bedroom_0016": {
+          "rgb_images": 1561,
+          "depth_images": 1563,
+          "compressed_bytes": 1361489928,
+          "extracted_bytes": 2398974786
+        },
+        "bedroom_0017": {
+          "rgb_images": 1096,
+          "depth_images": 1100,
+          "compressed_bytes": 818841119,
+          "extracted_bytes": 1685948740
+        },
+        "bedroom_0018a": {
+          "rgb_images": 1182,
+          "depth_images": 1181,
+          "compressed_bytes": 945763465,
+          "extracted_bytes": 1814975407
+        },
+        "bedroom_0018b": {
+          "rgb_images": 514,
+          "depth_images": 513,
+          "compressed_bytes": 409952551,
+          "extracted_bytes": 788906031
+        },
+        "bedroom_0019": {
+          "rgb_images": 1207,
+          "depth_images": 1211,
+          "compressed_bytes": 1015728677,
+          "extracted_bytes": 1856448292
+        },
+        "bedroom_0020": {
+          "rgb_images": 844,
+          "depth_images": 845,
+          "compressed_bytes": 656605688,
+          "extracted_bytes": 1297025425
+        }
+      }
+    },
+    {
+      "archive": "bedrooms_part2.zip",
+      "rooms": [
+        "bedroom_0022",
+        "bedroom_0024",
+        "bedroom_0027",
+        "bedroom_0030",
+        "bedroom_0032",
+        "bedroom_0037"
+      ],
+      "members": 10696,
+      "compressed_bytes": 4393371421,
+      "extracted_bytes": 8204254364,
+      "rgb_images": 5318,
+      "depth_images": 5378,
+      "all_recordings": {
+        "bedroom_0021": {
+          "rgb_images": 835,
+          "depth_images": 833,
+          "compressed_bytes": 590446847,
+          "extracted_bytes": 1281357886
+        },
+        "bedroom_0022": {
+          "rgb_images": 503,
+          "depth_images": 502,
+          "compressed_bytes": 433038888,
+          "extracted_bytes": 772009679
+        },
+        "bedroom_0023": {
+          "rgb_images": 806,
+          "depth_images": 807,
+          "compressed_bytes": 641282726,
+          "extracted_bytes": 1238344896
+        },
+        "bedroom_0024": {
+          "rgb_images": 1478,
+          "depth_images": 1490,
+          "compressed_bytes": 1109776665,
+          "extracted_bytes": 2277013885
+        },
+        "bedroom_0025": {
+          "rgb_images": 1109,
+          "depth_images": 1114,
+          "compressed_bytes": 906187346,
+          "extracted_bytes": 1706531573
+        },
+        "bedroom_0026": {
+          "rgb_images": 1082,
+          "depth_images": 1086,
+          "compressed_bytes": 943426164,
+          "extracted_bytes": 1664444292
+        },
+        "bedroom_0027": {
+          "rgb_images": 1111,
+          "depth_images": 1118,
+          "compressed_bytes": 877276436,
+          "extracted_bytes": 1710832471
+        },
+        "bedroom_0028": {
+          "rgb_images": 551,
+          "depth_images": 552,
+          "compressed_bytes": 454923875,
+          "extracted_bytes": 846968049
+        },
+        "bedroom_0029": {
+          "rgb_images": 519,
+          "depth_images": 542,
+          "compressed_bytes": 453930085,
+          "extracted_bytes": 810410584
+        },
+        "bedroom_0030": {
+          "rgb_images": 272,
+          "depth_images": 312,
+          "compressed_bytes": 248344371,
+          "extracted_bytes": 442377384
+        },
+        "bedroom_0031": {
+          "rgb_images": 322,
+          "depth_images": 369,
+          "compressed_bytes": 283690688,
+          "extracted_bytes": 523479903
+        },
+        "bedroom_0032": {
+          "rgb_images": 1068,
+          "depth_images": 1065,
+          "compressed_bytes": 940763456,
+          "extracted_bytes": 1638024508
+        },
+        "bedroom_0033": {
+          "rgb_images": 1207,
+          "depth_images": 1204,
+          "compressed_bytes": 1037335713,
+          "extracted_bytes": 1852147373
+        },
+        "bedroom_0034": {
+          "rgb_images": 909,
+          "depth_images": 909,
+          "compressed_bytes": 796193562,
+          "extracted_bytes": 1396253088
+        },
+        "bedroom_0035": {
+          "rgb_images": 264,
+          "depth_images": 265,
+          "compressed_bytes": 222028464,
+          "extracted_bytes": 405426434
+        },
+        "bedroom_0036": {
+          "rgb_images": 47,
+          "depth_images": 54,
+          "compressed_bytes": 42331867,
+          "extracted_bytes": 76457542
+        },
+        "bedroom_0037": {
+          "rgb_images": 886,
+          "depth_images": 891,
+          "compressed_bytes": 784171605,
+          "extracted_bytes": 1363996437
+        },
+        "bedroom_0038": {
+          "rgb_images": 179,
+          "depth_images": 178,
+          "compressed_bytes": 153625777,
+          "extracted_bytes": 274335311
+        },
+        "bedroom_0039": {
+          "rgb_images": 265,
+          "depth_images": 270,
+          "compressed_bytes": 235346980,
+          "extracted_bytes": 410120565
+        },
+        "bedroom_0040": {
+          "rgb_images": 634,
+          "depth_images": 644,
+          "compressed_bytes": 546163868,
+          "extracted_bytes": 979988458
+        }
+      }
+    },
+    {
+      "archive": "bedrooms_part3.zip",
+      "rooms": [
+        "bedroom_0043",
+        "bedroom_0044",
+        "bedroom_0046",
+        "bedroom_0048",
+        "bedroom_0049",
+        "bedroom_0054",
+        "bedroom_0055",
+        "bedroom_0058"
+      ],
+      "members": 10347,
+      "compressed_bytes": 4323454388,
+      "extracted_bytes": 7945275010,
+      "rgb_images": 5172,
+      "depth_images": 5175,
+      "all_recordings": {
+        "bedroom_0041": {
+          "rgb_images": 544,
+          "depth_images": 544,
+          "compressed_bytes": 478426269,
+          "extracted_bytes": 835601408
+        },
+        "bedroom_0042": {
+          "rgb_images": 427,
+          "depth_images": 428,
+          "compressed_bytes": 308483587,
+          "extracted_bytes": 656500081
+        },
+        "bedroom_0043": {
+          "rgb_images": 599,
+          "depth_images": 594,
+          "compressed_bytes": 474727972,
+          "extracted_bytes": 917011083
+        },
+        "bedroom_0044": {
+          "rgb_images": 181,
+          "depth_images": 183,
+          "compressed_bytes": 159549397,
+          "extracted_bytes": 279250626
+        },
+        "bedroom_0045": {
+          "rgb_images": 143,
+          "depth_images": 161,
+          "compressed_bytes": 126270977,
+          "extracted_bytes": 230712082
+        },
+        "bedroom_0046": {
+          "rgb_images": 77,
+          "depth_images": 85,
+          "compressed_bytes": 63736894,
+          "extracted_bytes": 122808855
+        },
+        "bedroom_0047": {
+          "rgb_images": 473,
+          "depth_images": 474,
+          "compressed_bytes": 351859042,
+          "extracted_bytes": 727157553
+        },
+        "bedroom_0048": {
+          "rgb_images": 1481,
+          "depth_images": 1479,
+          "compressed_bytes": 1209752451,
+          "extracted_bytes": 2273552623
+        },
+        "bedroom_0049": {
+          "rgb_images": 624,
+          "depth_images": 627,
+          "compressed_bytes": 508137545,
+          "extracted_bytes": 959864354
+        },
+        "bedroom_0050": {
+          "rgb_images": 1370,
+          "depth_images": 1369,
+          "compressed_bytes": 1147254044,
+          "extracted_bytes": 2103749423
+        },
+        "bedroom_0051": {
+          "rgb_images": 1560,
+          "depth_images": 1573,
+          "compressed_bytes": 1344218681,
+          "extracted_bytes": 2404197341
+        },
+        "bedroom_0052": {
+          "rgb_images": 1543,
+          "depth_images": 1541,
+          "compressed_bytes": 1257477144,
+          "extracted_bytes": 2368868542
+        },
+        "bedroom_0053": {
+          "rgb_images": 772,
+          "depth_images": 776,
+          "compressed_bytes": 687371075,
+          "extracted_bytes": 1188274372
+        },
+        "bedroom_0054": {
+          "rgb_images": 830,
+          "depth_images": 827,
+          "compressed_bytes": 704371566,
+          "extracted_bytes": 1273063309
+        },
+        "bedroom_0055": {
+          "rgb_images": 285,
+          "depth_images": 283,
+          "compressed_bytes": 219156669,
+          "extracted_bytes": 436540286
+        },
+        "bedroom_0056a": {
+          "rgb_images": 796,
+          "depth_images": 800,
+          "compressed_bytes": 661396781,
+          "extracted_bytes": 1225139140
+        },
+        "bedroom_0056b": {
+          "rgb_images": 347,
+          "depth_images": 347,
+          "compressed_bytes": 296021926,
+          "extracted_bytes": 533003104
+        },
+        "bedroom_0057": {
+          "rgb_images": 302,
+          "depth_images": 311,
+          "compressed_bytes": 264692366,
+          "extracted_bytes": 469034568
+        },
+        "bedroom_0058": {
+          "rgb_images": 1095,
+          "depth_images": 1097,
+          "compressed_bytes": 984021894,
+          "extracted_bytes": 1683183874
+        },
+        "bedroom_0059": {
+          "rgb_images": 677,
+          "depth_images": 679,
+          "compressed_bytes": 606215907,
+          "extracted_bytes": 1040581811
+        },
+        "bedroom_0060": {
+          "rgb_images": 737,
+          "depth_images": 740,
+          "compressed_bytes": 628864644,
+          "extracted_bytes": 1133898835
+        }
+      }
+    },
+    {
+      "archive": "bedrooms_part4.zip",
+      "rooms": [
+        "bedroom_0061",
+        "bedroom_0064",
+        "bedroom_0068",
+        "bedroom_0070",
+        "bedroom_0073",
+        "bedroom_0075",
+        "bedroom_0077"
+      ],
+      "members": 8646,
+      "compressed_bytes": 3531624944,
+      "extracted_bytes": 6638115950,
+      "rgb_images": 4316,
+      "depth_images": 4330,
+      "all_recordings": {
+        "bedroom_0061": {
+          "rgb_images": 525,
+          "depth_images": 525,
+          "compressed_bytes": 446359383,
+          "extracted_bytes": 806416800
+        },
+        "bedroom_0062": {
+          "rgb_images": 1138,
+          "depth_images": 1133,
+          "compressed_bytes": 960926111,
+          "extracted_bytes": 1744932331
+        },
+        "bedroom_0063": {
+          "rgb_images": 1038,
+          "depth_images": 1044,
+          "compressed_bytes": 901337840,
+          "extracted_bytes": 1598087718
+        },
+        "bedroom_0064": {
+          "rgb_images": 262,
+          "depth_images": 263,
+          "compressed_bytes": 200195641,
+          "extracted_bytes": 403054801
+        },
+        "bedroom_0065": {
+          "rgb_images": 323,
+          "depth_images": 324,
+          "compressed_bytes": 239503776,
+          "extracted_bytes": 496752753
+        },
+        "bedroom_0066": {
+          "rgb_images": 441,
+          "depth_images": 441,
+          "compressed_bytes": 373341299,
+          "extracted_bytes": 676644625
+        },
+        "bedroom_0067a": {
+          "rgb_images": 328,
+          "depth_images": 329,
+          "compressed_bytes": 248148676,
+          "extracted_bytes": 503511298
+        },
+        "bedroom_0067b": {
+          "rgb_images": 238,
+          "depth_images": 243,
+          "compressed_bytes": 195290936,
+          "extracted_bytes": 368647701
+        },
+        "bedroom_0068": {
+          "rgb_images": 793,
+          "depth_images": 803,
+          "compressed_bytes": 638100841,
+          "extracted_bytes": 1224217546
+        },
+        "bedroom_0069": {
+          "rgb_images": 886,
+          "depth_images": 887,
+          "compressed_bytes": 730428342,
+          "extracted_bytes": 1361538769
+        },
+        "bedroom_0070": {
+          "rgb_images": 338,
+          "depth_images": 343,
+          "compressed_bytes": 264679577,
+          "extracted_bytes": 522250901
+        },
+        "bedroom_0071": {
+          "rgb_images": 1338,
+          "depth_images": 1337,
+          "compressed_bytes": 949040605,
+          "extracted_bytes": 2054596399
+        },
+        "bedroom_0072": {
+          "rgb_images": 1298,
+          "depth_images": 1298,
+          "compressed_bytes": 1158600124,
+          "extracted_bytes": 1993769536
+        },
+        "bedroom_0073": {
+          "rgb_images": 533,
+          "depth_images": 532,
+          "compressed_bytes": 456499124,
+          "extracted_bytes": 818090639
+        },
+        "bedroom_0074": {
+          "rgb_images": 934,
+          "depth_images": 938,
+          "compressed_bytes": 823294652,
+          "extracted_bytes": 1436722421
+        },
+        "bedroom_0075": {
+          "rgb_images": 756,
+          "depth_images": 755,
+          "compressed_bytes": 690866554,
+          "extracted_bytes": 1160625775
+        },
+        "bedroom_0077": {
+          "rgb_images": 1109,
+          "depth_images": 1109,
+          "compressed_bytes": 834923824,
+          "extracted_bytes": 1703459488
+        },
+        "bedroom_0078": {
+          "rgb_images": 1198,
+          "depth_images": 1197,
+          "compressed_bytes": 960849459,
+          "extracted_bytes": 1839551919
+        },
+        "bedroom_0079": {
+          "rgb_images": 421,
+          "depth_images": 432,
+          "compressed_bytes": 374582202,
+          "extracted_bytes": 653428059
+        },
+        "bedroom_0080": {
+          "rgb_images": 471,
+          "depth_images": 504,
+          "compressed_bytes": 432320341,
+          "extracted_bytes": 743181568
+        }
+      }
+    },
+    {
+      "archive": "bedrooms_part5.zip",
+      "rooms": [
+        "bedroom_0083",
+        "bedroom_0084",
+        "bedroom_0085",
+        "bedroom_0087",
+        "bedroom_0088",
+        "bedroom_0089",
+        "bedroom_0091",
+        "bedroom_0092",
+        "bedroom_0093",
+        "bedroom_0095",
+        "bedroom_0099"
+      ],
+      "members": 16720,
+      "compressed_bytes": 7026755094,
+      "extracted_bytes": 12838532313,
+      "rgb_images": 8356,
+      "depth_images": 8364,
+      "all_recordings": {
+        "bedroom_0081": {
+          "rgb_images": 329,
+          "depth_images": 352,
+          "compressed_bytes": 268454219,
+          "extracted_bytes": 519486119
+        },
+        "bedroom_0082": {
+          "rgb_images": 441,
+          "depth_images": 443,
+          "compressed_bytes": 344151136,
+          "extracted_bytes": 678618946
+        },
+        "bedroom_0083": {
+          "rgb_images": 668,
+          "depth_images": 673,
+          "compressed_bytes": 599756917,
+          "extracted_bytes": 1028862918
+        },
+        "bedroom_0084": {
+          "rgb_images": 1220,
+          "depth_images": 1214,
+          "compressed_bytes": 997721574,
+          "extracted_bytes": 1870272538
+        },
+        "bedroom_0085": {
+          "rgb_images": 1108,
+          "depth_images": 1102,
+          "compressed_bytes": 973908477,
+          "extracted_bytes": 1698236954
+        },
+        "bedroom_0086": {
+          "rgb_images": 924,
+          "depth_images": 927,
+          "compressed_bytes": 721627208,
+          "extracted_bytes": 1421136819
+        },
+        "bedroom_0087": {
+          "rgb_images": 571,
+          "depth_images": 575,
+          "compressed_bytes": 422549739,
+          "extracted_bytes": 879101843
+        },
+        "bedroom_0088": {
+          "rgb_images": 1030,
+          "depth_images": 1029,
+          "compressed_bytes": 906218982,
+          "extracted_bytes": 1581498543
+        },
+        "bedroom_0089": {
+          "rgb_images": 781,
+          "depth_images": 781,
+          "compressed_bytes": 583979163,
+          "extracted_bytes": 1199640992
+        },
+        "bedroom_0090": {
+          "rgb_images": 272,
+          "depth_images": 272,
+          "compressed_bytes": 205889895,
+          "extracted_bytes": 417800704
+        },
+        "bedroom_0091": {
+          "rgb_images": 278,
+          "depth_images": 277,
+          "compressed_bytes": 250461556,
+          "extracted_bytes": 426402479
+        },
+        "bedroom_0092": {
+          "rgb_images": 412,
+          "depth_images": 415,
+          "compressed_bytes": 382906698,
+          "extracted_bytes": 633930660
+        },
+        "bedroom_0093": {
+          "rgb_images": 776,
+          "depth_images": 779,
+          "compressed_bytes": 653188277,
+          "extracted_bytes": 1193804083
+        },
+        "bedroom_0094": {
+          "rgb_images": 317,
+          "depth_images": 320,
+          "compressed_bytes": 256123313,
+          "extracted_bytes": 488765395
+        },
+        "bedroom_0095": {
+          "rgb_images": 938,
+          "depth_images": 941,
+          "compressed_bytes": 816097692,
+          "extracted_bytes": 1442641267
+        },
+        "bedroom_0096": {
+          "rgb_images": 675,
+          "depth_images": 671,
+          "compressed_bytes": 522974732,
+          "extracted_bytes": 1034363932
+        },
+        "bedroom_0097": {
+          "rgb_images": 466,
+          "depth_images": 470,
+          "compressed_bytes": 399597349,
+          "extracted_bytes": 718248580
+        },
+        "bedroom_0098": {
+          "rgb_images": 560,
+          "depth_images": 559,
+          "compressed_bytes": 468358672,
+          "extracted_bytes": 859563503
+        },
+        "bedroom_0099": {
+          "rgb_images": 574,
+          "depth_images": 578,
+          "compressed_bytes": 439966019,
+          "extracted_bytes": 884140036
+        },
+        "bedroom_0100": {
+          "rgb_images": 525,
+          "depth_images": 523,
+          "compressed_bytes": 383970937,
+          "extracted_bytes": 804819311
+        }
+      }
+    },
+    {
+      "archive": "bedrooms_part6.zip",
+      "rooms": [
+        "bedroom_0101",
+        "bedroom_0102",
+        "bedroom_0103",
+        "bedroom_0105",
+        "bedroom_0108",
+        "bedroom_0109",
+        "bedroom_0110",
+        "bedroom_0111",
+        "bedroom_0112",
+        "bedroom_0114",
+        "bedroom_0115",
+        "bedroom_0117",
+        "bedroom_0119"
+      ],
+      "members": 19686,
+      "compressed_bytes": 7760948594,
+      "extracted_bytes": 15112113749,
+      "rgb_images": 9824,
+      "depth_images": 9862,
+      "all_recordings": {
+        "bedroom_0101": {
+          "rgb_images": 954,
+          "depth_images": 956,
+          "compressed_bytes": 743418467,
+          "extracted_bytes": 1466390355
+        },
+        "bedroom_0102": {
+          "rgb_images": 637,
+          "depth_images": 636,
+          "compressed_bytes": 588379357,
+          "extracted_bytes": 977837967
+        },
+        "bedroom_0103": {
+          "rgb_images": 944,
+          "depth_images": 938,
+          "compressed_bytes": 737696504,
+          "extracted_bytes": 1446327706
+        },
+        "bedroom_0104": {
+          "rgb_images": 860,
+          "depth_images": 860,
+          "compressed_bytes": 693172306,
+          "extracted_bytes": 1320987520
+        },
+        "bedroom_0105": {
+          "rgb_images": 257,
+          "depth_images": 256,
+          "compressed_bytes": 195738842,
+          "extracted_bytes": 394145807
+        },
+        "bedroom_0106": {
+          "rgb_images": 1050,
+          "depth_images": 1052,
+          "compressed_bytes": 843525301,
+          "extracted_bytes": 1614062434
+        },
+        "bedroom_0107": {
+          "rgb_images": 378,
+          "depth_images": 375,
+          "compressed_bytes": 312253922,
+          "extracted_bytes": 578776845
+        },
+        "bedroom_0108": {
+          "rgb_images": 355,
+          "depth_images": 355,
+          "compressed_bytes": 316539269,
+          "extracted_bytes": 545291360
+        },
+        "bedroom_0109": {
+          "rgb_images": 1098,
+          "depth_images": 1102,
+          "compressed_bytes": 834315464,
+          "extracted_bytes": 1689020804
+        },
+        "bedroom_0110": {
+          "rgb_images": 1397,
+          "depth_images": 1399,
+          "compressed_bytes": 1021957839,
+          "extracted_bytes": 2147065538
+        },
+        "bedroom_0111": {
+          "rgb_images": 431,
+          "depth_images": 430,
+          "compressed_bytes": 350901812,
+          "extracted_bytes": 660923838
+        },
+        "bedroom_0112": {
+          "rgb_images": 435,
+          "depth_images": 437,
+          "compressed_bytes": 336788620,
+          "extracted_bytes": 669402754
+        },
+        "bedroom_0113": {
+          "rgb_images": 821,
+          "depth_images": 828,
+          "compressed_bytes": 695091186,
+          "extracted_bytes": 1265383191
+        },
+        "bedroom_0114": {
+          "rgb_images": 1379,
+          "depth_images": 1382,
+          "compressed_bytes": 1070046179,
+          "extracted_bytes": 2120031379
+        },
+        "bedroom_0115": {
+          "rgb_images": 1039,
+          "depth_images": 1040,
+          "compressed_bytes": 814168733,
+          "extracted_bytes": 1596043744
+        },
+        "bedroom_0116": {
+          "rgb_images": 101,
+          "depth_images": 99,
+          "compressed_bytes": 84670193,
+          "extracted_bytes": 153910398
+        },
+        "bedroom_0117": {
+          "rgb_images": 638,
+          "depth_images": 653,
+          "compressed_bytes": 532007304,
+          "extracted_bytes": 989204671
+        },
+        "bedroom_0118": {
+          "rgb_images": 212,
+          "depth_images": 218,
+          "compressed_bytes": 181632387,
+          "extracted_bytes": 329325286
+        },
+        "bedroom_0119": {
+          "rgb_images": 260,
+          "depth_images": 278,
+          "compressed_bytes": 218990204,
+          "extracted_bytes": 410427826
+        },
+        "bedroom_0120": {
+          "rgb_images": 644,
+          "depth_images": 651,
+          "compressed_bytes": 554275003,
+          "extracted_bytes": 993505527
+        }
+      }
+    },
+    {
+      "archive": "bedrooms_part7.zip",
+      "rooms": [
+        "bedroom_0121",
+        "bedroom_0122",
+        "bedroom_0123",
+        "bedroom_0127",
+        "bedroom_0128",
+        "bedroom_0131",
+        "bedroom_0133",
+        "bedroom_0134",
+        "bedroom_0135",
+        "bedroom_0137",
+        "bedroom_0139"
+      ],
+      "members": 12130,
+      "compressed_bytes": 4936147954,
+      "extracted_bytes": 9306609185,
+      "rgb_images": 6042,
+      "depth_images": 6088,
+      "all_recordings": {
+        "bedroom_0121": {
+          "rgb_images": 239,
+          "depth_images": 252,
+          "compressed_bytes": 194904970,
+          "extracted_bytes": 375099069
+        },
+        "bedroom_0122": {
+          "rgb_images": 118,
+          "depth_images": 120,
+          "compressed_bytes": 102753656,
+          "extracted_bytes": 182480610
+        },
+        "bedroom_0123": {
+          "rgb_images": 80,
+          "depth_images": 89,
+          "compressed_bytes": 70147959,
+          "extracted_bytes": 127490698
+        },
+        "bedroom_0124": {
+          "rgb_images": 272,
+          "depth_images": 274,
+          "compressed_bytes": 221491633,
+          "extracted_bytes": 419029538
+        },
+        "bedroom_0125a": {
+          "rgb_images": 233,
+          "depth_images": 234,
+          "compressed_bytes": 205366232,
+          "extracted_bytes": 358509873
+        },
+        "bedroom_0125b": {
+          "rgb_images": 694,
+          "depth_images": 696,
+          "compressed_bytes": 565496824,
+          "extracted_bytes": 1067235042
+        },
+        "bedroom_0126": {
+          "rgb_images": 492,
+          "depth_images": 499,
+          "compressed_bytes": 402251472,
+          "extracted_bytes": 759451110
+        },
+        "bedroom_0127": {
+          "rgb_images": 829,
+          "depth_images": 830,
+          "compressed_bytes": 666789582,
+          "extracted_bytes": 1273063330
+        },
+        "bedroom_0128": {
+          "rgb_images": 781,
+          "depth_images": 782,
+          "compressed_bytes": 647022020,
+          "extracted_bytes": 1200255409
+        },
+        "bedroom_0129": {
+          "rgb_images": 685,
+          "depth_images": 684,
+          "compressed_bytes": 509254473,
+          "extracted_bytes": 1050649984
+        },
+        "bedroom_0130": {
+          "rgb_images": 693,
+          "depth_images": 693,
+          "compressed_bytes": 578736866,
+          "extracted_bytes": 1064470176
+        },
+        "bedroom_0131": {
+          "rgb_images": 886,
+          "depth_images": 886,
+          "compressed_bytes": 773547673,
+          "extracted_bytes": 1360924352
+        },
+        "bedroom_0132": {
+          "rgb_images": 341,
+          "depth_images": 345,
+          "compressed_bytes": 284832379,
+          "extracted_bytes": 526244580
+        },
+        "bedroom_0133a": {
+          "rgb_images": 547,
+          "depth_images": 549,
+          "compressed_bytes": 434212214,
+          "extracted_bytes": 841438338
+        },
+        "bedroom_0133b": {
+          "rgb_images": 336,
+          "depth_images": 336,
+          "compressed_bytes": 295330667,
+          "extracted_bytes": 516106752
+        },
+        "bedroom_0134a": {
+          "rgb_images": 166,
+          "depth_images": 171,
+          "compressed_bytes": 111837723,
+          "extracted_bytes": 258053397
+        },
+        "bedroom_0134b": {
+          "rgb_images": 290,
+          "depth_images": 294,
+          "compressed_bytes": 198065581,
+          "extracted_bytes": 447906948
+        },
+        "bedroom_0135": {
+          "rgb_images": 621,
+          "depth_images": 627,
+          "compressed_bytes": 477445189,
+          "extracted_bytes": 957562374
+        },
+        "bedroom_0136": {
+          "rgb_images": 1147,
+          "depth_images": 1148,
+          "compressed_bytes": 867198043,
+          "extracted_bytes": 1762443121
+        },
+        "bedroom_0137": {
+          "rgb_images": 646,
+          "depth_images": 650,
+          "compressed_bytes": 542409080,
+          "extracted_bytes": 994734340
+        },
+        "bedroom_0138": {
+          "rgb_images": 747,
+          "depth_images": 754,
+          "compressed_bytes": 562165398,
+          "extracted_bytes": 1151716823
+        },
+        "bedroom_0139": {
+          "rgb_images": 503,
+          "depth_images": 502,
+          "compressed_bytes": 421681640,
+          "extracted_bytes": 771493568
+        },
+        "bedroom_0140": {
+          "rgb_images": 1267,
+          "depth_images": 1269,
+          "compressed_bytes": 1086670722,
+          "extracted_bytes": 1947381378
+        }
+      }
+    },
+    {
+      "archive": "bookstore_part1.zip",
+      "rooms": [
+        "bookstore_0001"
+      ],
+      "members": 15449,
+      "compressed_bytes": 7136108432,
+      "extracted_bytes": 11862713742,
+      "rgb_images": 7717,
+      "depth_images": 7732,
+      "all_recordings": {
+        "bookstore_0001a": {
+          "rgb_images": 2849,
+          "depth_images": 2852,
+          "compressed_bytes": 2665865218,
+          "extracted_bytes": 4377998419
+        },
+        "bookstore_0001b": {
+          "rgb_images": 3353,
+          "depth_images": 3361,
+          "compressed_bytes": 3136544404,
+          "extracted_bytes": 5155169175
+        },
+        "bookstore_0001c": {
+          "rgb_images": 1515,
+          "depth_images": 1519,
+          "compressed_bytes": 1333698810,
+          "extracted_bytes": 2329546148
+        },
+        "bookstore_0001d": {
+          "rgb_images": 2543,
+          "depth_images": 2545,
+          "compressed_bytes": 2196969528,
+          "extracted_bytes": 3907358210
+        }
+      }
+    },
+    {
+      "archive": "bookstore_part2.zip",
+      "rooms": [],
+      "members": 0,
+      "compressed_bytes": 0,
+      "extracted_bytes": 0,
+      "rgb_images": 0,
+      "depth_images": 0,
+      "all_recordings": {
+        "bookstore_0001e": {
+          "rgb_images": 1652,
+          "depth_images": 1655,
+          "compressed_bytes": 1477631933,
+          "extracted_bytes": 2539368115
+        },
+        "bookstore_0001f": {
+          "rgb_images": 3670,
+          "depth_images": 3660,
+          "compressed_bytes": 3395218018,
+          "extracted_bytes": 5631093270
+        },
+        "bookstore_0001g": {
+          "rgb_images": 1974,
+          "depth_images": 1977,
+          "compressed_bytes": 1696554810,
+          "extracted_bytes": 3033970419
+        },
+        "bookstore_0001h": {
+          "rgb_images": 1239,
+          "depth_images": 1240,
+          "compressed_bytes": 1085117360,
+          "extracted_bytes": 1903758065
+        }
+      }
+    },
+    {
+      "archive": "bookstore_part3.zip",
+      "rooms": [
+        "bookstore_0001"
+      ],
+      "members": 9951,
+      "compressed_bytes": 4537685724,
+      "extracted_bytes": 7655853429,
+      "rgb_images": 5020,
+      "depth_images": 4931,
+      "all_recordings": {
+        "bookstore_0001i": {
+          "rgb_images": 1209,
+          "depth_images": 1204,
+          "compressed_bytes": 1086375739,
+          "extracted_bytes": 1853990603
+        },
+        "bookstore_0001j": {
+          "rgb_images": 2231,
+          "depth_images": 2229,
+          "compressed_bytes": 2000943892,
+          "extracted_bytes": 3425658558
+        },
+        "bookstore_0001k": {
+          "rgb_images": 1442,
+          "depth_images": 1438,
+          "compressed_bytes": 1241971750,
+          "extracted_bytes": 2212332523
+        },
+        "bookstore_0001l": {
+          "rgb_images": 933,
+          "depth_images": 934,
+          "compressed_bytes": 859756320,
+          "extracted_bytes": 1433556128
+        },
+        "bookstore_0001m": {
+          "rgb_images": 2645,
+          "depth_images": 2559,
+          "compressed_bytes": 2435957654,
+          "extracted_bytes": 4009964778
+        }
+      }
+    },
+    {
+      "archive": "cafe.zip",
+      "rooms": [],
+      "members": 0,
+      "compressed_bytes": 0,
+      "extracted_bytes": 0,
+      "rgb_images": 0,
+      "depth_images": 0,
+      "all_recordings": {
+        "cafe_0001a": {
+          "rgb_images": 627,
+          "depth_images": 630,
+          "compressed_bytes": 530376069,
+          "extracted_bytes": 964935315
+        },
+        "cafe_0001b": {
+          "rgb_images": 515,
+          "depth_images": 520,
+          "compressed_bytes": 469984448,
+          "extracted_bytes": 794128565
+        },
+        "cafe_0001c": {
+          "rgb_images": 781,
+          "depth_images": 783,
+          "compressed_bytes": 664248914,
+          "extracted_bytes": 1200869826
+        }
+      }
+    },
+    {
+      "archive": "classrooms.zip",
+      "rooms": [
+        "classroom_0001",
+        "classroom_0007",
+        "classroom_0008",
+        "classroom_0009",
+        "classroom_0014",
+        "classroom_0015",
+        "classroom_0017",
+        "classroom_0023",
+        "classroom_0024",
+        "classroom_0026"
+      ],
+      "members": 14735,
+      "compressed_bytes": 6145539394,
+      "extracted_bytes": 11315640567,
+      "rgb_images": 7364,
+      "depth_images": 7371,
+      "all_recordings": {
+        "classroom_0001a": {
+          "rgb_images": 630,
+          "depth_images": 631,
+          "compressed_bytes": 512478576,
+          "extracted_bytes": 968314577
+        },
+        "classroom_0001b": {
+          "rgb_images": 686,
+          "depth_images": 688,
+          "compressed_bytes": 584440272,
+          "extracted_bytes": 1054946786
+        },
+        "classroom_0003": {
+          "rgb_images": 750,
+          "depth_images": 753,
+          "compressed_bytes": 657147840,
+          "extracted_bytes": 1153867251
+        },
+        "classroom_0004": {
+          "rgb_images": 760,
+          "depth_images": 760,
+          "compressed_bytes": 620527473,
+          "extracted_bytes": 1167384320
+        },
+        "classroom_0005": {
+          "rgb_images": 340,
+          "depth_images": 339,
+          "compressed_bytes": 295965031,
+          "extracted_bytes": 521636463
+        },
+        "classroom_0006": {
+          "rgb_images": 1451,
+          "depth_images": 1463,
+          "compressed_bytes": 1117315326,
+          "extracted_bytes": 2236155436
+        },
+        "classroom_0007": {
+          "rgb_images": 949,
+          "depth_images": 949,
+          "compressed_bytes": 731733498,
+          "extracted_bytes": 1457694368
+        },
+        "classroom_0008": {
+          "rgb_images": 684,
+          "depth_images": 684,
+          "compressed_bytes": 553610204,
+          "extracted_bytes": 1050645888
+        },
+        "classroom_0009": {
+          "rgb_images": 272,
+          "depth_images": 279,
+          "compressed_bytes": 227352560,
+          "extracted_bytes": 422101623
+        },
+        "classroom_0010": {
+          "rgb_images": 541,
+          "depth_images": 543,
+          "compressed_bytes": 451256833,
+          "extracted_bytes": 832222146
+        },
+        "classroom_0011": {
+          "rgb_images": 520,
+          "depth_images": 521,
+          "compressed_bytes": 447134369,
+          "extracted_bytes": 799351057
+        },
+        "classroom_0012": {
+          "rgb_images": 368,
+          "depth_images": 370,
+          "compressed_bytes": 296362480,
+          "extracted_bytes": 566488610
+        },
+        "classroom_0013": {
+          "rgb_images": 506,
+          "depth_images": 509,
+          "compressed_bytes": 428599063,
+          "extracted_bytes": 779067234
+        },
+        "classroom_0014": {
+          "rgb_images": 683,
+          "depth_images": 683,
+          "compressed_bytes": 610977852,
+          "extracted_bytes": 1049109856
+        },
+        "classroom_0015": {
+          "rgb_images": 506,
+          "depth_images": 502,
+          "compressed_bytes": 436915137,
+          "extracted_bytes": 774774524
+        },
+        "classroom_0016": {
+          "rgb_images": 565,
+          "depth_images": 567,
+          "compressed_bytes": 495648098,
+          "extracted_bytes": 869086914
+        },
+        "classroom_0017": {
+          "rgb_images": 740,
+          "depth_images": 746,
+          "compressed_bytes": 628752151,
+          "extracted_bytes": 1140350182
+        },
+        "classroom_0018": {
+          "rgb_images": 383,
+          "depth_images": 383,
+          "compressed_bytes": 341212923,
+          "extracted_bytes": 588300256
+        },
+        "classroom_0019": {
+          "rgb_images": 97,
+          "depth_images": 98,
+          "compressed_bytes": 86044482,
+          "extracted_bytes": 149572640
+        },
+        "classroom_0020": {
+          "rgb_images": 381,
+          "depth_images": 383,
+          "compressed_bytes": 328976306,
+          "extracted_bytes": 586457026
+        },
+        "classroom_0021": {
+          "rgb_images": 723,
+          "depth_images": 723,
+          "compressed_bytes": 440941129,
+          "extracted_bytes": 1110551136
+        },
+        "classroom_0022": {
+          "rgb_images": 843,
+          "depth_images": 841,
+          "compressed_bytes": 738561729,
+          "extracted_bytes": 1293646142
+        },
+        "classroom_0023": {
+          "rgb_images": 632,
+          "depth_images": 629,
+          "compressed_bytes": 548899438,
+          "extracted_bytes": 968928973
+        },
+        "classroom_0024": {
+          "rgb_images": 1005,
+          "depth_images": 1004,
+          "compressed_bytes": 825050844,
+          "extracted_bytes": 1543097743
+        },
+        "classroom_0025": {
+          "rgb_images": 1252,
+          "depth_images": 1253,
+          "compressed_bytes": 1070041177,
+          "extracted_bytes": 1923726481
+        },
+        "classroom_0026": {
+          "rgb_images": 577,
+          "depth_images": 576,
+          "compressed_bytes": 485328862,
+          "extracted_bytes": 885676047
+        }
+      }
+    },
+    {
+      "archive": "dining_rooms_part1.zip",
+      "rooms": [
+        "dining_room_0003",
+        "dining_room_0005",
+        "dining_room_0006",
+        "dining_room_0009",
+        "dining_room_0011",
+        "dining_room_0017",
+        "dining_room_0018"
+      ],
+      "members": 11576,
+      "compressed_bytes": 5025514962,
+      "extracted_bytes": 8884634468,
+      "rgb_images": 5771,
+      "depth_images": 5805,
+      "all_recordings": {
+        "dining_room_0001a": {
+          "rgb_images": 354,
+          "depth_images": 353,
+          "compressed_bytes": 299116283,
+          "extracted_bytes": 543140911
+        },
+        "dining_room_0001b": {
+          "rgb_images": 1706,
+          "depth_images": 1708,
+          "compressed_bytes": 1484796278,
+          "extracted_bytes": 2621699426
+        },
+        "dining_room_0002": {
+          "rgb_images": 110,
+          "depth_images": 126,
+          "compressed_bytes": 95760075,
+          "extracted_bytes": 178794192
+        },
+        "dining_room_0003": {
+          "rgb_images": 1297,
+          "depth_images": 1297,
+          "compressed_bytes": 1107337163,
+          "extracted_bytes": 1992233504
+        },
+        "dining_room_0004": {
+          "rgb_images": 864,
+          "depth_images": 871,
+          "compressed_bytes": 763784424,
+          "extracted_bytes": 1331432567
+        },
+        "dining_room_0005": {
+          "rgb_images": 1078,
+          "depth_images": 1073,
+          "compressed_bytes": 945560231,
+          "extracted_bytes": 1652680284
+        },
+        "dining_room_0006": {
+          "rgb_images": 253,
+          "depth_images": 258,
+          "compressed_bytes": 204651896,
+          "extracted_bytes": 391688181
+        },
+        "dining_room_0007": {
+          "rgb_images": 1662,
+          "depth_images": 1667,
+          "compressed_bytes": 1421399612,
+          "extracted_bytes": 2555957269
+        },
+        "dining_room_0008": {
+          "rgb_images": 1420,
+          "depth_images": 1419,
+          "compressed_bytes": 1167470043,
+          "extracted_bytes": 2180551023
+        },
+        "dining_room_0009": {
+          "rgb_images": 317,
+          "depth_images": 324,
+          "compressed_bytes": 263165468,
+          "extracted_bytes": 491128840
+        },
+        "dining_room_0010": {
+          "rgb_images": 779,
+          "depth_images": 795,
+          "compressed_bytes": 646758592,
+          "extracted_bytes": 1205477985
+        },
+        "dining_room_0011": {
+          "rgb_images": 636,
+          "depth_images": 640,
+          "compressed_bytes": 563345157,
+          "extracted_bytes": 979374020
+        },
+        "dining_room_0012": {
+          "rgb_images": 1635,
+          "depth_images": 1641,
+          "compressed_bytes": 1349037243,
+          "extracted_bytes": 2515098822
+        },
+        "dining_room_0013": {
+          "rgb_images": 1432,
+          "depth_images": 1427,
+          "compressed_bytes": 1227764672,
+          "extracted_bytes": 2195976860
+        },
+        "dining_room_0014": {
+          "rgb_images": 870,
+          "depth_images": 875,
+          "compressed_bytes": 655342645,
+          "extracted_bytes": 1339419925
+        },
+        "dining_room_0015": {
+          "rgb_images": 2014,
+          "depth_images": 2017,
+          "compressed_bytes": 1717960353,
+          "extracted_bytes": 3095411699
+        },
+        "dining_room_0016": {
+          "rgb_images": 1527,
+          "depth_images": 1528,
+          "compressed_bytes": 1291499457,
+          "extracted_bytes": 2346135281
+        },
+        "dining_room_0017": {
+          "rgb_images": 626,
+          "depth_images": 635,
+          "compressed_bytes": 562401825,
+          "extracted_bytes": 966684360
+        },
+        "dining_room_0018": {
+          "rgb_images": 1564,
+          "depth_images": 1578,
+          "compressed_bytes": 1379053222,
+          "extracted_bytes": 2410845279
+        },
+        "dining_room_0019": {
+          "rgb_images": 1204,
+          "depth_images": 1213,
+          "compressed_bytes": 944045243,
+          "extracted_bytes": 1854912281
+        }
+      }
+    },
+    {
+      "archive": "dining_rooms_part2.zip",
+      "rooms": [
+        "dining_room_0020",
+        "dining_room_0021",
+        "dining_room_0022",
+        "dining_room_0025",
+        "dining_room_0026",
+        "dining_room_0030",
+        "dining_room_0032",
+        "dining_room_0035",
+        "dining_room_0036",
+        "dining_room_0038"
+      ],
+      "members": 32130,
+      "compressed_bytes": 13649888790,
+      "extracted_bytes": 24659503187,
+      "rgb_images": 16016,
+      "depth_images": 16114,
+      "all_recordings": {
+        "dining_room_0020": {
+          "rgb_images": 1583,
+          "depth_images": 1589,
+          "compressed_bytes": 1413755697,
+          "extracted_bytes": 2434377271
+        },
+        "dining_room_0021": {
+          "rgb_images": 1129,
+          "depth_images": 1136,
+          "compressed_bytes": 980133037,
+          "extracted_bytes": 1737559432
+        },
+        "dining_room_0022": {
+          "rgb_images": 987,
+          "depth_images": 994,
+          "compressed_bytes": 878221163,
+          "extracted_bytes": 1520364503
+        },
+        "dining_room_0023": {
+          "rgb_images": 1296,
+          "depth_images": 1303,
+          "compressed_bytes": 990307986,
+          "extracted_bytes": 1994998391
+        },
+        "dining_room_0024": {
+          "rgb_images": 1301,
+          "depth_images": 1303,
+          "compressed_bytes": 998702205,
+          "extracted_bytes": 1999606466
+        },
+        "dining_room_0025": {
+          "rgb_images": 1503,
+          "depth_images": 1517,
+          "compressed_bytes": 1302255921,
+          "extracted_bytes": 2317257934
+        },
+        "dining_room_0026a": {
+          "rgb_images": 1279,
+          "depth_images": 1280,
+          "compressed_bytes": 1018810285,
+          "extracted_bytes": 1965199345
+        },
+        "dining_room_0026b": {
+          "rgb_images": 1171,
+          "depth_images": 1170,
+          "compressed_bytes": 961257652,
+          "extracted_bytes": 1798079055
+        },
+        "dining_room_0028": {
+          "rgb_images": 1078,
+          "depth_images": 1082,
+          "compressed_bytes": 847496261,
+          "extracted_bytes": 1658300164
+        },
+        "dining_room_0029": {
+          "rgb_images": 985,
+          "depth_images": 1034,
+          "compressed_bytes": 875328318,
+          "extracted_bytes": 1543097953
+        },
+        "dining_room_0030": {
+          "rgb_images": 1171,
+          "depth_images": 1182,
+          "compressed_bytes": 1038200336,
+          "extracted_bytes": 1805452059
+        },
+        "dining_room_0031": {
+          "rgb_images": 2888,
+          "depth_images": 2878,
+          "compressed_bytes": 2337313159,
+          "extracted_bytes": 4429047879
+        },
+        "dining_room_0032": {
+          "rgb_images": 1856,
+          "depth_images": 1859,
+          "compressed_bytes": 1433886313,
+          "extracted_bytes": 2852718643
+        },
+        "dining_room_0033": {
+          "rgb_images": 1385,
+          "depth_images": 1387,
+          "compressed_bytes": 1161826958,
+          "extracted_bytes": 2128633154
+        },
+        "dining_room_0034": {
+          "rgb_images": 1622,
+          "depth_images": 1628,
+          "compressed_bytes": 1238175546,
+          "extracted_bytes": 2494208791
+        },
+        "dining_room_0035": {
+          "rgb_images": 1515,
+          "depth_images": 1530,
+          "compressed_bytes": 1248971170,
+          "extracted_bytes": 2336304735
+        },
+        "dining_room_0036": {
+          "rgb_images": 2560,
+          "depth_images": 2591,
+          "compressed_bytes": 2247659951,
+          "extracted_bytes": 3951260158
+        },
+        "dining_room_0037": {
+          "rgb_images": 1249,
+          "depth_images": 1249,
+          "compressed_bytes": 1119587398,
+          "extracted_bytes": 1918503968
+        },
+        "dining_room_0038": {
+          "rgb_images": 1262,
+          "depth_images": 1266,
+          "compressed_bytes": 1126737265,
+          "extracted_bytes": 1940930052
+        }
+      }
+    },
+    {
+      "archive": "furniture_stores.zip",
+      "rooms": [],
+      "members": 0,
+      "compressed_bytes": 0,
+      "extracted_bytes": 0,
+      "rgb_images": 0,
+      "depth_images": 0,
+      "all_recordings": {
+        "furniture_store_0001a": {
+          "rgb_images": 392,
+          "depth_images": 393,
+          "compressed_bytes": 327665022,
+          "extracted_bytes": 602738961
+        },
+        "furniture_store_0001b": {
+          "rgb_images": 722,
+          "depth_images": 729,
+          "compressed_bytes": 619359423,
+          "extracted_bytes": 1113316023
+        },
+        "furniture_store_0001c": {
+          "rgb_images": 230,
+          "depth_images": 237,
+          "compressed_bytes": 188550120,
+          "extracted_bytes": 357203238
+        },
+        "furniture_store_0001d": {
+          "rgb_images": 2024,
+          "depth_images": 2036,
+          "compressed_bytes": 1732555340,
+          "extracted_bytes": 3115908541
+        },
+        "furniture_store_0001e": {
+          "rgb_images": 681,
+          "depth_images": 677,
+          "compressed_bytes": 554714108,
+          "extracted_bytes": 1043580124
+        },
+        "furniture_store_0001f": {
+          "rgb_images": 162,
+          "depth_images": 167,
+          "compressed_bytes": 139267444,
+          "extracted_bytes": 251909269
+        },
+        "furniture_store_0001g": {
+          "rgb_images": 1194,
+          "depth_images": 1213,
+          "compressed_bytes": 1041163631,
+          "extracted_bytes": 1845397106
+        },
+        "furniture_store_0002a": {
+          "rgb_images": 2953,
+          "depth_images": 2956,
+          "compressed_bytes": 2531618552,
+          "extracted_bytes": 4537745747
+        },
+        "furniture_store_0002b": {
+          "rgb_images": 1948,
+          "depth_images": 1953,
+          "compressed_bytes": 1661089139,
+          "extracted_bytes": 2995262421
+        },
+        "furniture_store_0002c": {
+          "rgb_images": 554,
+          "depth_images": 557,
+          "compressed_bytes": 468907184,
+          "extracted_bytes": 852804979
+        },
+        "furniture_store_0002d": {
+          "rgb_images": 473,
+          "depth_images": 477,
+          "compressed_bytes": 399075102,
+          "extracted_bytes": 729000804
+        }
+      }
+    },
+    {
+      "archive": "home_offices.zip",
+      "rooms": [
+        "home_office_0001",
+        "home_office_0002",
+        "home_office_0003",
+        "home_office_0009",
+        "home_office_0010",
+        "home_office_0012",
+        "home_office_0014"
+      ],
+      "members": 13228,
+      "compressed_bytes": 4955140778,
+      "extracted_bytes": 10147027728,
+      "rgb_images": 6574,
+      "depth_images": 6654,
+      "all_recordings": {
+        "home_office_0001": {
+          "rgb_images": 1722,
+          "depth_images": 1735,
+          "compressed_bytes": 1395390708,
+          "extracted_bytes": 2653034525
+        },
+        "home_office_0002": {
+          "rgb_images": 1029,
+          "depth_images": 1032,
+          "compressed_bytes": 740076358,
+          "extracted_bytes": 1582420179
+        },
+        "home_office_0003": {
+          "rgb_images": 495,
+          "depth_images": 540,
+          "compressed_bytes": 305110888,
+          "extracted_bytes": 787984605
+        },
+        "home_office_0004": {
+          "rgb_images": 1338,
+          "depth_images": 1343,
+          "compressed_bytes": 1123272452,
+          "extracted_bytes": 2058282901
+        },
+        "home_office_0005": {
+          "rgb_images": 1010,
+          "depth_images": 1008,
+          "compressed_bytes": 736654658,
+          "extracted_bytes": 1550163486
+        },
+        "home_office_0006": {
+          "rgb_images": 1321,
+          "depth_images": 1321,
+          "compressed_bytes": 1125042321,
+          "extracted_bytes": 2029098272
+        },
+        "home_office_0007": {
+          "rgb_images": 457,
+          "depth_images": 459,
+          "compressed_bytes": 386871452,
+          "extracted_bytes": 703195458
+        },
+        "home_office_0008": {
+          "rgb_images": 1218,
+          "depth_images": 1240,
+          "compressed_bytes": 809804073,
+          "extracted_bytes": 1884404150
+        },
+        "home_office_0009": {
+          "rgb_images": 940,
+          "depth_images": 946,
+          "compressed_bytes": 543130297,
+          "extracted_bytes": 1447556582
+        },
+        "home_office_0010": {
+          "rgb_images": 738,
+          "depth_images": 736,
+          "compressed_bytes": 603200916,
+          "extracted_bytes": 1132362782
+        },
+        "home_office_0011": {
+          "rgb_images": 708,
+          "depth_images": 711,
+          "compressed_bytes": 542985854,
+          "extracted_bytes": 1089353907
+        },
+        "home_office_0012": {
+          "rgb_images": 142,
+          "depth_images": 150,
+          "compressed_bytes": 127753970,
+          "extracted_bytes": 223031880
+        },
+        "home_office_0013": {
+          "rgb_images": 627,
+          "depth_images": 631,
+          "compressed_bytes": 493274682,
+          "extracted_bytes": 965549732
+        },
+        "home_office_0014": {
+          "rgb_images": 1508,
+          "depth_images": 1515,
+          "compressed_bytes": 1240477641,
+          "extracted_bytes": 2320637175
+        }
+      }
+    },
+    {
+      "archive": "kitchens_part1.zip",
+      "rooms": [
+        "kitchen_0002",
+        "kitchen_0004",
+        "kitchen_0005",
+        "kitchen_0007",
+        "kitchen_0009",
+        "kitchen_0015"
+      ],
+      "members": 13211,
+      "compressed_bytes": 5753532575,
+      "extracted_bytes": 10143926664,
+      "rgb_images": 6602,
+      "depth_images": 6609,
+      "all_recordings": {
+        "kitchen_0001a": {
+          "rgb_images": 113,
+          "depth_images": 130,
+          "compressed_bytes": 99815679,
+          "extracted_bytes": 184016705
+        },
+        "kitchen_0001b": {
+          "rgb_images": 285,
+          "depth_images": 318,
+          "compressed_bytes": 258265373,
+          "extracted_bytes": 458044881
+        },
+        "kitchen_0001c": {
+          "rgb_images": 114,
+          "depth_images": 114,
+          "compressed_bytes": 95241996,
+          "extracted_bytes": 175107648
+        },
+        "kitchen_0002": {
+          "rgb_images": 3178,
+          "depth_images": 3181,
+          "compressed_bytes": 2782280113,
+          "extracted_bytes": 4882918756
+        },
+        "kitchen_0003": {
+          "rgb_images": 1260,
+          "depth_images": 1261,
+          "compressed_bytes": 1085658950,
+          "extracted_bytes": 1935478144
+        },
+        "kitchen_0004": {
+          "rgb_images": 485,
+          "depth_images": 485,
+          "compressed_bytes": 414114639,
+          "extracted_bytes": 744975520
+        },
+        "kitchen_0005": {
+          "rgb_images": 1116,
+          "depth_images": 1118,
+          "compressed_bytes": 970430635,
+          "extracted_bytes": 1714666387
+        },
+        "kitchen_0006": {
+          "rgb_images": 566,
+          "depth_images": 568,
+          "compressed_bytes": 507501740,
+          "extracted_bytes": 870622946
+        },
+        "kitchen_0007": {
+          "rgb_images": 804,
+          "depth_images": 804,
+          "compressed_bytes": 677962222,
+          "extracted_bytes": 1234920559
+        },
+        "kitchen_0008": {
+          "rgb_images": 368,
+          "depth_images": 374,
+          "compressed_bytes": 326524680,
+          "extracted_bytes": 568946278
+        },
+        "kitchen_0009": {
+          "rgb_images": 748,
+          "depth_images": 749,
+          "compressed_bytes": 666913992,
+          "extracted_bytes": 1149566353
+        },
+        "kitchen_0010": {
+          "rgb_images": 937,
+          "depth_images": 939,
+          "compressed_bytes": 857767555,
+          "extracted_bytes": 1440490818
+        },
+        "kitchen_0011a": {
+          "rgb_images": 1006,
+          "depth_images": 1011,
+          "compressed_bytes": 907554548,
+          "extracted_bytes": 1548320277
+        },
+        "kitchen_0011b": {
+          "rgb_images": 613,
+          "depth_images": 614,
+          "compressed_bytes": 522308868,
+          "extracted_bytes": 942202033
+        },
+        "kitchen_0013": {
+          "rgb_images": 474,
+          "depth_images": 475,
+          "compressed_bytes": 412145336,
+          "extracted_bytes": 728103746
+        },
+        "kitchen_0014": {
+          "rgb_images": 498,
+          "depth_images": 502,
+          "compressed_bytes": 409054158,
+          "extracted_bytes": 767401604
+        },
+        "kitchen_0015": {
+          "rgb_images": 271,
+          "depth_images": 272,
+          "compressed_bytes": 241830974,
+          "extracted_bytes": 416879089
+        },
+        "kitchen_0016": {
+          "rgb_images": 860,
+          "depth_images": 858,
+          "compressed_bytes": 789701594,
+          "extracted_bytes": 1319328591
+        },
+        "kitchen_0017": {
+          "rgb_images": 808,
+          "depth_images": 811,
+          "compressed_bytes": 651735845,
+          "extracted_bytes": 1242957107
+        },
+        "kitchen_0019a": {
+          "rgb_images": 2138,
+          "depth_images": 2140,
+          "compressed_bytes": 1846986618,
+          "extracted_bytes": 3284519763
+        },
+        "kitchen_0019b": {
+          "rgb_images": 319,
+          "depth_images": 316,
+          "compressed_bytes": 283892723,
+          "extracted_bytes": 488150957
+        }
+      }
+    },
+    {
+      "archive": "kitchens_part2.zip",
+      "rooms": [
+        "kitchen_0021",
+        "kitchen_0022",
+        "kitchen_0023",
+        "kitchen_0024",
+        "kitchen_0025",
+        "kitchen_0026",
+        "kitchen_0027",
+        "kitchen_0030",
+        "kitchen_0032",
+        "kitchen_0034",
+        "kitchen_0038",
+        "kitchen_0039",
+        "kitchen_0040"
+      ],
+      "members": 31001,
+      "compressed_bytes": 13125541530,
+      "extracted_bytes": 23793914336,
+      "rgb_images": 15452,
+      "depth_images": 15549,
+      "all_recordings": {
+        "kitchen_0021": {
+          "rgb_images": 229,
+          "depth_images": 268,
+          "compressed_bytes": 210769370,
+          "extracted_bytes": 375713591
+        },
+        "kitchen_0022": {
+          "rgb_images": 181,
+          "depth_images": 202,
+          "compressed_bytes": 150447385,
+          "extracted_bytes": 290924549
+        },
+        "kitchen_0023": {
+          "rgb_images": 2307,
+          "depth_images": 2308,
+          "compressed_bytes": 1960597839,
+          "extracted_bytes": 3544240241
+        },
+        "kitchen_0024": {
+          "rgb_images": 1521,
+          "depth_images": 1557,
+          "compressed_bytes": 1331281240,
+          "extracted_bytes": 2358423684
+        },
+        "kitchen_0025": {
+          "rgb_images": 506,
+          "depth_images": 513,
+          "compressed_bytes": 413570858,
+          "extracted_bytes": 781533111
+        },
+        "kitchen_0026a": {
+          "rgb_images": 386,
+          "depth_images": 387,
+          "compressed_bytes": 348564522,
+          "extracted_bytes": 593522769
+        },
+        "kitchen_0026b": {
+          "rgb_images": 432,
+          "depth_images": 432,
+          "compressed_bytes": 397457836,
+          "extracted_bytes": 663565824
+        },
+        "kitchen_0027": {
+          "rgb_images": 1919,
+          "depth_images": 1917,
+          "compressed_bytes": 1597710759,
+          "extracted_bytes": 2946416574
+        },
+        "kitchen_0028a": {
+          "rgb_images": 1425,
+          "depth_images": 1435,
+          "compressed_bytes": 1233386556,
+          "extracted_bytes": 2194989770
+        },
+        "kitchen_0028b": {
+          "rgb_images": 568,
+          "depth_images": 570,
+          "compressed_bytes": 445782726,
+          "extracted_bytes": 873695010
+        },
+        "kitchen_0029a": {
+          "rgb_images": 265,
+          "depth_images": 265,
+          "compressed_bytes": 201864527,
+          "extracted_bytes": 406368529
+        },
+        "kitchen_0029b": {
+          "rgb_images": 432,
+          "depth_images": 436,
+          "compressed_bytes": 351048456,
+          "extracted_bytes": 666023492
+        },
+        "kitchen_0029c": {
+          "rgb_images": 1273,
+          "depth_images": 1280,
+          "compressed_bytes": 1089131015,
+          "extracted_bytes": 1959669655
+        },
+        "kitchen_0030a": {
+          "rgb_images": 288,
+          "depth_images": 275,
+          "compressed_bytes": 247636073,
+          "extracted_bytes": 434389795
+        },
+        "kitchen_0030b": {
+          "rgb_images": 1102,
+          "depth_images": 1101,
+          "compressed_bytes": 968551291,
+          "extracted_bytes": 1692092847
+        },
+        "kitchen_0031": {
+          "rgb_images": 1500,
+          "depth_images": 1501,
+          "compressed_bytes": 1201233995,
+          "extracted_bytes": 2304662417
+        },
+        "kitchen_0032": {
+          "rgb_images": 1236,
+          "depth_images": 1236,
+          "compressed_bytes": 1064665137,
+          "extracted_bytes": 1898535552
+        },
+        "kitchen_0033": {
+          "rgb_images": 1373,
+          "depth_images": 1387,
+          "compressed_bytes": 1174246760,
+          "extracted_bytes": 2117573774
+        },
+        "kitchen_0034a": {
+          "rgb_images": 368,
+          "depth_images": 371,
+          "compressed_bytes": 244879990,
+          "extracted_bytes": 567103027
+        },
+        "kitchen_0034b": {
+          "rgb_images": 785,
+          "depth_images": 786,
+          "compressed_bytes": 665256919,
+          "extracted_bytes": 1206399537
+        },
+        "kitchen_0035a": {
+          "rgb_images": 410,
+          "depth_images": 412,
+          "compressed_bytes": 343729929,
+          "extracted_bytes": 630305619
+        },
+        "kitchen_0035b": {
+          "rgb_images": 2291,
+          "depth_images": 2302,
+          "compressed_bytes": 1913684338,
+          "extracted_bytes": 3525807899
+        },
+        "kitchen_0036a": {
+          "rgb_images": 1175,
+          "depth_images": 1179,
+          "compressed_bytes": 849558935,
+          "extracted_bytes": 1807295268
+        },
+        "kitchen_0036b": {
+          "rgb_images": 964,
+          "depth_images": 965,
+          "compressed_bytes": 706170150,
+          "extracted_bytes": 1481349265
+        },
+        "kitchen_0037": {
+          "rgb_images": 806,
+          "depth_images": 843,
+          "compressed_bytes": 745649619,
+          "extracted_bytes": 1260631846
+        },
+        "kitchen_0038": {
+          "rgb_images": 780,
+          "depth_images": 781,
+          "compressed_bytes": 691319782,
+          "extracted_bytes": 1198719377
+        },
+        "kitchen_0039": {
+          "rgb_images": 2066,
+          "depth_images": 2065,
+          "compressed_bytes": 1673190749,
+          "extracted_bytes": 3172827695
+        },
+        "kitchen_0040": {
+          "rgb_images": 1346,
+          "depth_images": 1350,
+          "compressed_bytes": 1159641780,
+          "extracted_bytes": 2069506163
+        }
+      }
+    },
+    {
+      "archive": "kitchens_part3.zip",
+      "rooms": [
+        "kitchen_0042",
+        "kitchen_0044",
+        "kitchen_0046",
+        "kitchen_0054",
+        "kitchen_0055",
+        "kitchen_0056",
+        "kitchen_0057",
+        "kitchen_0058"
+      ],
+      "members": 13108,
+      "compressed_bytes": 5588274373,
+      "extracted_bytes": 10057782081,
+      "rgb_images": 6529,
+      "depth_images": 6579,
+      "all_recordings": {
+        "kitchen_0041": {
+          "rgb_images": 340,
+          "depth_images": 362,
+          "compressed_bytes": 303757634,
+          "extracted_bytes": 535768054
+        },
+        "kitchen_0042": {
+          "rgb_images": 188,
+          "depth_images": 212,
+          "compressed_bytes": 150494616,
+          "extracted_bytes": 303520024
+        },
+        "kitchen_0043": {
+          "rgb_images": 1869,
+          "depth_images": 1866,
+          "compressed_bytes": 1699629325,
+          "extracted_bytes": 2869000557
+        },
+        "kitchen_0044": {
+          "rgb_images": 1805,
+          "depth_images": 1813,
+          "compressed_bytes": 1539480476,
+          "extracted_bytes": 2777297431
+        },
+        "kitchen_0045a": {
+          "rgb_images": 1455,
+          "depth_images": 1454,
+          "compressed_bytes": 1201031215,
+          "extracted_bytes": 2234312143
+        },
+        "kitchen_0045b": {
+          "rgb_images": 1131,
+          "depth_images": 1130,
+          "compressed_bytes": 926847151,
+          "extracted_bytes": 1736092990
+        },
+        "kitchen_0046": {
+          "rgb_images": 1208,
+          "depth_images": 1213,
+          "compressed_bytes": 930592326,
+          "extracted_bytes": 1857677126
+        },
+        "kitchen_0047": {
+          "rgb_images": 1087,
+          "depth_images": 1088,
+          "compressed_bytes": 849706443,
+          "extracted_bytes": 1670191072
+        },
+        "kitchen_0048": {
+          "rgb_images": 1906,
+          "depth_images": 1909,
+          "compressed_bytes": 1660476448,
+          "extracted_bytes": 2929176164
+        },
+        "kitchen_0049": {
+          "rgb_images": 1662,
+          "depth_images": 1660,
+          "compressed_bytes": 1459444341,
+          "extracted_bytes": 2551656350
+        },
+        "kitchen_0050": {
+          "rgb_images": 1527,
+          "depth_images": 1540,
+          "compressed_bytes": 1152310967,
+          "extracted_bytes": 2353508285
+        },
+        "kitchen_0051": {
+          "rgb_images": 2519,
+          "depth_images": 2529,
+          "compressed_bytes": 2163386532,
+          "extracted_bytes": 3875408778
+        },
+        "kitchen_0052": {
+          "rgb_images": 1275,
+          "depth_images": 1285,
+          "compressed_bytes": 1130520046,
+          "extracted_bytes": 1964584970
+        },
+        "kitchen_0053": {
+          "rgb_images": 1788,
+          "depth_images": 1792,
+          "compressed_bytes": 1430134331,
+          "extracted_bytes": 2748882884
+        },
+        "kitchen_0054": {
+          "rgb_images": 1115,
+          "depth_images": 1117,
+          "compressed_bytes": 999365283,
+          "extracted_bytes": 1713904514
+        },
+        "kitchen_0055": {
+          "rgb_images": 362,
+          "depth_images": 366,
+          "compressed_bytes": 314307774,
+          "extracted_bytes": 558501252
+        },
+        "kitchen_0056a": {
+          "rgb_images": 251,
+          "depth_images": 250,
+          "compressed_bytes": 229929729,
+          "extracted_bytes": 384315198
+        },
+        "kitchen_0056b": {
+          "rgb_images": 318,
+          "depth_images": 326,
+          "compressed_bytes": 295212937,
+          "extracted_bytes": 493373512
+        },
+        "kitchen_0057": {
+          "rgb_images": 600,
+          "depth_images": 597,
+          "compressed_bytes": 523002246,
+          "extracted_bytes": 919775949
+        },
+        "kitchen_0058": {
+          "rgb_images": 682,
+          "depth_images": 685,
+          "compressed_bytes": 605888986,
+          "extracted_bytes": 1049417075
+        },
+        "kitchen_0059": {
+          "rgb_images": 658,
+          "depth_images": 667,
+          "compressed_bytes": 604361814,
+          "extracted_bytes": 1016238809
+        },
+        "kitchen_0060": {
+          "rgb_images": 1276,
+          "depth_images": 1281,
+          "compressed_bytes": 1099009501,
+          "extracted_bytes": 1963048917
+        }
+      }
+    },
+    {
+      "archive": "libraries.zip",
+      "rooms": [],
+      "members": 0,
+      "compressed_bytes": 0,
+      "extracted_bytes": 0,
+      "rgb_images": 0,
+      "depth_images": 0,
+      "all_recordings": {
+        "library_0001a": {
+          "rgb_images": 596,
+          "depth_images": 295,
+          "compressed_bytes": 484138687,
+          "extracted_bytes": 730535555
+        },
+        "library_0001b": {
+          "rgb_images": 1253,
+          "depth_images": 896,
+          "compressed_bytes": 1099270135,
+          "extracted_bytes": 1704658140
+        },
+        "library_0002a": {
+          "rgb_images": 2701,
+          "depth_images": 1653,
+          "compressed_bytes": 2300904874,
+          "extracted_bytes": 3504913416
+        },
+        "library_0002b": {
+          "rgb_images": 2855,
+          "depth_images": 1329,
+          "compressed_bytes": 2390794081,
+          "extracted_bytes": 3447771018
+        },
+        "library_0003": {
+          "rgb_images": 1492,
+          "depth_images": 1405,
+          "compressed_bytes": 1329265999,
+          "extracted_bytes": 2238305465
+        },
+        "library_0004": {
+          "rgb_images": 143,
+          "depth_images": 142,
+          "compressed_bytes": 116837187,
+          "extracted_bytes": 218911168
+        },
+        "library_0005": {
+          "rgb_images": 1221,
+          "depth_images": 1226,
+          "compressed_bytes": 1025638000,
+          "extracted_bytes": 1878567157
+        },
+        "library_0006": {
+          "rgb_images": 3410,
+          "depth_images": 3418,
+          "compressed_bytes": 2987647245,
+          "extracted_bytes": 5242784456
+        },
+        "library_0007": {
+          "rgb_images": 2541,
+          "depth_images": 2559,
+          "compressed_bytes": 2108877398,
+          "extracted_bytes": 3913465539
+        },
+        "library_0008": {
+          "rgb_images": 941,
+          "depth_images": 578,
+          "compressed_bytes": 749897219,
+          "extracted_bytes": 1222372741
+        }
+      }
+    },
+    {
+      "archive": "living_rooms_part1.zip",
+      "rooms": [
+        "living_room_0002",
+        "living_room_0003",
+        "living_room_0008",
+        "living_room_0009",
+        "living_room_0013",
+        "living_room_0014"
+      ],
+      "members": 12926,
+      "compressed_bytes": 4714006446,
+      "extracted_bytes": 9929218004,
+      "rgb_images": 6469,
+      "depth_images": 6457,
+      "all_recordings": {
+        "living_room_0001a": {
+          "rgb_images": 245,
+          "depth_images": 277,
+          "compressed_bytes": 176871901,
+          "extracted_bytes": 350874038
+        },
+        "living_room_0001b": {
+          "rgb_images": 102,
+          "depth_images": 107,
+          "compressed_bytes": 84401118,
+          "extracted_bytes": 159747349
+        },
+        "living_room_0001c": {
+          "rgb_images": 550,
+          "depth_images": 619,
+          "compressed_bytes": 420948016,
+          "extracted_bytes": 831148066
+        },
+        "living_room_0002": {
+          "rgb_images": 543,
+          "depth_images": 545,
+          "compressed_bytes": 477950563,
+          "extracted_bytes": 835294210
+        },
+        "living_room_0003": {
+          "rgb_images": 2279,
+          "depth_images": 2273,
+          "compressed_bytes": 1822564094,
+          "extracted_bytes": 3496930426
+        },
+        "living_room_0004": {
+          "rgb_images": 1271,
+          "depth_images": 1272,
+          "compressed_bytes": 988915637,
+          "extracted_bytes": 1952911089
+        },
+        "living_room_0005": {
+          "rgb_images": 1139,
+          "depth_images": 1143,
+          "compressed_bytes": 885873026,
+          "extracted_bytes": 1751998116
+        },
+        "living_room_0006": {
+          "rgb_images": 194,
+          "depth_images": 195,
+          "compressed_bytes": 138100761,
+          "extracted_bytes": 298305602
+        },
+        "living_room_0007": {
+          "rgb_images": 225,
+          "depth_images": 223,
+          "compressed_bytes": 173048716,
+          "extracted_bytes": 343600111
+        },
+        "living_room_0008": {
+          "rgb_images": 1292,
+          "depth_images": 1288,
+          "compressed_bytes": 747237973,
+          "extracted_bytes": 1982095676
+        },
+        "living_room_0009": {
+          "rgb_images": 889,
+          "depth_images": 888,
+          "compressed_bytes": 490612958,
+          "extracted_bytes": 1364918031
+        },
+        "living_room_0010": {
+          "rgb_images": 1729,
+          "depth_images": 1732,
+          "compressed_bytes": 1390559765,
+          "extracted_bytes": 2657642579
+        },
+        "living_room_0011": {
+          "rgb_images": 981,
+          "depth_images": 982,
+          "compressed_bytes": 769589044,
+          "extracted_bytes": 1507461809
+        },
+        "living_room_0012": {
+          "rgb_images": 1592,
+          "depth_images": 1595,
+          "compressed_bytes": 1309672517,
+          "extracted_bytes": 2447206195
+        },
+        "living_room_0013": {
+          "rgb_images": 1195,
+          "depth_images": 1193,
+          "compressed_bytes": 959498882,
+          "extracted_bytes": 1834329406
+        },
+        "living_room_0014": {
+          "rgb_images": 271,
+          "depth_images": 270,
+          "compressed_bytes": 216141976,
+          "extracted_bytes": 415650255
+        },
+        "living_room_0015a": {
+          "rgb_images": 1831,
+          "depth_images": 1835,
+          "compressed_bytes": 1490306051,
+          "extracted_bytes": 2814932260
+        },
+        "living_room_0015b": {
+          "rgb_images": 485,
+          "depth_images": 487,
+          "compressed_bytes": 367836997,
+          "extracted_bytes": 746204354
+        },
+        "living_room_0016": {
+          "rgb_images": 1105,
+          "depth_images": 1108,
+          "compressed_bytes": 915668943,
+          "extracted_bytes": 1699158611
+        }
+      }
+    },
+    {
+      "archive": "living_rooms_part2.zip",
+      "rooms": [
+        "living_room_0021",
+        "living_room_0025",
+        "living_room_0026",
+        "living_room_0027",
+        "living_room_0028",
+        "living_room_0030",
+        "living_room_0031",
+        "living_room_0034",
+        "living_room_0036"
+      ],
+      "members": 22154,
+      "compressed_bytes": 8809799532,
+      "extracted_bytes": 16990955817,
+      "rgb_images": 11000,
+      "depth_images": 11154,
+      "all_recordings": {
+        "living_room_0021": {
+          "rgb_images": 832,
+          "depth_images": 833,
+          "compressed_bytes": 595924956,
+          "extracted_bytes": 1278593041
+        },
+        "living_room_0022": {
+          "rgb_images": 3093,
+          "depth_images": 3101,
+          "compressed_bytes": 2529457653,
+          "extracted_bytes": 4755383063
+        },
+        "living_room_0025": {
+          "rgb_images": 1405,
+          "depth_images": 1411,
+          "compressed_bytes": 1225007834,
+          "extracted_bytes": 2161811462
+        },
+        "living_room_0026": {
+          "rgb_images": 1251,
+          "depth_images": 1279,
+          "compressed_bytes": 1044606639,
+          "extracted_bytes": 1938779708
+        },
+        "living_room_0027": {
+          "rgb_images": 2617,
+          "depth_images": 2627,
+          "compressed_bytes": 2064650386,
+          "extracted_bytes": 4025939914
+        },
+        "living_room_0028": {
+          "rgb_images": 341,
+          "depth_images": 366,
+          "compressed_bytes": 287527044,
+          "extracted_bytes": 539147337
+        },
+        "living_room_0029": {
+          "rgb_images": 856,
+          "depth_images": 865,
+          "compressed_bytes": 765709465,
+          "extracted_bytes": 1320373145
+        },
+        "living_room_0030a": {
+          "rgb_images": 620,
+          "depth_images": 620,
+          "compressed_bytes": 537599798,
+          "extracted_bytes": 952339840
+        },
+        "living_room_0030b": {
+          "rgb_images": 1260,
+          "depth_images": 1263,
+          "compressed_bytes": 1069480356,
+          "extracted_bytes": 1937243571
+        },
+        "living_room_0031": {
+          "rgb_images": 564,
+          "depth_images": 573,
+          "compressed_bytes": 453151485,
+          "extracted_bytes": 871851801
+        },
+        "living_room_0032": {
+          "rgb_images": 301,
+          "depth_images": 316,
+          "compressed_bytes": 255064068,
+          "extracted_bytes": 471561887
+        },
+        "living_room_0033": {
+          "rgb_images": 507,
+          "depth_images": 514,
+          "compressed_bytes": 440578493,
+          "extracted_bytes": 783069143
+        },
+        "living_room_0034a": {
+          "rgb_images": 499,
+          "depth_images": 523,
+          "compressed_bytes": 369556871,
+          "extracted_bytes": 781225976
+        },
+        "living_room_0034b": {
+          "rgb_images": 951,
+          "depth_images": 997,
+          "compressed_bytes": 653318500,
+          "extracted_bytes": 1489029614
+        },
+        "living_room_0035": {
+          "rgb_images": 791,
+          "depth_images": 797,
+          "compressed_bytes": 514159338,
+          "extracted_bytes": 1217766199
+        },
+        "living_room_0036": {
+          "rgb_images": 660,
+          "depth_images": 662,
+          "compressed_bytes": 508975663,
+          "extracted_bytes": 1014993553
+        },
+        "living_room_0037": {
+          "rgb_images": 463,
+          "depth_images": 467,
+          "compressed_bytes": 419254056,
+          "extracted_bytes": 713640484
+        },
+        "living_room_0038": {
+          "rgb_images": 849,
+          "depth_images": 851,
+          "compressed_bytes": 742474024,
+          "extracted_bytes": 1305320002
+        },
+        "living_room_0039": {
+          "rgb_images": 1363,
+          "depth_images": 1360,
+          "compressed_bytes": 1063381254,
+          "extracted_bytes": 2091768365
+        },
+        "living_room_0040": {
+          "rgb_images": 2362,
+          "depth_images": 2364,
+          "compressed_bytes": 1981894769,
+          "extracted_bytes": 3629336418
+        }
+      }
+    },
+    {
+      "archive": "living_rooms_part3.zip",
+      "rooms": [
+        "living_room_0041",
+        "living_room_0043",
+        "living_room_0044",
+        "living_room_0045",
+        "living_room_0048",
+        "living_room_0049",
+        "living_room_0051",
+        "living_room_0052",
+        "living_room_0053",
+        "living_room_0054",
+        "living_room_0056",
+        "living_room_0057",
+        "living_room_0059",
+        "living_room_0060"
+      ],
+      "members": 37061,
+      "compressed_bytes": 15418373317,
+      "extracted_bytes": 28458351693,
+      "rgb_images": 18516,
+      "depth_images": 18545,
+      "all_recordings": {
+        "living_room_0041": {
+          "rgb_images": 2389,
+          "depth_images": 2393,
+          "compressed_bytes": 1912868270,
+          "extracted_bytes": 3672038116
+        },
+        "living_room_0042a": {
+          "rgb_images": 270,
+          "depth_images": 271,
+          "compressed_bytes": 216076511,
+          "extracted_bytes": 415343057
+        },
+        "living_room_0042b": {
+          "rgb_images": 686,
+          "depth_images": 688,
+          "compressed_bytes": 564834890,
+          "extracted_bytes": 1054946786
+        },
+        "living_room_0043a": {
+          "rgb_images": 233,
+          "depth_images": 232,
+          "compressed_bytes": 209335533,
+          "extracted_bytes": 357281039
+        },
+        "living_room_0043b": {
+          "rgb_images": 1056,
+          "depth_images": 1060,
+          "compressed_bytes": 909397794,
+          "extracted_bytes": 1624507460
+        },
+        "living_room_0043c": {
+          "rgb_images": 1352,
+          "depth_images": 1349,
+          "compressed_bytes": 1165202146,
+          "extracted_bytes": 2074699966
+        },
+        "living_room_0044": {
+          "rgb_images": 445,
+          "depth_images": 445,
+          "compressed_bytes": 403637502,
+          "extracted_bytes": 683534240
+        },
+        "living_room_0045": {
+          "rgb_images": 1667,
+          "depth_images": 1667,
+          "compressed_bytes": 1431113189,
+          "extracted_bytes": 2560565344
+        },
+        "living_room_0046a": {
+          "rgb_images": 731,
+          "depth_images": 734,
+          "compressed_bytes": 577302718,
+          "extracted_bytes": 1124682643
+        },
+        "living_room_0046b": {
+          "rgb_images": 892,
+          "depth_images": 887,
+          "compressed_bytes": 743796995,
+          "extracted_bytes": 1367068459
+        },
+        "living_room_0047a": {
+          "rgb_images": 485,
+          "depth_images": 491,
+          "compressed_bytes": 404781262,
+          "extracted_bytes": 748047605
+        },
+        "living_room_0047b": {
+          "rgb_images": 1421,
+          "depth_images": 1424,
+          "compressed_bytes": 1147887685,
+          "extracted_bytes": 2184544723
+        },
+        "living_room_0048": {
+          "rgb_images": 420,
+          "depth_images": 420,
+          "compressed_bytes": 352927868,
+          "extracted_bytes": 645133440
+        },
+        "living_room_0049a": {
+          "rgb_images": 868,
+          "depth_images": 858,
+          "compressed_bytes": 742478225,
+          "extracted_bytes": 1327131606
+        },
+        "living_room_0049b": {
+          "rgb_images": 471,
+          "depth_images": 477,
+          "compressed_bytes": 367260158,
+          "extracted_bytes": 727157574
+        },
+        "living_room_0050": {
+          "rgb_images": 2021,
+          "depth_images": 2031,
+          "compressed_bytes": 1446935892,
+          "extracted_bytes": 3110452537
+        },
+        "living_room_0051": {
+          "rgb_images": 1595,
+          "depth_images": 1597,
+          "compressed_bytes": 1423178973,
+          "extracted_bytes": 2451199874
+        },
+        "living_room_0052": {
+          "rgb_images": 889,
+          "depth_images": 895,
+          "compressed_bytes": 779858051,
+          "extracted_bytes": 1369218950
+        },
+        "living_room_0053": {
+          "rgb_images": 1153,
+          "depth_images": 1151,
+          "compressed_bytes": 947924448,
+          "extracted_bytes": 1769816062
+        },
+        "living_room_0054": {
+          "rgb_images": 490,
+          "depth_images": 495,
+          "compressed_bytes": 389604382,
+          "extracted_bytes": 755264900
+        },
+        "living_room_0055": {
+          "rgb_images": 1018,
+          "depth_images": 1022,
+          "compressed_bytes": 854696554,
+          "extracted_bytes": 1566138244
+        },
+        "living_room_0056": {
+          "rgb_images": 1057,
+          "depth_images": 1058,
+          "compressed_bytes": 806823870,
+          "extracted_bytes": 1624200241
+        },
+        "living_room_0057": {
+          "rgb_images": 1587,
+          "depth_images": 1592,
+          "compressed_bytes": 1250681596,
+          "extracted_bytes": 2440754869
+        },
+        "living_room_0058": {
+          "rgb_images": 1998,
+          "depth_images": 2005,
+          "compressed_bytes": 1588022398,
+          "extracted_bytes": 3073292855
+        },
+        "living_room_0059": {
+          "rgb_images": 2344,
+          "depth_images": 2353,
+          "compressed_bytes": 1858781760,
+          "extracted_bytes": 3605988761
+        },
+        "living_room_0060": {
+          "rgb_images": 500,
+          "depth_images": 503,
+          "compressed_bytes": 467299552,
+          "extracted_bytes": 769859251
+        }
+      }
+    },
+    {
+      "archive": "living_rooms_part4.zip",
+      "rooms": [
+        "living_room_0061",
+        "living_room_0064",
+        "living_room_0066",
+        "living_room_0072",
+        "living_room_0075",
+        "living_room_0076",
+        "living_room_0079",
+        "living_room_0080",
+        "living_room_0081",
+        "living_room_0084",
+        "living_room_0087"
+      ],
+      "members": 34025,
+      "compressed_bytes": 14149056184,
+      "extracted_bytes": 26119020219,
+      "rgb_images": 16976,
+      "depth_images": 17049,
+      "all_recordings": {
+        "living_room_0061": {
+          "rgb_images": 726,
+          "depth_images": 754,
+          "compressed_bytes": 604645080,
+          "extracted_bytes": 1132362908
+        },
+        "living_room_0062": {
+          "rgb_images": 1564,
+          "depth_images": 1566,
+          "compressed_bytes": 1177032274,
+          "extracted_bytes": 2403582882
+        },
+        "living_room_0063": {
+          "rgb_images": 1223,
+          "depth_images": 1226,
+          "compressed_bytes": 1041999777,
+          "extracted_bytes": 1880410387
+        },
+        "living_room_0064a": {
+          "rgb_images": 1285,
+          "depth_images": 1283,
+          "compressed_bytes": 1058736589,
+          "extracted_bytes": 1972572286
+        },
+        "living_room_0064b": {
+          "rgb_images": 1752,
+          "depth_images": 1755,
+          "compressed_bytes": 1464223030,
+          "extracted_bytes": 2692971315
+        },
+        "living_room_0065": {
+          "rgb_images": 1567,
+          "depth_images": 1568,
+          "compressed_bytes": 1341142928,
+          "extracted_bytes": 2407576561
+        },
+        "living_room_0066": {
+          "rgb_images": 1098,
+          "depth_images": 1100,
+          "compressed_bytes": 862437967,
+          "extracted_bytes": 1687791970
+        },
+        "living_room_0067": {
+          "rgb_images": 714,
+          "depth_images": 715,
+          "compressed_bytes": 591784140,
+          "extracted_bytes": 1097341265
+        },
+        "living_room_0068": {
+          "rgb_images": 845,
+          "depth_images": 847,
+          "compressed_bytes": 648931631,
+          "extracted_bytes": 1298819505
+        },
+        "living_room_0069a": {
+          "rgb_images": 864,
+          "depth_images": 871,
+          "compressed_bytes": 706416008,
+          "extracted_bytes": 1331432567
+        },
+        "living_room_0069b": {
+          "rgb_images": 544,
+          "depth_images": 606,
+          "compressed_bytes": 458072555,
+          "extracted_bytes": 873695262
+        },
+        "living_room_0070": {
+          "rgb_images": 784,
+          "depth_images": 788,
+          "compressed_bytes": 641622539,
+          "extracted_bytes": 1206706756
+        },
+        "living_room_0071": {
+          "rgb_images": 352,
+          "depth_images": 355,
+          "compressed_bytes": 322922948,
+          "extracted_bytes": 542526515
+        },
+        "living_room_0072": {
+          "rgb_images": 3074,
+          "depth_images": 3071,
+          "compressed_bytes": 2495596336,
+          "extracted_bytes": 4719919117
+        },
+        "living_room_0073": {
+          "rgb_images": 1744,
+          "depth_images": 1752,
+          "compressed_bytes": 1202138158,
+          "extracted_bytes": 2683529847
+        },
+        "living_room_0074": {
+          "rgb_images": 1733,
+          "depth_images": 1734,
+          "compressed_bytes": 1340696354,
+          "extracted_bytes": 2662557873
+        },
+        "living_room_0075": {
+          "rgb_images": 829,
+          "depth_images": 830,
+          "compressed_bytes": 720221189,
+          "extracted_bytes": 1273984945
+        },
+        "living_room_0076": {
+          "rgb_images": 727,
+          "depth_images": 727,
+          "compressed_bytes": 601030113,
+          "extracted_bytes": 1116695264
+        },
+        "living_room_0077": {
+          "rgb_images": 509,
+          "depth_images": 508,
+          "compressed_bytes": 394145442,
+          "extracted_bytes": 781225871
+        },
+        "living_room_0078": {
+          "rgb_images": 1053,
+          "depth_images": 1051,
+          "compressed_bytes": 884628894,
+          "extracted_bytes": 1615692653
+        },
+        "living_room_0079": {
+          "rgb_images": 1536,
+          "depth_images": 1536,
+          "compressed_bytes": 1311283717,
+          "extracted_bytes": 2359345152
+        },
+        "living_room_0080": {
+          "rgb_images": 1987,
+          "depth_images": 1993,
+          "compressed_bytes": 1803177645,
+          "extracted_bytes": 3054860471
+        },
+        "living_room_0081a": {
+          "rgb_images": 362,
+          "depth_images": 365,
+          "compressed_bytes": 317956828,
+          "extracted_bytes": 557886835
+        },
+        "living_room_0081b": {
+          "rgb_images": 893,
+          "depth_images": 907,
+          "compressed_bytes": 757391793,
+          "extracted_bytes": 1380278414
+        },
+        "living_room_0081c": {
+          "rgb_images": 344,
+          "depth_images": 350,
+          "compressed_bytes": 296561798,
+          "extracted_bytes": 532081510
+        },
+        "living_room_0082": {
+          "rgb_images": 476,
+          "depth_images": 484,
+          "compressed_bytes": 385717878,
+          "extracted_bytes": 736066568
+        },
+        "living_room_0083": {
+          "rgb_images": 757,
+          "depth_images": 759,
+          "compressed_bytes": 597506167,
+          "extracted_bytes": 1164005058
+        },
+        "living_room_0084": {
+          "rgb_images": 889,
+          "depth_images": 893,
+          "compressed_bytes": 774506402,
+          "extracted_bytes": 1367400277
+        },
+        "living_room_0085": {
+          "rgb_images": 447,
+          "depth_images": 452,
+          "compressed_bytes": 303923860,
+          "extracted_bytes": 689678389
+        },
+        "living_room_0086a": {
+          "rgb_images": 586,
+          "depth_images": 588,
+          "compressed_bytes": 516093180,
+          "extracted_bytes": 901343586
+        },
+        "living_room_0086b": {
+          "rgb_images": 334,
+          "depth_images": 336,
+          "compressed_bytes": 309981684,
+          "extracted_bytes": 514263522
+        },
+        "living_room_0087": {
+          "rgb_images": 1474,
+          "depth_images": 1485,
+          "compressed_bytes": 1081287697,
+          "extracted_bytes": 2270869755
+        }
+      }
+    },
+    {
+      "archive": "misc_part1.zip",
+      "rooms": [
+        "computer_lab_0001",
+        "foyer_0001"
+      ],
+      "members": 3799,
+      "compressed_bytes": 1495031740,
+      "extracted_bytes": 2917662033,
+      "rgb_images": 1900,
+      "depth_images": 1899,
+      "all_recordings": {
+        "computer_lab_0001": {
+          "rgb_images": 1541,
+          "depth_images": 1539,
+          "compressed_bytes": 1185734591,
+          "extracted_bytes": 2365710447
+        },
+        "computer_lab_0002": {
+          "rgb_images": 365,
+          "depth_images": 365,
+          "compressed_bytes": 274131414,
+          "extracted_bytes": 559730065
+        },
+        "conference_room_0001": {
+          "rgb_images": 1064,
+          "depth_images": 1061,
+          "compressed_bytes": 838925318,
+          "extracted_bytes": 1632494797
+        },
+        "conference_room_0002": {
+          "rgb_images": 367,
+          "depth_images": 365,
+          "compressed_bytes": 273845690,
+          "extracted_bytes": 561954223
+        },
+        "dentist_office_0001": {
+          "rgb_images": 1924,
+          "depth_images": 1925,
+          "compressed_bytes": 1609469513,
+          "extracted_bytes": 2955939985
+        },
+        "dentist_office_0002": {
+          "rgb_images": 1104,
+          "depth_images": 1141,
+          "compressed_bytes": 953252658,
+          "extracted_bytes": 1718512757
+        },
+        "dinette_0001": {
+          "rgb_images": 735,
+          "depth_images": 746,
+          "compressed_bytes": 668678024,
+          "extracted_bytes": 1135742107
+        },
+        "excercise_room_0001": {
+          "rgb_images": 903,
+          "depth_images": 904,
+          "compressed_bytes": 716151130,
+          "extracted_bytes": 1387651313
+        },
+        "foyer_0001": {
+          "rgb_images": 359,
+          "depth_images": 360,
+          "compressed_bytes": 309297149,
+          "extracted_bytes": 551951586
+        },
+        "foyer_0002": {
+          "rgb_images": 364,
+          "depth_images": 367,
+          "compressed_bytes": 307677027,
+          "extracted_bytes": 560668066
+        }
+      }
+    },
+    {
+      "archive": "misc_part2.zip",
+      "rooms": [],
+      "members": 0,
+      "compressed_bytes": 0,
+      "extracted_bytes": 0,
+      "rgb_images": 0,
+      "depth_images": 0,
+      "all_recordings": {
+        "home_storage_0001": {
+          "rgb_images": 1118,
+          "depth_images": 1120,
+          "compressed_bytes": 1015331301,
+          "extracted_bytes": 1718512610
+        },
+        "indoor_balcony_0001": {
+          "rgb_images": 328,
+          "depth_images": 330,
+          "compressed_bytes": 236361991,
+          "extracted_bytes": 505047330
+        },
+        "laundry_room_0001": {
+          "rgb_images": 469,
+          "depth_images": 472,
+          "compressed_bytes": 398657424,
+          "extracted_bytes": 722242259
+        },
+        "patio_0001": {
+          "rgb_images": 346,
+          "depth_images": 347,
+          "compressed_bytes": 286356359,
+          "extracted_bytes": 532081489
+        },
+        "printer_room_0001": {
+          "rgb_images": 580,
+          "depth_images": 582,
+          "compressed_bytes": 431188057,
+          "extracted_bytes": 892127394
+        },
+        "student_lounge_0001": {
+          "rgb_images": 1879,
+          "depth_images": 1895,
+          "compressed_bytes": 1495983327,
+          "extracted_bytes": 2896034800
+        }
+      }
+    },
+    {
+      "archive": "office_kitchens.zip",
+      "rooms": [
+        "office_kitchen_0002"
+      ],
+      "members": 2138,
+      "compressed_bytes": 835922775,
+      "extracted_bytes": 1641403812,
+      "rgb_images": 1067,
+      "depth_images": 1071,
+      "all_recordings": {
+        "office_kitchen_0001a": {
+          "rgb_images": 633,
+          "depth_images": 633,
+          "compressed_bytes": 493817351,
+          "extracted_bytes": 972308256
+        },
+        "office_kitchen_0001b": {
+          "rgb_images": 485,
+          "depth_images": 484,
+          "compressed_bytes": 399558331,
+          "extracted_bytes": 744361103
+        },
+        "office_kitchen_0002": {
+          "rgb_images": 1067,
+          "depth_images": 1071,
+          "compressed_bytes": 835922775,
+          "extracted_bytes": 1641403812
+        },
+        "office_kitchen_0003": {
+          "rgb_images": 926,
+          "depth_images": 929,
+          "compressed_bytes": 671194486,
+          "extracted_bytes": 1424208883
+        }
+      }
+    },
+    {
+      "archive": "offices_part1.zip",
+      "rooms": [
+        "office_0005",
+        "office_0007",
+        "office_0008",
+        "office_0010",
+        "office_0013",
+        "office_0014"
+      ],
+      "members": 10751,
+      "compressed_bytes": 4570529111,
+      "extracted_bytes": 8297271000,
+      "rgb_images": 5507,
+      "depth_images": 5244,
+      "all_recordings": {
+        "office_0001a": {
+          "rgb_images": 403,
+          "depth_images": 229,
+          "compressed_bytes": 342316342,
+          "extracted_bytes": 512112338
+        },
+        "office_0001b": {
+          "rgb_images": 903,
+          "depth_images": 902,
+          "compressed_bytes": 795420776,
+          "extracted_bytes": 1386422479
+        },
+        "office_0001c": {
+          "rgb_images": 1136,
+          "depth_images": 1147,
+          "compressed_bytes": 1007710649,
+          "extracted_bytes": 1751690939
+        },
+        "office_0002a": {
+          "rgb_images": 434,
+          "depth_images": 432,
+          "compressed_bytes": 322609935,
+          "extracted_bytes": 664708623
+        },
+        "office_0002b": {
+          "rgb_images": 449,
+          "depth_images": 448,
+          "compressed_bytes": 366546568,
+          "extracted_bytes": 689063951
+        },
+        "office_0002c": {
+          "rgb_images": 272,
+          "depth_images": 271,
+          "compressed_bytes": 227325786,
+          "extracted_bytes": 417186287
+        },
+        "office_0003": {
+          "rgb_images": 500,
+          "depth_images": 498,
+          "compressed_bytes": 380942925,
+          "extracted_bytes": 766787166
+        },
+        "office_0004": {
+          "rgb_images": 771,
+          "depth_images": 769,
+          "compressed_bytes": 627878999,
+          "extracted_bytes": 1183051838
+        },
+        "office_0005": {
+          "rgb_images": 255,
+          "depth_images": 256,
+          "compressed_bytes": 211689554,
+          "extracted_bytes": 392302577
+        },
+        "office_0006": {
+          "rgb_images": 1191,
+          "depth_images": 1191,
+          "compressed_bytes": 1034651088,
+          "extracted_bytes": 1828734161
+        },
+        "office_0007": {
+          "rgb_images": 358,
+          "depth_images": 357,
+          "compressed_bytes": 272990797,
+          "extracted_bytes": 549285039
+        },
+        "office_0008": {
+          "rgb_images": 958,
+          "depth_images": 960,
+          "compressed_bytes": 789324982,
+          "extracted_bytes": 1472747490
+        },
+        "office_0009": {
+          "rgb_images": 630,
+          "depth_images": 632,
+          "compressed_bytes": 422643356,
+          "extracted_bytes": 968928994
+        },
+        "office_0010": {
+          "rgb_images": 418,
+          "depth_images": 416,
+          "compressed_bytes": 352529585,
+          "extracted_bytes": 640766989
+        },
+        "office_0011": {
+          "rgb_images": 1211,
+          "depth_images": 1212,
+          "compressed_bytes": 1081885050,
+          "extracted_bytes": 1860749169
+        },
+        "office_0012": {
+          "rgb_images": 762,
+          "depth_images": 761,
+          "compressed_bytes": 619563727,
+          "extracted_bytes": 1169841967
+        },
+        "office_0013": {
+          "rgb_images": 2405,
+          "depth_images": 2147,
+          "compressed_bytes": 1975319468,
+          "extracted_bytes": 3535637374
+        },
+        "office_0014": {
+          "rgb_images": 1113,
+          "depth_images": 1108,
+          "compressed_bytes": 968674725,
+          "extracted_bytes": 1706531531
+        }
+      }
+    },
+    {
+      "archive": "offices_part2.zip",
+      "rooms": [
+        "office_0015",
+        "office_0016",
+        "office_0017",
+        "office_0020",
+        "office_0022",
+        "office_0027"
+      ],
+      "members": 12965,
+      "compressed_bytes": 5017723886,
+      "extracted_bytes": 9953860159,
+      "rgb_images": 6475,
+      "depth_images": 6490,
+      "all_recordings": {
+        "office_0015": {
+          "rgb_images": 1697,
+          "depth_images": 1697,
+          "compressed_bytes": 1451284421,
+          "extracted_bytes": 2606646304
+        },
+        "office_0016": {
+          "rgb_images": 1258,
+          "depth_images": 1273,
+          "compressed_bytes": 914978047,
+          "extracted_bytes": 1941544511
+        },
+        "office_0017": {
+          "rgb_images": 1015,
+          "depth_images": 1012,
+          "compressed_bytes": 747490486,
+          "extracted_bytes": 1557229229
+        },
+        "office_0018": {
+          "rgb_images": 375,
+          "depth_images": 379,
+          "compressed_bytes": 265855596,
+          "extracted_bytes": 578469668
+        },
+        "office_0019": {
+          "rgb_images": 419,
+          "depth_images": 434,
+          "compressed_bytes": 357416443,
+          "extracted_bytes": 652813663
+        },
+        "office_0020": {
+          "rgb_images": 356,
+          "depth_images": 357,
+          "compressed_bytes": 245519124,
+          "extracted_bytes": 547441809
+        },
+        "office_0021": {
+          "rgb_images": 512,
+          "depth_images": 512,
+          "compressed_bytes": 383643836,
+          "extracted_bytes": 786448384
+        },
+        "office_0022a": {
+          "rgb_images": 473,
+          "depth_images": 473,
+          "compressed_bytes": 333114351,
+          "extracted_bytes": 726543136
+        },
+        "office_0022b": {
+          "rgb_images": 330,
+          "depth_images": 331,
+          "compressed_bytes": 238247721,
+          "extracted_bytes": 507504977
+        },
+        "office_0023": {
+          "rgb_images": 345,
+          "depth_images": 345,
+          "compressed_bytes": 263365169,
+          "extracted_bytes": 529931040
+        },
+        "office_0024": {
+          "rgb_images": 907,
+          "depth_images": 906,
+          "compressed_bytes": 734311266,
+          "extracted_bytes": 1392566607
+        },
+        "office_0025": {
+          "rgb_images": 325,
+          "depth_images": 325,
+          "compressed_bytes": 238946225,
+          "extracted_bytes": 499124367
+        },
+        "office_0026": {
+          "rgb_images": 1375,
+          "depth_images": 1370,
+          "compressed_bytes": 1093188745,
+          "extracted_bytes": 2108971915
+        },
+        "office_0027a": {
+          "rgb_images": 761,
+          "depth_images": 760,
+          "compressed_bytes": 616966035,
+          "extracted_bytes": 1167384320
+        },
+        "office_0027b": {
+          "rgb_images": 585,
+          "depth_images": 587,
+          "compressed_bytes": 470123701,
+          "extracted_bytes": 899565873
+        }
+      }
+    },
+    {
+      "archive": "playrooms.zip",
+      "rooms": [
+        "playroom_0005",
+        "playroom_0007",
+        "playroom_0008"
+      ],
+      "members": 4141,
+      "compressed_bytes": 1671880769,
+      "extracted_bytes": 3174978291,
+      "rgb_images": 2053,
+      "depth_images": 2088,
+      "all_recordings": {
+        "playroom_0002": {
+          "rgb_images": 1131,
+          "depth_images": 1131,
+          "compressed_bytes": 941044068,
+          "extracted_bytes": 1737252192
+        },
+        "playroom_0003": {
+          "rgb_images": 1513,
+          "depth_images": 1520,
+          "compressed_bytes": 1316654314,
+          "extracted_bytes": 2328317335
+        },
+        "playroom_0004": {
+          "rgb_images": 917,
+          "depth_images": 925,
+          "compressed_bytes": 795415210,
+          "extracted_bytes": 1412657945
+        },
+        "playroom_0005": {
+          "rgb_images": 628,
+          "depth_images": 664,
+          "compressed_bytes": 485885859,
+          "extracted_bytes": 986747108
+        },
+        "playroom_0006": {
+          "rgb_images": 1058,
+          "depth_images": 1061,
+          "compressed_bytes": 873922487,
+          "extracted_bytes": 1626965107
+        },
+        "playroom_0007": {
+          "rgb_images": 431,
+          "depth_images": 430,
+          "compressed_bytes": 347762199,
+          "extracted_bytes": 661415375
+        },
+        "playroom_0008": {
+          "rgb_images": 994,
+          "depth_images": 994,
+          "compressed_bytes": 838232711,
+          "extracted_bytes": 1526815808
+        }
+      }
+    },
+    {
+      "archive": "reception_rooms.zip",
+      "rooms": [
+        "reception_room_0003"
+      ],
+      "members": 1851,
+      "compressed_bytes": 793469400,
+      "extracted_bytes": 1421136819,
+      "rgb_images": 924,
+      "depth_images": 927,
+      "all_recordings": {
+        "reception_room_0001a": {
+          "rgb_images": 501,
+          "depth_images": 856,
+          "compressed_bytes": 426916895,
+          "extracted_bytes": 987276836
+        },
+        "reception_room_0001b": {
+          "rgb_images": 889,
+          "depth_images": 891,
+          "compressed_bytes": 675315622,
+          "extracted_bytes": 1366761282
+        },
+        "reception_room_0002": {
+          "rgb_images": 1225,
+          "depth_images": 1229,
+          "compressed_bytes": 938062220,
+          "extracted_bytes": 1884096868
+        },
+        "reception_room_0003": {
+          "rgb_images": 924,
+          "depth_images": 927,
+          "compressed_bytes": 793469400,
+          "extracted_bytes": 1421136819
+        },
+        "reception_room_0004": {
+          "rgb_images": 654,
+          "depth_images": 653,
+          "compressed_bytes": 512192005,
+          "extracted_bytes": 1003950511
+        }
+      }
+    },
+    {
+      "archive": "studies.zip",
+      "rooms": [
+        "study_0001",
+        "study_0002",
+        "study_0007"
+      ],
+      "members": 3258,
+      "compressed_bytes": 1302855877,
+      "extracted_bytes": 2501581732,
+      "rgb_images": 1627,
+      "depth_images": 1631,
+      "all_recordings": {
+        "study_0001a": {
+          "rgb_images": 215,
+          "depth_images": 216,
+          "compressed_bytes": 187579504,
+          "extracted_bytes": 330861297
+        },
+        "study_0001b": {
+          "rgb_images": 200,
+          "depth_images": 199,
+          "compressed_bytes": 169262539,
+          "extracted_bytes": 306591983
+        },
+        "study_0002": {
+          "rgb_images": 729,
+          "depth_images": 730,
+          "compressed_bytes": 627454814,
+          "extracted_bytes": 1120381745
+        },
+        "study_0003": {
+          "rgb_images": 851,
+          "depth_images": 851,
+          "compressed_bytes": 683693825,
+          "extracted_bytes": 1307163232
+        },
+        "study_0004": {
+          "rgb_images": 600,
+          "depth_images": 618,
+          "compressed_bytes": 459251783,
+          "extracted_bytes": 932678706
+        },
+        "study_0005": {
+          "rgb_images": 128,
+          "depth_images": 131,
+          "compressed_bytes": 71961798,
+          "extracted_bytes": 198455347
+        },
+        "study_0006": {
+          "rgb_images": 286,
+          "depth_images": 289,
+          "compressed_bytes": 223624681,
+          "extracted_bytes": 440226788
+        },
+        "study_0007": {
+          "rgb_images": 483,
+          "depth_images": 486,
+          "compressed_bytes": 318559020,
+          "extracted_bytes": 743746707
+        },
+        "study_0008": {
+          "rgb_images": 414,
+          "depth_images": 415,
+          "compressed_bytes": 332692359,
+          "extracted_bytes": 636531665
+        }
+      }
+    },
+    {
+      "archive": "study_rooms.zip",
+      "rooms": [
+        "study_room_0001",
+        "study_room_0006"
+      ],
+      "members": 2422,
+      "compressed_bytes": 1346980347,
+      "extracted_bytes": 1982673969,
+      "rgb_images": 1611,
+      "depth_images": 811,
+      "all_recordings": {
+        "study_room_0001": {
+          "rgb_images": 1098,
+          "depth_images": 301,
+          "compressed_bytes": 934170488,
+          "extracted_bytes": 1196532804
+        },
+        "study_room_0002": {
+          "rgb_images": 1612,
+          "depth_images": 435,
+          "compressed_bytes": 1383696444,
+          "extracted_bytes": 1752759112
+        },
+        "study_room_0003": {
+          "rgb_images": 2951,
+          "depth_images": 1251,
+          "compressed_bytes": 2478956753,
+          "extracted_bytes": 3488321532
+        },
+        "study_room_0004": {
+          "rgb_images": 1532,
+          "depth_images": 1535,
+          "compressed_bytes": 1193708111,
+          "extracted_bytes": 2355044275
+        },
+        "study_room_0005a": {
+          "rgb_images": 429,
+          "depth_images": 430,
+          "compressed_bytes": 355187568,
+          "extracted_bytes": 659572145
+        },
+        "study_room_0005b": {
+          "rgb_images": 661,
+          "depth_images": 661,
+          "compressed_bytes": 556553724,
+          "extracted_bytes": 1014870673
+        },
+        "study_room_0006": {
+          "rgb_images": 513,
+          "depth_images": 510,
+          "compressed_bytes": 412809859,
+          "extracted_bytes": 786141165
+        },
+        "study_room_0007": {
+          "rgb_images": 332,
+          "depth_images": 331,
+          "compressed_bytes": 262684309,
+          "extracted_bytes": 509348207
+        }
+      }
+    }
+  ],
+  "rgb_images": 211148,
+  "depth_images": 210876,
+  "extracted_bytes": 324141319237,
+  "compressed_member_bytes": 175281348901,
+  "excluded_recordings": [
+    "bookstore_0001d",
+    "bookstore_0001e",
+    "bookstore_0001f",
+    "bookstore_0001g",
+    "bookstore_0001h",
+    "bookstore_0001i",
+    "bookstore_0001j"
+  ],
+  "selection_scope": "RGB/depth members only; all215 official test rooms; bookstore training recordings excluded"
+}

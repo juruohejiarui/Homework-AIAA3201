@@ -1,0 +1,76 @@
+{
+  "dataset": "nyu",
+  "count": 654,
+  "raw_high_threshold": 0.2271045512722538,
+  "raw_high_count": 66,
+  "selected_images": 58,
+  "selection_records": 44,
+  "semantic_min_pixels": 300,
+  "semantics": {
+    "window": {
+      "images": 179,
+      "high_error_images": 14,
+      "image_mean_sensor_valid_fraction": 0.42740609784557987,
+      "image_mean_roi_absrel": 0.1229257090365134,
+      "image_mean_roi_under_fraction": 0.38502361010237257,
+      "image_mean_error_mass_share": 0.07211686588080723
+    },
+    "mirror": {
+      "images": 59,
+      "high_error_images": 8,
+      "image_mean_sensor_valid_fraction": 0.5616318517009933,
+      "image_mean_roi_absrel": 0.2563245790249141,
+      "image_mean_roi_under_fraction": 0.6999967797784221,
+      "image_mean_error_mass_share": 0.2056799465472232
+    },
+    "glass_pane": {
+      "images": 1,
+      "high_error_images": 0,
+      "image_mean_sensor_valid_fraction": 0.12047494931943238,
+      "image_mean_roi_absrel": 0.12532383047736934,
+      "image_mean_roi_under_fraction": 0.16188821314798726,
+      "image_mean_error_mass_share": 0.013040739500425025
+    },
+    "glass_objects": {
+      "images": 11,
+      "high_error_images": 1,
+      "image_mean_sensor_valid_fraction": 0.4077335200242281,
+      "image_mean_roi_absrel": 0.15080999388536862,
+      "image_mean_roi_under_fraction": 0.18717817989767582,
+      "image_mean_error_mass_share": 0.01254544293920621
+    }
+  },
+  "all_pixels": {
+    "all": {
+      "images": 654,
+      "image_mean_raw_abs_rel": 0.12942543999766723,
+      "image_mean_sensor_valid_fraction": 0.8750773114733251,
+      "image_mean_absrel_sensor_supported": 0.12276494788884934,
+      "image_mean_absrel_filled_missing": 0.16837025579808765
+    },
+    "high": {
+      "images": 66,
+      "image_mean_raw_abs_rel": 0.2898782857470502,
+      "image_mean_sensor_valid_fraction": 0.8736626196573379,
+      "image_mean_absrel_sensor_supported": 0.2835097419601071,
+      "image_mean_absrel_filled_missing": 0.3261331781790742
+    },
+    "other": {
+      "images": 588,
+      "image_mean_raw_abs_rel": 0.11141542669926711,
+      "image_mean_sensor_valid_fraction": 0.8752361034118544,
+      "image_mean_absrel_sensor_supported": 0.10472216488085102,
+      "image_mean_absrel_filled_missing": 0.15066217267369122
+    }
+  },
+  "top8_raw_ids": [
+    "469",
+    "88",
+    "517",
+    "279",
+    "264",
+    "186",
+    "1088",
+    "90"
+  ]
+}

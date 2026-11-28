@@ -1,0 +1,17 @@
+{
+  "execution": "fresh full-clip inference",
+  "utc": "2026-11-19T15:08:43.559233+00:00",
+  "shape": [
+    70,
+    360,
+    640
+  ],
+  "dtype": "float32",
+  "finite": true,
+  "min": 0.0,
+  "max": 7.437250137329102,
+  "reference_exact": true,
+  "reference_mae": 0.0,
+  "reference_max_abs": 0.0,
+  "new_sha256": "c55914f0b869685c20e0cf789ea2a3ad889c82ee44fedf230a6ffa6c242ba7cc"
+}

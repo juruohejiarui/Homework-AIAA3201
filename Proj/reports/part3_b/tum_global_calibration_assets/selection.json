@@ -1,0 +1,240 @@
+[
+  {
+    "group": "rgbd_dataset_freiburg2_pioneer_360_validation",
+    "frame": "1311876702.915842",
+    "reasons": [
+      "recording_improved"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_structure_notexture_near_validation",
+    "frame": "1341836921.040589",
+    "reasons": [
+      "recording_improved"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg2_360_kidnap_validation",
+    "frame": "1311875034.973670",
+    "reasons": [
+      "recording_improved"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_structure_texture_near_validation",
+    "frame": "1341839431.685733",
+    "reasons": [
+      "recording_ineffective"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_walking_halfsphere_validation",
+    "frame": "1341846519.040059",
+    "reasons": [
+      "recording_ineffective"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_walking_static_validation",
+    "frame": "1341846274.710046",
+    "reasons": [
+      "recording_ineffective"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_cabinet_validation",
+    "frame": "1341841421.986544",
+    "reasons": [
+      "recording_worsened"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_large_cabinet_validation",
+    "frame": "1341841661.954885",
+    "reasons": [
+      "recording_worsened"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg1_desk_validation",
+    "frame": "1305033052.233599",
+    "reasons": [
+      "recording_worsened"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg2_pioneer_360_validation",
+    "frame": "1311876704.516244",
+    "reasons": [
+      "frame_improved"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_long_office_household_validation",
+    "frame": "1341848221.326812",
+    "reasons": [
+      "frame_improved"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg2_360_hemisphere_validation",
+    "frame": "1311875249.564209",
+    "reasons": [
+      "frame_improved"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg1_xyz_validation",
+    "frame": "1305033300.636262",
+    "reasons": [
+      "frame_worsened"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg1_room_validation",
+    "frame": "1305032955.949293",
+    "reasons": [
+      "frame_worsened"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_cabinet_validation",
+    "frame": "1341841426.678750",
+    "reasons": [
+      "frame_worsened"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_walking_xyz_validation",
+    "frame": "1341846374.921999",
+    "reasons": [
+      "frame_neutral"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_walking_rpy_validation",
+    "frame": "1341846715.066087",
+    "reasons": [
+      "frame_neutral"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg1_plant_validation",
+    "frame": "1305032484.410838",
+    "reasons": [
+      "frame_neutral"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_nostructure_notexture_near_withloop_validation",
+    "frame": "1341841027.878515",
+    "reasons": [
+      "delta1_collapse"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_nostructure_texture_near_withloop_validation",
+    "frame": "1341840258.077273",
+    "reasons": [
+      "delta1_collapse"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg2_360_hemisphere_validation",
+    "frame": "1311875261.868134",
+    "reasons": [
+      "delta1_collapse"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_structure_notexture_near_validation",
+    "frame": "1341836918.192682",
+    "reasons": [
+      "scenario_control"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_structure_notexture_far_validation",
+    "frame": "1341836849.761425",
+    "reasons": [
+      "scenario_control"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_nostructure_notexture_near_withloop_validation",
+    "frame": "1341841012.805480",
+    "reasons": [
+      "scenario_control"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_nostructure_notexture_far_validation",
+    "frame": "1341840874.850856",
+    "reasons": [
+      "scenario_control"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_walking_xyz_validation",
+    "frame": "1341846377.233952",
+    "reasons": [
+      "scenario_control"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg1_desk_validation",
+    "frame": "1305033049.565494",
+    "reasons": [
+      "scenario_control"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg2_xyz_validation",
+    "frame": "1311867411.245472",
+    "reasons": [
+      "scenario_control"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg1_360_validation",
+    "frame": "1305033229.127229",
+    "reasons": [
+      "similar_descriptor_opposite_effect"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_long_office_household_validation",
+    "frame": "1341848220.723020",
+    "reasons": [
+      "similar_descriptor_opposite_effect"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg1_360_validation",
+    "frame": "1305033206.155555",
+    "reasons": [
+      "similar_descriptor_opposite_effect"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_structure_notexture_near_validation",
+    "frame": "1341836915.117718",
+    "reasons": [
+      "similar_descriptor_opposite_effect"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg3_cabinet_validation",
+    "frame": "1341841432.142275",
+    "reasons": [
+      "similar_descriptor_opposite_effect"
+    ]
+  },
+  {
+    "group": "rgbd_dataset_freiburg2_rpy_validation",
+    "frame": "1311867625.155036",
+    "reasons": [
+      "similar_descriptor_opposite_effect"
+    ]
+  }
+]

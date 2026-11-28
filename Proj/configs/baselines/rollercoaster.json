@@ -1,0 +1,15 @@
+{
+  "run": "rollercoaster_20261119",
+  "reference": "outputs/course_part1_part2",
+  "max_len": 100,
+  "max_res": 640,
+  "input_size": 518,
+  "precision": "fp16 autocast",
+  "flow": {"pyr_scale": 0.5, "levels": 5, "winsize": 25, "iterations": 5, "poly_n": 7, "poly_sigma": 1.5, "flags": 0},
+  "fb_alpha": 0.01,
+  "fb_beta": 0.5,
+  "trajectory_rgb_mae_max": 20.0,
+  "scale_percentiles": [5, 95],
+  "display_percentiles": [1, 99],
+  "seed": 0
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-26",
+  "scope": "TUM fixed anchor and recording-balanced refit; existing outputs only; no training or policy changes",
+  "inputs": {
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/video_fusion/tum/scales.json": "aac22017dbffc60c5615527605b9d3895b0f80e17c6282c43fcbbdf9c3922b89",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/part3_b_video_v2/data.json": "2c648805cc3cbf74ef9c554c360eaae6135919e53482bc5420f2514b25202752",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/video_calibration_low_capacity/tum/seed_comparison/summary.json": "c3333a8118d053633677d2a3f72fad5be3481754e267cc26123d13190fa409ee",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/video_calibration_low_capacity/tum/seed_comparison/heldout_frames.csv": "250b4a24712d68e578c23c6524784f5b24bf17cd60d27d31125dc030c0aa7cf9",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs/explore_b/video_calibration_low_capacity/tum/seed_2026/low_capacity_gate.pt": "f04695e512626b9791240834a40fdd133de112f9ea341bc239f9a3eeeb1c7c31",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/src/explore_b/video/experiment_scale.py": "534ea717aeff6f0d12c8c55739bac9a2700ca178bf40bb948032d61894e64b70",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/src/explore_b/video/experiment_low_capacity.py": "ed33de2799ec8c04fa76424e0f3cac0e208011d2627ccb4e78bfc724184ee2d5",
+    "/home/hjr/Documents/Projects/Homework-AIAA3201/Proj/src/depth_project/data/video_frames.py": "86423ae5c0d2e999144eacc58c257bd156451153b426310fd99c73f1b6ebf6f1"
+  },
+  "sample_count": 34,
+  "max_cache_reconstruction_errors": {
+    "abs_rel": 0.00020123096559698794,
+    "rmse": 0.0005147731483772233,
+    "delta1": 0.0007036187776328084
+  },
+  "max_calibration_effect_reconstruction_error": 4.845444318012093e-05,
+  "oracle_scope": "GT-based diagnostics only; not a selected or deployable method",
+  "sample_strategy": "recording-level effects, frame-level extremes/neutral cases, delta1 failures, near/far controls and matched predicted statistics"
+}

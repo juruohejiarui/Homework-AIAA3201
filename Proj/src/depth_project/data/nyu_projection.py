@@ -52,7 +52,7 @@ def undistort(image, camera, noise=None):
     return output
 
 
-def project_depth(raw, rgb):
+def project_depth(raw, rgb, output_dtype=np.float32):
     if raw.shape != (480, 640) or rgb.shape != (480, 640, 3):
         raise ValueError("NYUv2 raw frames must be 480x640")
     raw = raw.byteswap().astype(np.float64)
@@ -77,4 +77,4 @@ def project_depth(raw, rgb):
     output = np.full(480 * 640, np.inf)
     np.minimum.at(output, indices, depth.ravel()[valid])
     output[~np.isfinite(output)] = 0
-    return output.reshape(480, 640).astype(np.float32), color
+    return output.reshape(480, 640).astype(output_dtype), color
