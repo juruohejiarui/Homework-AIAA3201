@@ -1,0 +1,104 @@
+{
+  "as_of": "2026-11-29",
+  "threads": [
+    {
+      "title": "训练评估",
+      "id": "01a1a154-4849-7023-a4f0-aa9e954c72f7",
+      "historical_turns": 49
+    },
+    {
+      "title": "训练实施",
+      "id": "01a1a15a-aaec-7583-9cc1-c3dd02c0a705",
+      "historical_turns": 94
+    }
+  ],
+  "files": [
+    {
+      "path": "Proj/configs/explore_b/scale_calibration.json",
+      "bytes": 3771,
+      "sha256": "b5395b0eec46f65dbceb449e93f436a14f336fa153527adf8135560b1e773d76"
+    },
+    {
+      "path": "Proj/configs/explore_b/video_training.json",
+      "bytes": 566,
+      "sha256": "8d51e7a1811dad002cee5dacf9289659b78aaf173ff50632ff2def9a0b26b197"
+    },
+    {
+      "path": "Proj/configs/explore_b/unidepthv2_fusion_protocol.json",
+      "bytes": 661,
+      "sha256": "d33d88b10846a17f6eff6893f1715c1365ff87cd4735bd0d5c6a84763865af6d"
+    },
+    {
+      "path": "Proj/outputs/explore_b/video_fusion/nyuv2/seed_2026/fusion_frozen.pt",
+      "bytes": 5933507,
+      "sha256": "99457cd0a7c327699c9fc8a4ca27798fa12a8d279aec9a1565e573fe3e975b7c"
+    },
+    {
+      "path": "Proj/outputs/explore_b/video_fusion/nyuv2/seed_2026/fusion_selection.json",
+      "bytes": 8507,
+      "sha256": "b62ec0f67d7e63783376752f62bb21e6634e87f0a101565a50bb7d944f156f5c"
+    },
+    {
+      "path": "Proj/outputs/explore_b/video_fusion/nyuv2/seed_2026/frozen_dev_audit/summary.json",
+      "bytes": 43652,
+      "sha256": "ff9e10132203fda839d231e7d58b64c7e80c81c3b982a42a93684f79a889ee49"
+    },
+    {
+      "path": "Proj/outputs/explore_b/video_fusion/nyuv2/seed_2026/frozen_dev_audit/paired_audit.json",
+      "bytes": 68066,
+      "sha256": "2d25a79aad4b5f39a5616409a4f3604d852b120ae5e6613c6ae674ca2d689158"
+    },
+    {
+      "path": "Proj/outputs/explore_b/video_fusion/nyuv2/seed_2026/held_out/1bd6e74062f20e14/summary.json",
+      "bytes": 22524,
+      "sha256": "8844615c414f2dbadd61f797a1a99a24a47ce3c7c63b075dd3f546d166081bc1"
+    },
+    {
+      "path": "Proj/outputs/explore_b/video_fusion/nyuv2/seed_2026/held_out/1bd6e74062f20e14/paired_audit.json",
+      "bytes": 25820,
+      "sha256": "c9d12a374f760f7d52653023accf0b7be6077a9e8d9cb6047e281a09f156e8a9"
+    },
+    {
+      "path": "Proj/outputs/explore_b/scale_calibration/nyu/frozen.json",
+      "bytes": 218406,
+      "sha256": "5b26ea48f2b089cb2c59bce962c1f1d0a0b8e4243c2c2838d912ed09fcfa9410"
+    },
+    {
+      "path": "Proj/outputs/explore_b/scale_calibration/nyu/test.json",
+      "bytes": 277320,
+      "sha256": "6fc1902d1ccbf2b7a191de5b2fe1466f5beed69117f9e8cbc80db98c43a4586b"
+    },
+    {
+      "path": "Proj/outputs/explore_b/scale_calibration/kitti/frozen.json",
+      "bytes": 363097,
+      "sha256": "8734f1a1b64fd6c05523c169ac957d1c3f41bed32022561b0ed9ad679bbeddb7"
+    },
+    {
+      "path": "Proj/outputs/explore_b/scale_calibration/kitti/test.json",
+      "bytes": 142666,
+      "sha256": "64c9b85c59f28662d7ac2c73410ea0b4467a6542c57b0e85820760e768572da1"
+    },
+    {
+      "path": "Proj/outputs/explore_b/video_calibration_low_capacity/nyuv2/seed_comparison/summary.json",
+      "bytes": 488676,
+      "sha256": "63a2f6e1be3a4ea9f1d3c36ad2daf65db0df602f88b7835e36cd416684eb048a"
+    },
+    {
+      "path": "Proj/outputs/explore_b/video_calibration_low_capacity/tum/seed_comparison/summary.json",
+      "bytes": 162005,
+      "sha256": "c3333a8118d053633677d2a3f72fad5be3481754e267cc26123d13190fa409ee"
+    }
+  ],
+  "historical_only": [
+    "Raw-aware dual calibration outputs/code removed by subsequent user decision; values retained in reviewed conversations, not independently restorable from current outputs"
+  ],
+  "completed_fusion": {
+    "dataset": "nyuv2",
+    "seed": 2026,
+    "epochs": 4,
+    "steps": 9628,
+    "heads": 12,
+    "dev_pairs": 8801,
+    "test_pairs": 42024
+  }
+}

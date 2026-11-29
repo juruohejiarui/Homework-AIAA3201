@@ -16,7 +16,7 @@
   "tf32": false,
   "microbatch": 8,
   "grad_accum": 2,
-  "fusion_epochs": 5,
+  "fusion_epochs": 4,
   "validate_every": 1000,
   "save_every": 1000,
   "eval_batch_size": 8,

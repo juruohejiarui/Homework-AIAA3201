@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "cache_components": [
+    ".cache",
+    "__pycache__",
+    "cache",
+    "latent",
+    "node_modules",
+    "tables"
+  ],
+  "included_count": 23618,
+  "included_bytes": 8255000629,
+  "assets": [
+    {
+      "name": "outputs-no-cache.tar.gz.part-000",
+      "bytes": 536870912,
+      "sha256": "f501d9124ac243791964502994b631d0ba576dadda947716d6808343643429f1"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-001",
+      "bytes": 536870912,
+      "sha256": "88a66b4391bc66fe401ae2237e248b061309d9d66565850e8e12d7ee3b92db8b"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-002",
+      "bytes": 536870912,
+      "sha256": "9286257e1e98077bada624c01af92c94a379ab67d2fde3ee0b0df398bb3966c6"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-003",
+      "bytes": 536870912,
+      "sha256": "cded85ed1df4e8069009dbdaa7ee156c20c6f4fc73a89f289dca3098b7bf2d65"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-004",
+      "bytes": 536870912,
+      "sha256": "bd605691277c1e04b7dbf20b886d14ecbf984a6c132ff6bc1cd1cc126e991e5c"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-005",
+      "bytes": 536870912,
+      "sha256": "a2596316c8fd8e61af710dd50dfc4f366a5796e4127c07591ef2eaf86e09ea90"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-006",
+      "bytes": 536870912,
+      "sha256": "5ca89da4852ca1d1fab1155f05825e07035e99335fcde33ac9feef36cbcb07a2"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-007",
+      "bytes": 536870912,
+      "sha256": "ffdc62ab4404b7182798b3898a2bee654899ac8eb5baf4a900b84cf8f3abdfd5"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-008",
+      "bytes": 536870912,
+      "sha256": "a10eac1accfbf055f6b8dbd00969f51eba67f7db1bfe84e22465af80f55782d1"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-009",
+      "bytes": 536870912,
+      "sha256": "ea29a858511cf4cf720e442327162ee9aca92838de61c484a709dbc01e5de226"
+    },
+    {
+      "name": "outputs-no-cache.tar.gz.part-010",
+      "bytes": 526979652,
+      "sha256": "d93df7b93020d9e43bea6cd7e967615d0f9771009afbdb569071ddfe9f752a36"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "midterm_ppt_review/build/node_modules",
+      "reason": "symlink",
+      "target": "/home/hjr/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules"
+    },
+    {
+      "path": "explore_b/scale_calibration/nyu/latent",
+      "reason": "cache"
+    },
+    {
+      "path": "explore_b/scale_calibration/nyu/cache",
+      "reason": "cache"
+    },
+    {
+      "path": "explore_b/scale_calibration/kitti/latent",
+      "reason": "cache"
+    },
+    {
+      "path": "explore_b/scale_calibration/kitti/cache",
+      "reason": "cache"
+    },
+    {
+      "path": "explore_b/video_calibration_low_capacity/nyuv2/seed_2026/tables",
+      "reason": "cache"
+    },
+    {
+      "path": "explore_b/video_calibration_low_capacity/tum/seed_2026/tables",
+      "reason": "cache"
+    },
+    {
+      "path": "audits/unidepth_tum_validation_20261117/__pycache__",
+      "reason": "cache"
+    },
+    {
+      "path": "audits/unidepth_tum_validation_20261117/dataset/sequences/rgbd_dataset_freiburg1_rpy_validation",
+      "reason": "symlink",
+      "target": "/home/hjr/Documents/Resources/Datasets/TUM-RGBD/official_validation/sequences/rgbd_dataset_freiburg1_rpy_validation"
+    },
+    {
+      "path": "audits/unidepth_tum_validation_20261117/dataset/sequences/rgbd_dataset_freiburg1_desk2_validation",
+      "reason": "symlink",
+      "target": "/home/hjr/Documents/Resources/Datasets/TUM-RGBD/official_validation/sequences/rgbd_dataset_freiburg1_desk2_validation"
+    },
+    {
+      "path": "audits/unidepth_tum_validation_20261117/dataset/sequences/rgbd_dataset_freiburg1_room_validation",
+      "reason": "symlink",
+      "target": "/home/hjr/Documents/Resources/Datasets/TUM-RGBD/official_validation/sequences/rgbd_dataset_freiburg1_room_validation"
+    },
+    {
+      "path": "audits/unidepth_tum_validation_20261117/dataset/sequences/rgbd_dataset_freiburg1_360_validation",
+      "reason": "symlink",
+      "target": "/home/hjr/Documents/Resources/Datasets/TUM-RGBD/official_validation/sequences/rgbd_dataset_freiburg1_360_validation"
+    },
+    {
+      "path": "audits/unidepth_tum_validation_20261117/dataset/sequences/rgbd_dataset_freiburg1_desk_validation",
+      "reason": "symlink",
+      "target": "/home/hjr/Documents/Resources/Datasets/TUM-RGBD/official_validation/sequences/rgbd_dataset_freiburg1_desk_validation"
+    },
+    {
+      "path": "audits/unidepth_tum_validation_20261117/dataset/sequences/rgbd_dataset_freiburg1_plant_validation",
+      "reason": "symlink",
+      "target": "/home/hjr/Documents/Resources/Datasets/TUM-RGBD/official_validation/sequences/rgbd_dataset_freiburg1_plant_validation"
+    },
+    {
+      "path": "audits/unidepth_kitti_20261117/__pycache__",
+      "reason": "cache"
+    },
+    {
+      "path": "audits/unidepth_tum_reference_20261118/__pycache__",
+      "reason": "cache"
+    },
+    {
+      "path": "audits/sintel_kitti_20261105/__pycache__",
+      "reason": "cache"
+    }
+  ],
+  "compressed_bytes": 5895688772,
+  "verification": "All 23618 archived file SHA256 values independently verified after decompression.",
+  "release_tag": "explore-b-results-20261129",
+  "release_url": "https://github.com/juruohejiarui/Homework-AIAA3201/releases/tag/explore-b-results-20261129"
+}

@@ -1,5 +1,9 @@
 # Part 3 两帧校准与融合
 
+截至 2026-11-29，最新完成的是 NYU seed 2026 的 4 epoch 训练及完整 Dev/Test，
+全部指标、房间配对区间和输出消融见[融合总汇](retrospective_20261129/04_fusion_and_ablations.md)。
+NYU 其他种子及 TUM 融合尚未完成，下面的数据规模和缓存覆盖不是训练完成数量。
+
 ## 数据和划分
 
 | 数据 | 训练 | 开发 | 测试 |
@@ -32,7 +36,7 @@ H5 输出位于 `~/Documents/Resources/Datasets/nyu_depth_v2/h5/test_video/`。�
 ## 两帧组件缓存
 
 正式 NYU/TUM 两帧清单的目标覆盖是 218,700 张独立输入图和 213,887 对双向光流。缓存位于
-`~/Documents/ResourcesLow/cache/Homework-AIAA3201/explore_b/video/`。
+`/media/hjr/Data/Resources/cache/Homework-AIAA3201/explore_b/video/`。
 UniDepthV2 ViT-S/14 对每张原始 RGB 独立推理，写入 384×512 画布上的 FP32 米制深度。
 Farneback 使用同一画布，每对保存前向和反向光流。旧光流逐对核验来源与数值，
 两个方向均与当前实现相差不超过 0.002 像素时复用旧文件。

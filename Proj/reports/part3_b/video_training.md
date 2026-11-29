@@ -1,5 +1,13 @@
 # 两帧训练启动与调配
 
+## 当前完成状态
+
+截至 2026-11-29，最新 4 epoch 融合仅 NYU seed 2026 完成：12 个头、9,628 步，
+完整 Dev 8,801 对、Test 42,024 对均已评分；训练队列停止，seed 42/114 与 TUM 融合未完成。
+下面三种子、两数据集命令是完整计划的操作说明，不是已经跑完 72 个头。
+旧 5 epoch 运行已归档，不能与新结果混用。
+[全部结果与消融](retrospective_20261129/04_fusion_and_ablations.md)。
+
 ## 2026-11-25 校准风险与数据划分复核
 
 2026-11-26 补充：[TUM 固定锚点与重新拟合固定倍率的详细失效分析](tum_global_calibration_analysis.md)。两者分别为 0.888994 与 0.886350，34 帧抽查区分过校准、局部误差抵消和严重尺度错误的部分修复；另核实当前 gate 的倍率范围不能精确回退 Raw。
@@ -23,7 +31,7 @@ TUM 的 33 段测试录制全部在普通集中有去掉 `_validation` 的同名
 
 正式测试已经被查看；此后据其表现放宽 P95 或重选强度，会让测试结果参与政策选择。应保留原冻结主方案，将这次结果标为事后敏感性分析。此审核覆盖本项目新增校准／融合的数据使用，不证明外部发布的冻结前端预训练集与测试场景完全无交集。
 
-NYU H5 和 TUM 各跑种子 2026、42、114。每组复用同种子的 7 参数 Mean 和 Tail gate，再用共享输入训练 12 个融合 head。Mean 采用开发集冻结的 epoch 和强度，作为融合消融；Tail 沿用原冻结准入和回退。全局倍率按数据集拟合一次。融合跑 5 个 epoch，每轮打乱并完整遍历训练帧对。每个有效 batch 优先混合不同录制，最后一个短 batch 按实际帧对数归一化。默认有效 batch 16 时，NYU 每个 head 共 12,035 步，TUM 每个 head 共 18,640 步。融合默认使用 FP32、学习率 `1e-4`、microbatch 8、累积 2 次。
+NYU H5 和 TUM 各跑种子 2026、42、114。每组复用同种子的 7 参数 Mean 和 Tail gate，再用共享输入训练 12 个融合 head。Mean 采用开发集冻结的 epoch 和强度，作为融合消融；Tail 沿用原冻结准入和回退。全局倍率按数据集拟合一次。融合跑 4 个 epoch，每轮打乱并完整遍历训练帧对。每个有效 batch 优先混合不同录制，最后一个短 batch 按实际帧对数归一化。默认有效 batch 16 时，NYU 每个 head 共 9,628 步，TUM 每个 head 共 14,912 步。融合默认使用 FP32、学习率 `1e-4`、microbatch 8、累积 2 次。
 
 ## 低容量视频校准实验
 
@@ -110,7 +118,7 @@ tensorboard --logdir /home/hjr/Documents/Projects/Homework-AIAA3201/Proj/outputs
 
 ## 自定义设备与恢复
 
-- 视频深度和 Farneback 光流默认从 `~/Documents/Resources/cache/Homework-AIAA3201/explore_b/video` 读取。可用 `--cache-root` 指定其他位置。供数测速按解析后的缓存路径保存，换盘后使用新路径重测。
+- 视频深度和 Farneback 光流现使用 `/media/hjr/Data/Resources/cache/Homework-AIAA3201/explore_b/video`。旧默认路径已解析到该处；后续命令显式传 `--cache-root /media/hjr/Data/Resources/cache/Homework-AIAA3201/explore_b/video`。供数测速按解析后的缓存路径保存，换盘后使用新路径重测。
 - 本机 GPU 用 `--device cuda:0`，远端用 `--dgx Dgx-e --remote-device cuda:0`。DGX worker 通过 SSH 接收本次代码并在临时目录运行，复用远端项目里的依赖、UniDepth 源码和权重。远端项目位置与 Python 可用 `--remote-project` 和 `--remote-python` 覆盖。三条路线共用本机核验的 Farneback 场，DGX 评测在远端负责 UniDepth 和所有融合 head 的整批推理及评分。
 - `profile --routes cache local` 只测本机的两条路线。手动设置路线时，`train` 或 `evaluate` 可直接指定 `--route-weights cache=0.6,local=0.1,dgx=0.3`，数值会归一化。使用 `--route-weights cache=1` 可只读现有缓存。自动评测路线把传输时间计入整批完成时间，在相邻录制段间尽量延续设备分配。
 - 用 microbatch 16 时，对应组的 `profile --phase train` 和 `train` 都传 `--microbatch 16 --grad-accum 1`，有效 batch 仍为 16。切换 microbatch 或学习率开始新组时使用另一个 `--output-root`，并使用该目录下对应的尺度和 gate。
