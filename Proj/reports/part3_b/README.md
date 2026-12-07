@@ -1,7 +1,9 @@
 # 方向 B 实验结果
 
-- [截至 2026-11-29 的完整成果与讨论总汇](retrospective_20261129/README.md)：五份专题报告、全量静态矩阵与总览，覆盖协议、两轮单图校准、视频 gate、失败机制、TUM 风险和最新融合消融。
-- [最新 NYU H5 融合 Dev 与 Test](retrospective_20261129/04_fusion_and_ablations.md)：seed 2026、4 epochs、12 个头；区分完整 Dev、正式测试和仅在 Dev 完成的输出分解。其他融合种子及 TUM 融合尚未完成。
+- [截至 2026-12-07 的 Explore B 总览](video_results_20261207/README.md)汇总单图校准、视频 gate、两个数据集的最新融合、统计消融和定性抽样。
+- [NYU H5 与 TUM 的完整融合结果](video_results_20261207/fusion_tables.md)包含完整 Dev、Held-out、逐帧风险与输出消融。
+- [视频稳定性分析](video_results_20261207/temporal_analysis.md)包含域内配对区间、课程指定片与同帧对比视频。
+- [截至 2026-11-29 的历史总汇](retrospective_20261129/README.md)收录早期实验、全量静态矩阵及最初的 NYU 融合分析。
 - [运行与非缓存 Release 恢复说明](retrospective_20261129/05_implementation_and_release.md)：Data 盘缓存路径、共享计算、分卷恢复和缓存排除边界。
 - [TUM 两种固定全局校准的失效分析](tum_global_calibration_analysis.md)：固定锚点与重新拟合、33 段录制、34 帧抽样、倍率曲线和后续 gate 设计启示。
 
