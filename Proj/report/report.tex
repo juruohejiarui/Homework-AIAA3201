@@ -1,0 +1,427 @@
+% Official CVPR 2027 author kit. Build with latexmk -pdf report.tex.
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage{amsmath,amssymb,booktabs,graphicx,tikz,caption,flushend}
+\usetikzlibrary{arrows.meta,positioning}
+\tikzset{
+  method box/.style={draw=black!45,rounded corners=2pt,align=center,
+    font=\small,minimum height=9mm,inner sep=2pt},
+  method arrow/.style={-{Latex[length=1.6mm]},draw=black!65}
+}
+\usepackage[pagebackref,breaklinks,colorlinks,allcolors=blue!45!black]{hyperref}
+\renewcommand{\figureautorefname}{Fig.}
+\renewcommand{\tableautorefname}{Table}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{5}
+\setcounter{dbltopnumber}{3}
+\renewcommand{\topfraction}{.88}
+\renewcommand{\dbltopfraction}{.86}
+\renewcommand{\textfraction}{.12}
+\renewcommand{\dblfloatpagefraction}{.72}
+\graphicspath{{figures/}{../reports/course_part1_part2/}{../reports/part3_b/}}
+\newcommand{\projectrepo}{https://github.com/juruohejiarui/Homework-AIAA3201}
+\title{Calibrating Monocular Metric Depth\\and Evaluating Two-Frame Consistency}
+% Confirm the second group member before submission.
+\author{Jiarui He\\AIAA 3201: Introduction to Computer Vision}
+\begin{document}
+\raggedbottom
+\maketitle
+
+\begin{abstract}
+A monocular depth model can recover plausible scene structure while systematically misestimating distance. Video adds a second problem: predictions can fluctuate even on surfaces that move smoothly. We study these errors with Middlebury stereo, RGB-only metric depth on NYU Depth V2 and KITTI Eigen, and relative-depth models on a roller-coaster clip. Our primary improvement is a single scale fitted on development data and applied to frozen UniDepthV2 predictions. On the 654-image NYU test split, it reduces absolute relative error from 0.1294 to 0.1020, a 21.2\% reduction. Frozen-feature routing lowers NYU error further to 0.0946. On KITTI, fixed scaling reduces AbsRel from 0.0983 to 0.0840, and spatial scaling reaches 0.0825. In an auxiliary RGB-D video study, learned two-frame fusion improves metric accuracy over matched single-frame baselines, while fixed-weight flow fusion has lower temporal error than the selected heads. Output interventions link this trade-off to two components: historical blending suppresses fluctuations, while a bounded depth correction accounts for much of the metric gain. We also use the relative depth predictions for a depth-of-field effect. Code: \href{\projectrepo}{github.com/juruohejiarui/Homework-AIAA3201}.
+\end{abstract}
+
+\begin{figure*}[!t]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw=black!45,rounded corners=2pt,minimum height=9mm,
+    text width=36mm,align=center,font=\small,inner sep=3pt},
+  flow/.style={-{Latex[length=1.7mm]},draw=black!60},
+  node distance=5mm and 6mm
+]
+\node[box,fill=blue!6] (s1) {Rectified stereo\\Middlebury trainQ};
+\node[box,right=of s1] (s2) {OpenCV BM / SGBM\\disparity and invalid mask};
+\node[box,right=of s2] (s3) {Camera calibration\\convert disparity to depth};
+\node[box,right=of s3] (s4) {Metric stereo depth\\MAE and coverage};
+
+\node[box,fill=teal!10,below=of s1] (m1) {Single RGB image\\NYU Depth V2};
+\node[box,below=of s2] (m2) {Frozen UniDepthV2\\RGB-only metric depth};
+\node[box,fill=teal!10,below=of s3] (m3) {Training-fitted scale\\global or routed per image};
+\node[box,fill=teal!10,below=of s4] (m4) {Frozen test evaluation\\AbsRel, RMSE, $\delta_1$};
+
+\node[box,fill=orange!13,below=of m1] (v1) {Roller-coaster frames\\or adjacent RGB-D pairs};
+\node[box,below=of m2] (v2) {DA-V2 / VDA relative depth\\or UniDepthV2 metric depth};
+\node[box,below=of m3] (v3) {Clip-wide color mapping\\or flow-guided fusion};
+\node[box,below=of m4] (v4) {Clip and application\\RGB-D accuracy and stability};
+\foreach \a/\b in {s1/s2,s2/s3,s3/s4,m1/m2,m2/m3,m3/m4,v1/v2,v2/v3,v3/v4}
+  \draw[flow] (\a) -- (\b);
+\end{tikzpicture}
+\caption{Experimental pipeline. The central row contains the primary improvement. The video row includes the course's relative-depth comparison and an auxiliary metric experiment with RGB-D labels.}
+\label{fig:pipeline}
+\end{figure*}
+
+\section{Introduction}
+Rectified stereo recovers physical scale from the focal length and baseline. With a single RGB image, scale depends on appearance and learned priors. A pretrained model can recover structure while systematically misestimating distances. Independent frame predictions can also flicker along boundaries. A smoother sequence can still have larger metric error.
+
+We fit a scalar with the same relative-error objective used for evaluation and test on unseen images. Matched-strength and permutation controls test whether frozen features help assign scales to individual images. We repeat calibration on KITTI Eigen to assess whether its gains extend beyond indoor NYU.
+
+The auxiliary video study asks whether preceding frames improve current estimates. We compare deterministic flow fusion and a learned two-frame head and report depth accuracy and motion-compensated temporal error where RGB-D labels are available. The course clip has no depth labels. We compare relative predictions on the same frames with fixed display ranges and use the resulting depth for selective background blur.
+
+\section{Related Work}
+\paragraph{Stereo geometry and benchmarks.}
+Semi-global matching regularizes correspondence costs along multiple paths \cite{hirschmuller2008}. Middlebury provides precise disparities for analyzing matching errors and invalid regions \cite{scharstein2014}. KITTI complements the benchmark with driving data and calibrated sensors \cite{geiger2012}. We use the Middlebury calibration to convert disparities to metric depth.
+
+\paragraph{Monocular metric and relative depth.}
+DPT introduced a transformer-based architecture for dense prediction \cite{ranftl2021dpt}. Depth Anything and Depth Anything V2 use large-scale data to learn transferable relative depth \cite{yang2024da,yang2024dav2}. UniDepth and UniDepthV2 target monocular metric prediction, while Depth Pro also focuses on sharp depth boundaries \cite{piccinelli2024,piccinelli2025,bochkovskii2025}. We calibrate frozen UniDepthV2 on indoor NYU Depth V2 \cite{silberman2012} and the outdoor Eigen protocol \cite{eigen2014,garg2016}.
+
+\paragraph{Consistency across frames.}
+Prior video-depth work has used geometric optimization across views \cite{luo2020,kopf2021}. RAFT uses recurrent updates to estimate dense flow \cite{teed2020}. Video Depth Anything predicts relative depth with temporal context \cite{chen2025vda}. Our auxiliary metric experiment uses adjacent frames, Farneb{\"a}ck motion \cite{farneback2003}, and a compact fusion head. This setup supports targeted tests of historical blending and correction.
+
+
+\section{Method}
+\subsection{Stereo and frozen depth baselines}
+\autoref{fig:pipeline} shows the experimental paths. On each rectified pair, we compute disparities with OpenCV StereoBM and StereoSGBM \cite{bradski2000,hirschmuller2008}. Dividing the fixed-point output by 16 gives disparity $d$ in pixels. For valid disparities with positive denominator, the left-camera depth in meters is
+\begin{equation}
+    Z = \frac{f_x B_{\mathrm{mm}}}{1000(d+d_{\mathrm{offs}})} .
+    \label{eq:stereo}
+\end{equation}
+The focal length and offset come from the quarter-resolution calibration. The disparity offset accounts for a possible horizontal principal-point difference. Invalid predictions are retained as a separate mask for evaluating coverage.
+
+For NYU, we run the public UniDepthV2 ViT-S/14 checkpoint with RGB alone using its official implementation.\footnote{\url{https://github.com/lpiccinelli-eth/UniDepth}} Its raw metric output is the baseline for the static variants. On the course clip, we compare Depth Anything V2-Small, applied independently to each frame, with Video Depth Anything-Small applied offline, using the official implementations and relative-depth weights.\footnote{\url{https://github.com/DepthAnything/Depth-Anything-V2} and \url{https://github.com/DepthAnything/Video-Depth-Anything}}
+
+\subsection{Global scale calibration}
+A frozen UniDepthV2 depth map $D_i$ already has units of meters. Global calibration estimates one positive multiplier $s$ from labeled fitting images and uses $\widehat D_i(p)=sD_i(p)$ at test time. The same $s$ is used for every pixel and image within a dataset (\autoref{fig:global-scale}). For example, $s=0.92$ changes a predicted 5.0 m to 4.6 m while preserving the depth ordering and boundary locations. Values below one shrink systematic overestimation. Values above one enlarge distances. The test image needs only RGB, and the multiplier stays frozen.
+
+\begin{figure}[!tb]
+\centering
+\begin{tikzpicture}[node distance=3mm and 3mm,
+                    small box/.style={method box,text width=22mm}]
+\node[small box,fill=blue!7] (fit) {Fit split\\prediction $D$, target $G$};
+\node[small box,right=of fit] (ratios) {Form ratios\\$q=G/D$};
+\node[small box,right=of ratios,fill=teal!11] (s) {Compute and\\freeze $s$};
+\node[small box,below=of fit,fill=blue!7] (test) {Test RGB};
+\node[small box,right=of test] (raw) {Frozen model\\prediction $D$};
+\node[small box,right=of raw,fill=teal!11] (out) {Calibrated\\depth $sD$};
+\draw[method arrow] (fit) -- (ratios);
+\draw[method arrow] (ratios) -- (s);
+\draw[method arrow] (test) -- (raw);
+\draw[method arrow] (raw) -- (out);
+\draw[method arrow] (s) -- (out);
+\end{tikzpicture}
+\caption{Global calibration. Fitting uses paired metric predictions and ground truth. Inference multiplies each RGB-only prediction by the same frozen scale.}
+\label{fig:global-scale}
+\end{figure}
+
+Let $\Omega_i$ denote pixels with valid paired depth, $q_i(p)=G_i(p)/D_i(p)$ the multiplier that would correct that pixel exactly, and $N$ the number of fitting images. The three estimators aggregate $q$ differently:
+\begin{align}
+s_{\mathrm{med}} &=
+ \operatorname{median}_{i}
+   \bigl(\operatorname{median}_{p\in\Omega_i} q_i(p)\bigr),
+ \label{eq:median}\\
+s_{\log} &=
+ \exp\!\left(\frac1N \sum_i
+   \frac{1}{|\Omega_i|}\sum_{p\in\Omega_i}\log q_i(p)\right).
+ \label{eq:log-bias}
+\end{align}
+\textbf{Median} takes a typical ratio within each image, then a typical ratio across images, limiting the influence of extremes at both levels. \textbf{Log-bias} is an image-balanced geometric mean. Multiplying by $s_{\log}$ adds $\log s_{\log}$ to every $\log(D/G)$ and centers the mean signed log error on the fitting split.
+
+\textbf{Weighted median} directly targets the mean unclipped AbsRel. For a candidate $s$, the loss is
+\begin{equation}
+\begin{aligned}
+\mathcal L(s)
+ &= \frac{1}{N}\sum_i\frac{1}{|\Omega_i|}
+    \sum_{p\in\Omega_i}\left|\frac{sD_i(p)}{G_i(p)}-1\right|\\
+ &= \frac{1}{N}\sum_i\sum_{p\in\Omega_i}
+       \underbrace{\frac{1}{|\Omega_i|q_i(p)}}_{a_{ip}}
+       \bigl|s-q_i(p)\bigr|.
+\end{aligned}
+\label{eq:weighted}
+\end{equation}
+To minimize this weighted absolute deviation, sort the pixel ratios and choose the first ratio whose cumulative weight reaches half the total. The valid-pixel normalizer makes the objective an equal average of image losses. A pixel with larger $D/G$ changes relative error faster for a given change in $s$ and therefore receives greater weight. The separate squared-relative-error fit explored in development would instead take the weighted \emph{mean} of $q$ with weights $1/(|\Omega_i|q_i^2)$. The reported weighted median uses the absolute-error objective in Eq.~\eqref{eq:weighted}. The fitted scale captures a dataset-level depth bias. It cannot recover a blurred edge or adapt to each room. For a downward scale $s<1$, a pixel's unclipped relative error improves only when $D/G>2/(1+s)$.
+
+\subsection{Image-dependent and spatial scale selection}
+We form four candidate scales: identity, the fitted median, the weighted median, and a bounded upward scale derived from training data. For each training image we compute the difference in AbsRel between each candidate and the raw prediction. A ridge probe predicts these differences from image-level depth statistics and pooled frozen decoder features. At inference we select the candidate with the lowest predicted cost and apply it uniformly across the depth map. Ground truth is used for candidate costs during training and for evaluation.
+
+The first assignment control applies a single multiplier equal to the predicted mean scale on validation. The second permutes the selected scales across the test images in 20 seeded shuffles. It preserves the distribution of test scale choices and removes their pairing with the source image. A validation-selected fixed multiplier provides an additional benchmark. Candidate scales, ridge penalty, and the choice rule are frozen before scoring.
+
+As a spatial alternative, a soft U-Net predicts per-location weights over the scale candidates. The weights sum to one at each location and turn the candidate bank into a multiplier map. We compare it with broadcasting the map's mean over the scoring crop to measure the contribution of spatial variation.
+
+\subsection{Flow-guided two-frame fusion}
+We predict both frames independently with the same frozen UniDepthV2 and optionally apply one shared calibration policy before fusion. The policy can be the raw identity, a fixed scale, or a per-frame scale adjustment. The TUM Mean gate uses a linear head on six depth statistics to predict a bounded log-scale adjustment around the weighted-median anchor. It is distinct from the learned history weight introduced below. \autoref{fig:two-frame} shows the inference path.
+
+\begin{figure*}[!t]
+\centering
+\begin{tikzpicture}[node distance=5mm and 5mm,
+                    wide box/.style={method box,text width=38mm}]
+\node[wide box,fill=blue!7] (rgb) {Current and previous RGB\\$I_t,\ I_{t-1}$};
+\node[wide box,right=of rgb] (depth) {Independent frozen depth\\optional scale calibration};
+\node[wide box,right=of depth] (warp) {Warp previous depth\\$D_h(x)=D_{t-1}(x+B(x))$};
+\node[wide box,right=of warp,fill=teal!11] (head) {U-Net on aligned features\\blend $w$, correction $r$};
+\node[wide box,below=of depth] (flow) {Bidirectional Farneb{\"a}ck\\$B$: current $\to$ previous};
+\node[wide box,right=of flow] (mask) {Check round-trip flow\\valid history mask $M$};
+\node[wide box,right=of mask,fill=teal!11] (out) {Mix depths, then correct\\use $D_c$ where $M=0$};
+\draw[method arrow] (rgb) -- (depth);
+\draw[method arrow] (rgb.south) |- (flow.west);
+\draw[method arrow] (depth) -- (warp);
+\draw[method arrow] (flow.north east) -- (warp.south west);
+\draw[method arrow] (flow) -- (mask);
+\draw[method arrow] (warp) -- (head);
+\draw[method arrow] (warp) -- (mask);
+\draw[method arrow] (mask.north east) -- (head.south west);
+\draw[method arrow] (mask.east) -- (out.west);
+\draw[method arrow] (head) -- (out);
+\end{tikzpicture}
+\caption{Two-frame fusion. Flow aligns the independently predicted history to current pixels. The learned head uses the aligned features and matching cues. The validity mask controls the fallback to current depth.}
+\label{fig:two-frame}
+\end{figure*}
+
+\paragraph{Align and validate history.}
+At current pixel $x$, the backward Farneb{\"a}ck flow $B$ points to $y=x+B(x)$ in the preceding frame. Bilinear sampling at $y$ yields history depth $D_h(x)$ and warped RGB. The forward flow $F(y)$ should point back to $x$. We accept history when the sampled position and depth are valid, the correspondence avoids padding, and the round-trip residual is small:
+\begin{equation}
+\|B(x)+F(y)\|^2
+  \leq 0.01\bigl(\|B(x)\|^2+\|F(y)\|^2\bigr)+0.5 .
+\label{eq:flow-check}
+\end{equation}
+Flow is measured in pixels. The hard mask $M$ excludes many unreliable correspondences at occlusions and borders. The fixed-rule baseline assigns half the weight to valid history and falls back to current depth $D_c$ elsewhere.
+
+\paragraph{Blend, reset, and correct.}
+We evaluate a U-Net-style encoder--decoder and a residual variant \cite{ronneberger2015,he2016}, each with 120,260 parameters. The 12 input channels consist of current and aligned RGB, two log depths, their absolute difference, the history mask, and flow and photometric residuals. The head predicts a blend logit $b$, a reset logit $z$, and two correction maps. With $\sigma$ the logistic sigmoid, the history weight on valid pixels is $w=\sigma(b+\log\sigma(z))$. A small $\sigma(z)$ suppresses history even when the blend logit favors it. One correction map is pooled over valid pixels to give a frame-wide adjustment. The other supplies a local adjustment bounded by the remaining allowance. Together they yield $r\in[-0.1,0.1]$:
+\begin{equation}
+\widehat D(x)=
+\begin{cases}
+\bigl((1-w)D_c+wD_h\bigr)(1+r),& M(x)=1,\\
+D_c(x),& M(x)=0.
+\end{cases}
+\label{eq:fusion}
+\end{equation}
+Blending can reduce fluctuations, but its value is limited to the interval between the two input depths. The correction can move beyond that interval when both inputs share a bias. For example, if $D_c=4.0$ m, $D_h=4.4$ m, $w=0.25$, and $r=-0.10$, the mixed depth is $4.1$ m and the corrected depth is $3.69$ m. The first frame has no history and keeps its current prediction. Later frames use the independently predicted previous depth, so earlier fused outputs cannot accumulate in the history.
+
+Training uses log-depth Smooth L1 and auxiliary targets for the blend, reset and correction. The blend target projects ground truth onto the interval between the current and warped depths. The reset target is informed by how much the optimal blend improves on the current depth. The correction learns to reduce residual error after blending. A temporal term compares changes in predictions and targets along valid correspondences, and development AbsRel determines the frozen checkpoint.
+
+\section{Datasets and Experimental Protocol}
+\subsection{Course datasets}
+\paragraph{Middlebury Stereo v3.}
+The \href{https://vision.middlebury.edu/stereo/submit3/}{Middlebury benchmark} \cite{scharstein2014} provides high-resolution rectified stereo with calibrated cameras and subpixel ground-truth disparity. We use all 15 quarter-resolution training pairs (trainQ), which cover indoor scenes with fine structures and different levels of texture. The scoring domain is finite positive ground-truth disparity. MAE is computed on its intersection with finite nonnegative predicted disparity. Coverage is the ratio of the intersection to the whole scoring domain. Scores are pixel-weighted. We also retain per-scene results so disparity error can be interpreted alongside the number of accepted predictions.
+
+\paragraph{NYU Depth V2, labeled MAT.}
+\href{https://cs.nyu.edu/~fergus/datasets/nyu_depth_v2.html}{NYU Depth V2} \cite{silberman2012} comprises Kinect RGB-D recordings of 464 indoor scenes, including residential and commercial rooms, with 1,449 aligned RGB-depth pairs in the official labeled subset. Its inpainted depth supports the course's single-image metric evaluation. The official 795 development images supply a scene-separated 654-image fitting and 141-image validation split for the reported calibration matrix. Evaluation runs on all 654 official test images. We resize predictions to $480\times640$, use the crop \texttt{[45:471, 41:601]}, and score finite filled ground-truth depths between 0.001 and 10 m. Predictions are clipped to that range for scoring. We calculate mean $|D/G-1|$ (AbsRel), root mean squared error in meters, and the fraction $\delta_1$ with $\max(D/G,G/D)<1.25$. Each image contributes equally to the summary. No test target enters prediction or scale fitting. Paired uncertainty estimates resample rooms.
+
+\paragraph{Course video.}
+The specified \href{https://github.com/DepthAnything/Video-Depth-Anything/blob/main/assets/example_videos/davis_rollercoaster.mp4}{roller-coaster example from Video Depth Anything} decoded to 70 frames at 24 fps. The handout specifies the first 100 frames. We evaluated all 70 in order at the original frame rate without interpolation or repetition. Both methods use Inferno with their separate fixed whole-clip percentile endpoints. Brighter colors indicate higher relative inverse depth within each method. The clip has no depth labels, so the course comparison examines visible flicker, boundary stability, and motion artifacts.
+
+\subsection{Outdoor single-image evaluation: KITTI Eigen}
+\href{https://www.cvlibs.net/datasets/kitti/raw_data.php}{KITTI Raw} \cite{geiger2012} provides rectified road imagery, camera calibration, and synchronized Velodyne scans. Urban streets and open roads extend the depth range and scene layouts beyond NYU interiors. We use KITTI to test whether the same calibration procedure helps in an outdoor domain. We fit each method within its own dataset.
+
+The Eigen split \cite{eigen2014} supplies 697 fixed test images from 28 drives. On disjoint drives, we sample every fifth frame per camera, giving 9,032 fitting and 1,842 validation images. We use frozen public UniDepthV2 ViT-L/14 (NYU uses ViT-S/14). Ground truth is sparse metric camera-$Z$ depth projected from a single LiDAR scan. Scoring uses valid points in the Garg crop \cite{garg2016}, a $0.001$--$80$ m range, equal image weights, and no test-time scale fitting. We resample drives for KITTI paired intervals. Differences in weights, ground truth, masks, and depth range limit direct comparisons of absolute scores across the two datasets.
+
+\subsection{RGB-D video datasets and splits}
+\begin{table*}[!t]
+\centering
+\caption{Video splits and temporal sampling. Each entry gives the number of represented groups and the number of input pairs. NYU groups by physical room and TUM by recording. The interval is the difference between the two RGB timestamps in held-out pairs. The TUM test count includes 186 pairs with no valid current-frame depth after masking.}
+\label{tab:datasets}
+\begin{tabular}{llrrrr}
+\toprule
+Dataset & Grouping unit & Train & Development & Held-out test & Median RGB gap \\
+\midrule
+NYU Depth V2 video & Physical room & 196 / 38,503 & 49 / 8,801 & 215 / 42,024 & 173 ms \\
+TUM RGB-D & Recording & 38 / 59,643 & 9 / 17,967 & 33 / 46,949 & 32 ms \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{NYU video training and development.}
+We use the \href{https://github.com/dwofk/fast-depth}{FastDepth preprocessed HDF5 collection} \cite{wofk2019}, distributed as TAR shards in the \href{https://huggingface.co/datasets/sayakpaul/nyu_depth_v2}{\texttt{sayakpaul/nyu\_depth\_v2}} dataset. It repackages selected frames from the original NYU Kinect recordings as one H5 file per aligned RGB image and metric-depth map, organized by sequence. The download contains 47,584 files on the official training side and 654 static evaluation files. The latter correspond to the single-image benchmark and do not supply video pairs. For video training and development we divide the 47,584 files by physical room, keeping all recording variants together. We pair neighboring retained frames within a recording.
+
+\paragraph{NYU video held-out reconstruction.}
+We take the raw RGB PPM and depth PGM streams from the \href{https://cs.nyu.edu/~fergus/datasets/nyu_depth_v2.html}{official NYU raw archives} for the 215 official test rooms. To match the prepared H5 sampling and label construction, we retain every fifth timestamp-sorted depth frame, associate its nearest RGB timestamp, undistort the images, project metric sensor depth onto the RGB grid, and apply the official toolbox's cross-bilateral hole filling. Each reconstructed H5 stores the aligned RGB and filled metric depth, the original sensor support mask, and source timestamps. Pairing respects recording boundaries and retains the original five-frame stride across each pair. We audited the reconstruction on 94 existing H5 frames across three training recordings: 94 RGB arrays and 91 depth arrays were pixel-identical to the downloaded files. This establishes the correspondence between the pipelines on the checked sample and quantifies remaining depth differences.
+
+\paragraph{TUM RGB-D.}
+The \href{https://cvg.cit.tum.de/data/datasets/rgbd-dataset}{TUM RGB-D SLAM benchmark} \cite{sturm2012} records Kinect color and depth at $640\times480$ and nominally 30 Hz. It includes handheld and robot-mounted camera motion, moving people, and controlled variation in texture, geometry, and distance. We split 47 standard recordings into training and development and hold out all 33 official validation recordings. Each validation recording has a corresponding standard recording with the same scene name. Their frames and timestamps are separate, but scene layouts, props, or people can recur. The experiment therefore measures performance on new recordings of potentially familiar environments. We pair successive RGB frames with gaps no greater than 100 ms and associate depth within 20 ms. Sensor depth PNGs are divided by 5,000 to give meters. The official validation release withholds motion-capture trajectories. Our measurements use its sensor depth.
+
+\begin{table*}[!t]
+\centering
+\caption{Static held-out calibration on NYU MAT (654 images) and KITTI Eigen (697 images). Every method is compared to the same frozen predictor within its dataset. The soft U-Net row averages metrics over three runs. RMSE is in meters.}
+\label{tab:static}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{NYU MAT} & \multicolumn{3}{c}{KITTI Eigen}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & AbsRel $\downarrow$ & RMSE $\downarrow$ & $\delta_1$ $\uparrow$ & AbsRel $\downarrow$ & RMSE $\downarrow$ & $\delta_1$ $\uparrow$\\
+\midrule
+UniDepthV2, raw & 0.12943 & 0.42373 & 87.57\% & 0.09829 & 4.08069 & 92.10\%\\
+Median scaling & 0.10325 & 0.38781 & 90.09\% & 0.08443 & 3.92320 & 92.60\%\\
+Log-bias scaling & 0.10269 & 0.38847 & 90.03\% & 0.08471 & 3.92881 & 92.59\%\\
+Weighted-median scaling & 0.10204 & 0.39197 & 89.78\% & 0.08405 & 3.89808 & 92.68\%\\
+\midrule
+Validation-selected fixed & 0.10205 & 0.39317 & 89.71\% & 0.08405 & 3.89808 & 92.68\%\\
+Frozen-feature Multi & \textbf{0.09464} & \textbf{0.36434} & \textbf{92.27\%} & 0.08305 & 3.89978 & \textbf{92.71\%}\\
+Soft U-Net spatial scale & 0.10407 & 0.38251 & 90.55\% & \textbf{0.08249} & \textbf{3.89415} & 92.69\%\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{Why use both datasets?}
+NYU video tests calibration and fusion on unseen indoor rooms. TUM offers controlled motion and scene variation, tighter RGB frame spacing (\autoref{tab:datasets}), and sparse validity in sensor depth. The signed bias audit reflects this difference: raw room- or recording-averaged bias is $+8.79$\% on NYU H5 (95\% interval $[+7.70,+9.92]\%$) and $-1.62$\% on TUM ($[-11.07,+8.71]\%$). Fitted log-bias scaling moves these means to $-0.61$\% and $-8.05$\%, respectively. TUM includes 20 recordings biased far and 13 biased near, so downscaling can worsen the latter.
+
+\paragraph{Shared video evaluation.}
+Both protocols use a $384\times512$ letterboxed canvas, valid ground truth between 0.1 and 10 m, and equal-weight metric scores on current frames with valid depth. Downsampling retains the nearest contributing target surface at each pixel. We train each dataset for four epochs with seed 2026 and select on full development AbsRel.
+
+For the temporal metric, let $W$ warp a preceding map to the current grid. We aggregate this value on valid corresponding pixels:
+\begin{equation}
+  E_{\mathrm{temp}} =
+  \left|\log \frac{\widehat D_t}{W(\widehat D_{t-1})}
+       -\log \frac{G_t}{W(G_{t-1})}\right|.
+  \label{eq:temp}
+\end{equation}
+Subtracting the target change accounts for true changes in camera-relative distance along the correspondence. The scoring region requires valid targets and consistent flow. Its coverage is 81.15\% on held-out NYU H5 and 88.26\% on held-out TUM. Uncertainty intervals resample rooms or recordings in pairs and recompute the aggregate.
+
+\section{Results}\label{sec:results}
+
+\subsection{Stereo and inference cost}
+\begin{table}[!htb]
+\centering
+\caption{Middlebury trainQ. MAE uses accepted predictions. Coverage uses the full positive ground-truth domain.}
+\label{tab:stereo}
+\begin{tabular}{lrr}
+\toprule
+Method & Disparity MAE (px) $\downarrow$ & Coverage $\uparrow$\\
+\midrule
+StereoBM & 1.812 & 59.96\%\\
+StereoSGBM & 1.956 & 75.96\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+StereoSGBM returns valid disparities on about 16 percentage points more of the ground-truth region (\autoref{tab:stereo}). StereoBM has lower error on its own accepted pixels. The differing masks make coverage essential to interpreting the error. Missing and incorrect matches remain common around weak texture and fine structures, including the keyboard and music stand in \autoref{fig:failures}.
+
+\begin{table}[!tb]
+\centering
+\caption{Baseline inference on an RTX 4090 D. UDV2 abbreviates UniDepthV2. Precision is FP32 (UDV2) or FP16 autocast (DA-V2 and VDA). VDA latency is the total clip time divided by 70. All tensors use batch size 1 and 3 color channels. VDA uses 32-frame windows.}
+\label{tab:timing}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\toprule
+Model & Input size & ms/frame & MiB\\
+\midrule
+UDV2 ViT-S/14 & $658{\times}868$ & $30.351\pm0.004$ & 583.5\\
+DA-V2 Small & $518{\times}924$ & $19.158\pm0.038$ & 339.3\\
+VDA Small & $518{\times}924$ & $26.178\pm0.105$ & 2632.3\\
+\bottomrule
+\end{tabular}
+\end{table}
+\autoref{tab:timing} includes preprocessing, inference, output resizing, and CPU transfer. Latency is the mean and standard deviation over three warmed runs on 32 NYU development images or the supplied clip. Peak memory is allocated GPU memory. Global scaling adds one multiplication per pixel. End-to-end fusion cost remains unmeasured.
+
+\subsection{Single-image calibration on NYU and KITTI}
+
+\paragraph{Global calibration.}
+Weighted-median scaling lowers AbsRel by 21.2\% on NYU and 14.5\% on KITTI (\autoref{tab:static}). The best direct fitter depends on the metric: NYU's median scale achieves lower RMSE and higher $\delta_1$ than its weighted median. On NYU, raw distances are 6.77\% too large on the room-averaged geometric scale. Log-bias fitting moves that bias to $-0.55$\%. On KITTI, a stronger downward adjustment learned with the squared relative error instead worsens AbsRel to 0.10675. The fitting objective matters even when the intervention is just one scalar.
+
+\paragraph{Image-dependent versus spatial scales.}
+Frozen-feature Multi improves on the fixed control in NYU (paired 95\% interval $[-0.01038,-0.00458]$). The mean-strength and shuffled controls yield 0.10315 and 0.10972 versus Multi's 0.09464. On KITTI, both controls also lose accuracy (0.08431 and 0.08511 versus 0.08305), but the difference from the validation-selected fixed scale is smaller and its interval includes zero ($[-0.002162,+0.000094]$). The spatial U-Net obtains lower KITTI AbsRel and RMSE point estimates than either and improves against its own image-mean control. On NYU, it trails frozen-feature routing in all three metrics. Thus a useful adjustment can be image-wide in one evaluation and more spatially dependent in another.
+
+\paragraph{Where fixed scaling helps.}
+The typical raw predicted-to-target depth ratios of images helped versus hurt by the validation-selected fixed scale are 1.111 versus 0.976 on NYU and 1.049 versus 1.005 on KITTI. Routing gains over the fixed control are larger in the deepest than the shallowest quartile of images, grouped by median valid ground-truth depth. On KITTI, the Multi reduction from raw is larger on urban commercial streets (0.0204 AbsRel) than on wooded open roads (0.0040). Scene type, measured depth, and original prediction bias covary. The comparisons are descriptive within each protocol.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{video/figures/frame_034.png}
+\caption{Required relative-depth comparison at frame 34. From left to right: RGB, independent Depth Anything V2-Small, and offline Video Depth Anything-Small. Both recover the track and the sky ordering, with differences around narrow supports. Each method's color range is fixed over the whole clip.}
+\label{fig:clip}
+\end{figure*}
+\begin{table*}[!t]
+\centering
+\caption{Held-out RGB-D video results. The parent applies the same single-frame calibration as its development-selected head. Temporal error uses Eq.~\eqref{eq:temp}.}
+\label{tab:video}
+\begin{tabular}{llrrrr}
+\toprule
+Dataset & Method & AbsRel $\downarrow$ & RMSE (m) $\downarrow$ & $\delta_1$ $\uparrow$ & Temporal $\downarrow$\\
+\midrule
+NYU H5 & Raw & .15344 & .58164 & 83.90\% & .03634\\
+       & Farneb{\"a}ck rule fusion & .15392 & .58052 & 83.82\% & \textbf{.02721}\\
+       & Weighted median (parent) & .11911 & .50635 & 89.04\% & .03634\\
+       & Weighted median + residual head & \textbf{.11070} & \textbf{.47255} & \textbf{90.20\%} & .03313\\
+\midrule
+TUM & Raw & .24272 & .82335 & 70.51\% & .04502\\
+    & Farneb{\"a}ck rule fusion & .24130 & .81654 & \textbf{70.79\%} & \textbf{.02756}\\
+    & Mean gate (parent) & .23966 & .81399 & 64.42\% & .04440\\
+    & Mean gate + residual head & \textbf{.19967} & \textbf{.69180} & 70.64\% & .03645\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Required relative-depth video}
+Both models recover the track and distant sky (\autoref{fig:clip}). VDA often shows smoother contiguous supports, while thin bars still change thickness and the car edges retain artifacts. Dark sky and tree regions can saturate at the fixed display range. \autoref{fig:video-failure} shows consecutive frames around a challenging boundary.
+
+\subsection{Metric video: accuracy versus stability}
+
+On TUM, the weighted-median scale $s=0.889$ raises AbsRel from 0.24272 to 0.24560 and helps 11 of 33 recordings. It shifts the passing $\delta_1$ interval for the raw depth ratio from $(0.8,1.25)$ to $(0.8/s,1.25/s)$, pushing some already accurate pixels outside the threshold. The Mean gate improves over this anchor, but its advantage over Raw is uncertain and $\delta_1$ falls by 6.09 points. Two audited frames with nearly identical gate descriptors received scales near 0.898, though their ground-truth-optimal scales were 1.049 and 0.376. This illustrates both limited input information and the gate's restricted adjustment range.
+
+The selected heads improve AbsRel over their matched parents (\autoref{tab:video}), with paired 95\% intervals of $[-0.01182,-0.00558]$ on NYU and $[-0.06290,-0.02349]$ on TUM. Still, 35.4\% and 26.5\% of frames degrade relative to the corresponding parent. The fixed half-history rule gives the lowest temporal error in the table but slightly increases NYU AbsRel. With Raw plus the residual head, 101 of 215 NYU rooms improve AbsRel and worsen temporal error. Averaging can damp variation and can also import stale or misaligned depth.
+
+\begin{table}[!htb]
+\centering
+\caption{Development output interventions on Raw + residual head (NYU) and Raw + U-Net head (TUM). Lower is better. Both interventions retain the original two-frame features.}
+\label{tab:outputs}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{NYU H5} & \multicolumn{2}{c}{TUM}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Output & AbsRel & Temporal & AbsRel & Temporal\\
+\midrule
+Parent & .14518 & .03461 & .44877 & .04042\\
+Blend only & .14060 & .02629 & .43016 & .02624\\
+Correction only & .11420 & .04250 & .39232 & .04558\\
+Full & .11177 & .03518 & .37741 & .03312\\
+\bottomrule
+\end{tabular}
+\end{table}
+We zero the correction or the blend weight of an already fitted head (\autoref{tab:outputs}). Blending alone reduces temporal error and makes a smaller improvement to metric accuracy. Correction alone makes the larger improvement to AbsRel, but introduces more temporal variation. The direction of these temporal effects is consistent across all 12 development heads per dataset. The correction-only output still uses two-frame features. An equal-capacity head trained on single frames would be needed to determine how much of the accuracy gain depends on the preceding frame.
+
+\section{Failure Analysis}
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.86\textwidth]{failures/stereo_zoom.png}\\[-.3ex]
+\includegraphics[width=.86\textwidth]{failures/nyu_zoom.png}
+\caption{Difficult labeled cases. Top: Middlebury PianoL and a close view of SGBM failures near weak or repetitive texture and small structures. Red marks invalid predictions. Bottom: NYU image \#469, showing the RGB doorway, filled ground truth, raw metric depth, and AbsRel. A scalar cannot recover missing depth structure behind the doorway.}
+\label{fig:failures}
+\end{figure*}
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=.55\columnwidth]{failures/video_zoom.png}
+\caption{A local region across frames 33--37. Columns show RGB, frame-wise relative depth, and video relative depth. Intersecting bars and moving boundaries remain challenging.}
+\label{fig:video-failure}
+\end{figure}
+
+
+\paragraph{Stereo: ambiguous correspondence.}
+PianoL has the largest SGBM valid-pixel MAE among the 15 scenes (6.81 pixels). Repeated keyboard texture admits competing matches, and the wall has little texture. The right side of the RGB crop also has narrowly spaced boundaries. \autoref{fig:failures} shows invalid spans and erroneous disparities together. The observed error would give an incomplete picture without the valid-pixel fraction.
+
+\paragraph{Static depth: scale and local geometry.}
+NYU \#469 has raw AbsRel of 0.675 and a median prediction-to-target ratio of about 1.45 in the valid crop. The model preserves the gross doorway layout but smooths depth variation behind it. Calibration can reduce the global overestimate while leaving the missing local structure. Transparent and reflective surfaces introduce another ambiguity. In NYU \#35 the glass region has a target median of 6.18 m and a predicted median of 4.70 m. The neighboring frame of the door has much closer agreement (5.02 versus 4.93 m). The glass-region target is consistent with observations behind the glass. A single multiplier cannot correct this discrepancy independently of the door frame.
+
+\paragraph{Video: motion, thin structures, and domain shift.}
+Thin supports change appearance at occlusions (\autoref{fig:video-failure}). On the transfer clip, NYU-R lowers the shared-scale temporal proxy from 0.04411 to 0.03545, while TUM-R raises it to 0.05056. TUM-U averages 88.5\% history weight on usable pixels and peaks one frame later than Raw, consistent with lag. TUM-R averages a $-9.9$\% correction, near its lower bound. When its validity mask switches, pixels can abruptly revert to Raw. These unlabeled observations cannot establish metric accuracy.
+
+\section{Depth-Aware Application}
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\columnwidth]{application.jpg}
+\caption{Depth-aware background blur on supplied frame 34. Left: original RGB. Center: Video Depth Anything-Small relative inverse depth. Right: stronger blur for distant regions with detail preserved on nearer parts of the track.}
+\label{fig:application}
+\end{figure}
+
+On frame 34, we map VDA inverse depth to background weight using a smooth ramp (\autoref{fig:application}). The weight is one at or below 0.75 and zero at or above 2.6, in relative-depth units. A seven-pixel Gaussian blurs background-weighted RGB at $640\times360$. Dividing by blurred weights before compositing reduces foreground color bleed. Near track detail is retained, while distant supports and clouds soften. Misclassified foreground bars may also blur. The effect uses saved predictions.
+
+\section{Reproducibility}
+The public repository contains configurations in \texttt{Proj/configs/explore\_b}, the \href{https://github.com/juruohejiarui/Homework-AIAA3201/tree/main/Proj/reports/course_part1_part2}{baseline archive} and its \href{https://github.com/juruohejiarui/Homework-AIAA3201/releases/tag/course-part1-part2-20261114}{prediction release}, and the \href{https://github.com/juruohejiarui/Homework-AIAA3201/blob/main/Proj/reports/part3_b/retrospective_20261129/06_full_static_matrix.md}{full NYU and KITTI matrix}. The application figure is reproducible from the saved VDA output and the compositing script.
+
+\section{Conclusion}
+A training-fitted scalar reduces metric error on both indoor NYU and outdoor KITTI Eigen. Image-level frozen features yield the clearest gains on NYU, while spatial scaling gives the lowest KITTI AbsRel among the displayed methods. The weaker transfer to TUM points to differences in the direction and magnitude of raw scale error across recordings. For RGB-D video, two-frame fusion improves metric accuracy relative to matched parents, while fixed-weight flow fusion better suppresses temporal error. Output interventions trace these effects to the correction and historical blend, respectively. An equal-capacity single-frame control, additional fusion seeds, and a dedicated correspondence-mask intervention would clarify which remaining gains depend on temporal information.
+
+\clearpage
+{\small
+\bibliographystyle{ieeenat_fullname}
+\bibliography{references}
+}
+\end{document}

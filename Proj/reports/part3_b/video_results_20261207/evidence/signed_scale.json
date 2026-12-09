@@ -1,0 +1,2020 @@
+{
+  "nyu_mat": {
+    "selected": 654,
+    "scored": 654,
+    "groups": 215,
+    "groups_raw_above_gt": 175,
+    "groups_raw_below_gt": 40,
+    "group_log_percentiles_10_50_90": [
+      -0.04371033878734712,
+      0.07099544839173322,
+      0.17608196469044085
+    ],
+    "log_bias_scale": 0.9314803081601205,
+    "sample_image_equal": {
+      "raw_log_bias": 0.06535529476486876,
+      "raw_log_ci": [
+        0.05352037901038286,
+        0.07694637910316957
+      ],
+      "raw_bias_percent": 6.753824776289011,
+      "raw_ci_percent": [
+        5.497849096614541,
+        7.998416512049059
+      ],
+      "calibrated_bias_percent": -0.5609144001108044,
+      "calibrated_ci_percent": [
+        -1.730831013255597,
+        0.5983982934485036
+      ]
+    },
+    "group_equal": {
+      "raw_log_bias": 0.06550126468276733,
+      "raw_log_ci": [
+        0.05247655275577992,
+        0.07803116583568874
+      ],
+      "raw_bias_percent": 6.7694087606957565,
+      "raw_ci_percent": [
+        5.387785125748157,
+        8.115635328628032
+      ],
+      "calibrated_bias_percent": -0.5463982255132473,
+      "calibrated_ci_percent": [
+        -1.8333534347555431,
+        0.707585312837651
+      ]
+    },
+    "group_equal_without_pioneer": null,
+    "groups_detail": {
+      "bathroom_0003": {
+        "images": 1,
+        "raw_log_bias": 0.10759196704655084
+      },
+      "bathroom_0004": {
+        "images": 1,
+        "raw_log_bias": 0.026187828700341764
+      },
+      "bathroom_0008": {
+        "images": 1,
+        "raw_log_bias": -0.4519827175426825
+      },
+      "bathroom_0009": {
+        "images": 1,
+        "raw_log_bias": 0.21645342738240525
+      },
+      "bathroom_0012": {
+        "images": 3,
+        "raw_log_bias": 0.041244406110677645
+      },
+      "bathroom_0015": {
+        "images": 2,
+        "raw_log_bias": -0.0011419110071681402
+      },
+      "bathroom_0017": {
+        "images": 3,
+        "raw_log_bias": -0.09739346262590955
+      },
+      "bathroom_0018": {
+        "images": 3,
+        "raw_log_bias": -0.13811730915989312
+      },
+      "bathroom_0020": {
+        "images": 2,
+        "raw_log_bias": 0.1310213266219568
+      },
+      "bathroom_0021": {
+        "images": 2,
+        "raw_log_bias": 0.07994007857653221
+      },
+      "bathroom_0022": {
+        "images": 2,
+        "raw_log_bias": -0.06483194865263109
+      },
+      "bathroom_0025": {
+        "images": 2,
+        "raw_log_bias": -0.09727009320857276
+      },
+      "bathroom_0026": {
+        "images": 3,
+        "raw_log_bias": 0.006060159637781
+      },
+      "bathroom_0029": {
+        "images": 2,
+        "raw_log_bias": 0.08530026290397735
+      },
+      "bathroom_0031": {
+        "images": 3,
+        "raw_log_bias": 0.00830528099654341
+      },
+      "bathroom_0036": {
+        "images": 3,
+        "raw_log_bias": 0.1959415161202712
+      },
+      "bathroom_0037": {
+        "images": 2,
+        "raw_log_bias": -0.09608254883720738
+      },
+      "bathroom_0038": {
+        "images": 3,
+        "raw_log_bias": 0.07400677856206685
+      },
+      "bathroom_0040": {
+        "images": 2,
+        "raw_log_bias": 0.11115895387747818
+      },
+      "bathroom_0043": {
+        "images": 3,
+        "raw_log_bias": -0.08716493402782927
+      },
+      "bathroom_0044": {
+        "images": 2,
+        "raw_log_bias": 0.0469928460810457
+      },
+      "bathroom_0046": {
+        "images": 2,
+        "raw_log_bias": 0.05303631819782746
+      },
+      "bathroom_0047": {
+        "images": 2,
+        "raw_log_bias": 0.027055234328485982
+      },
+      "bathroom_0052": {
+        "images": 2,
+        "raw_log_bias": -0.007833121332662119
+      },
+      "bathroom_0058": {
+        "images": 3,
+        "raw_log_bias": -0.08765789655590323
+      },
+      "bathroom_0060": {
+        "images": 3,
+        "raw_log_bias": -0.0056198978534739985
+      },
+      "bedroom_0003": {
+        "images": 6,
+        "raw_log_bias": 0.15472736708972665
+      },
+      "bedroom_0005": {
+        "images": 3,
+        "raw_log_bias": 0.11898774208710018
+      },
+      "bedroom_0006": {
+        "images": 6,
+        "raw_log_bias": 0.17112867268526474
+      },
+      "bedroom_0007": {
+        "images": 5,
+        "raw_log_bias": 0.17609965417736645
+      },
+      "bedroom_0011": {
+        "images": 2,
+        "raw_log_bias": 0.21324690185568684
+      },
+      "bedroom_0013": {
+        "images": 5,
+        "raw_log_bias": 0.08234254851499878
+      },
+      "bedroom_0018": {
+        "images": 4,
+        "raw_log_bias": 0.21212034857766057
+      },
+      "bedroom_0022": {
+        "images": 1,
+        "raw_log_bias": 0.11487964707116649
+      },
+      "bedroom_0024": {
+        "images": 2,
+        "raw_log_bias": 0.082068187886776
+      },
+      "bedroom_0027": {
+        "images": 3,
+        "raw_log_bias": -0.05632893608931778
+      },
+      "bedroom_0030": {
+        "images": 3,
+        "raw_log_bias": 0.06528371330872478
+      },
+      "bedroom_0032": {
+        "images": 4,
+        "raw_log_bias": 0.0290680847105391
+      },
+      "bedroom_0037": {
+        "images": 3,
+        "raw_log_bias": 0.033393974322892185
+      },
+      "bedroom_0043": {
+        "images": 2,
+        "raw_log_bias": 0.03980983437940573
+      },
+      "bedroom_0044": {
+        "images": 2,
+        "raw_log_bias": 0.06923501915308473
+      },
+      "bedroom_0046": {
+        "images": 3,
+        "raw_log_bias": 0.08652183594216954
+      },
+      "bedroom_0048": {
+        "images": 5,
+        "raw_log_bias": 0.05754011358685165
+      },
+      "bedroom_0049": {
+        "images": 3,
+        "raw_log_bias": -0.04866854236052571
+      },
+      "bedroom_0054": {
+        "images": 3,
+        "raw_log_bias": 0.17605543046005243
+      },
+      "bedroom_0055": {
+        "images": 2,
+        "raw_log_bias": 0.11496049936620602
+      },
+      "bedroom_0058": {
+        "images": 4,
+        "raw_log_bias": 0.060218738707084704
+      },
+      "bedroom_0061": {
+        "images": 3,
+        "raw_log_bias": 0.07783768670470224
+      },
+      "bedroom_0064": {
+        "images": 3,
+        "raw_log_bias": 0.04675917606969906
+      },
+      "bedroom_0068": {
+        "images": 3,
+        "raw_log_bias": 0.09712597072607392
+      },
+      "bedroom_0070": {
+        "images": 2,
+        "raw_log_bias": 0.06314265773409863
+      },
+      "bedroom_0073": {
+        "images": 2,
+        "raw_log_bias": 0.15130021091304935
+      },
+      "bedroom_0075": {
+        "images": 2,
+        "raw_log_bias": 0.04144075612771174
+      },
+      "bedroom_0077": {
+        "images": 2,
+        "raw_log_bias": -0.12793943958521317
+      },
+      "bedroom_0083": {
+        "images": 2,
+        "raw_log_bias": 0.08511618989315498
+      },
+      "bedroom_0084": {
+        "images": 4,
+        "raw_log_bias": 0.01778622696066609
+      },
+      "bedroom_0085": {
+        "images": 4,
+        "raw_log_bias": -0.012900470766953935
+      },
+      "bedroom_0087": {
+        "images": 3,
+        "raw_log_bias": 0.16537713088685588
+      },
+      "bedroom_0088": {
+        "images": 3,
+        "raw_log_bias": 0.06287992343307584
+      },
+      "bedroom_0089": {
+        "images": 3,
+        "raw_log_bias": 0.1477118858783144
+      },
+      "bedroom_0091": {
+        "images": 2,
+        "raw_log_bias": 0.018895465815648466
+      },
+      "bedroom_0092": {
+        "images": 3,
+        "raw_log_bias": 0.07392403181596673
+      },
+      "bedroom_0093": {
+        "images": 2,
+        "raw_log_bias": 0.024188434131349315
+      },
+      "bedroom_0095": {
+        "images": 4,
+        "raw_log_bias": 0.030475182705704595
+      },
+      "bedroom_0099": {
+        "images": 3,
+        "raw_log_bias": 0.039744131234062584
+      },
+      "bedroom_0101": {
+        "images": 4,
+        "raw_log_bias": 0.15456620372451843
+      },
+      "bedroom_0102": {
+        "images": 2,
+        "raw_log_bias": 0.09529555405881691
+      },
+      "bedroom_0103": {
+        "images": 3,
+        "raw_log_bias": 0.10383873717208363
+      },
+      "bedroom_0105": {
+        "images": 2,
+        "raw_log_bias": 0.07327959076151183
+      },
+      "bedroom_0108": {
+        "images": 3,
+        "raw_log_bias": 0.08420237281861309
+      },
+      "bedroom_0109": {
+        "images": 3,
+        "raw_log_bias": 0.11184556921087967
+      },
+      "bedroom_0110": {
+        "images": 3,
+        "raw_log_bias": -0.1812773832663753
+      },
+      "bedroom_0111": {
+        "images": 3,
+        "raw_log_bias": 0.1343192558492434
+      },
+      "bedroom_0112": {
+        "images": 3,
+        "raw_log_bias": 0.1438595353684302
+      },
+      "bedroom_0114": {
+        "images": 3,
+        "raw_log_bias": 0.019696163890949647
+      },
+      "bedroom_0115": {
+        "images": 3,
+        "raw_log_bias": 0.08687185975667903
+      },
+      "bedroom_0117": {
+        "images": 2,
+        "raw_log_bias": 0.0936017932940264
+      },
+      "bedroom_0119": {
+        "images": 3,
+        "raw_log_bias": 0.07562782488713787
+      },
+      "bedroom_0121": {
+        "images": 2,
+        "raw_log_bias": 0.08512573720006716
+      },
+      "bedroom_0122": {
+        "images": 2,
+        "raw_log_bias": -0.042750304902987944
+      },
+      "bedroom_0123": {
+        "images": 2,
+        "raw_log_bias": 0.07708079014923631
+      },
+      "bedroom_0127": {
+        "images": 3,
+        "raw_log_bias": 0.10607004385190588
+      },
+      "bedroom_0128": {
+        "images": 2,
+        "raw_log_bias": 0.047626500791776424
+      },
+      "bedroom_0131": {
+        "images": 4,
+        "raw_log_bias": 0.1819737897562509
+      },
+      "bedroom_0133": {
+        "images": 5,
+        "raw_log_bias": 0.18699476190653136
+      },
+      "bedroom_0134": {
+        "images": 3,
+        "raw_log_bias": 0.10690016688323976
+      },
+      "bedroom_0135": {
+        "images": 4,
+        "raw_log_bias": 0.02262386691435659
+      },
+      "bedroom_0137": {
+        "images": 3,
+        "raw_log_bias": 0.05802998179081168
+      },
+      "bedroom_0139": {
+        "images": 3,
+        "raw_log_bias": 0.0639346098033905
+      },
+      "bookstore_0001": {
+        "images": 11,
+        "raw_log_bias": 0.16070285023433792
+      },
+      "classroom_0001": {
+        "images": 2,
+        "raw_log_bias": 0.11499193264062404
+      },
+      "classroom_0007": {
+        "images": 3,
+        "raw_log_bias": -0.03938182216791189
+      },
+      "classroom_0008": {
+        "images": 2,
+        "raw_log_bias": 0.2056108532993119
+      },
+      "classroom_0009": {
+        "images": 2,
+        "raw_log_bias": 0.14603896644472558
+      },
+      "classroom_0014": {
+        "images": 2,
+        "raw_log_bias": 0.09472428803732544
+      },
+      "classroom_0015": {
+        "images": 1,
+        "raw_log_bias": -0.0016050343487219747
+      },
+      "classroom_0017": {
+        "images": 3,
+        "raw_log_bias": 0.004478459820546373
+      },
+      "classroom_0023": {
+        "images": 4,
+        "raw_log_bias": 0.1381390038989905
+      },
+      "classroom_0024": {
+        "images": 2,
+        "raw_log_bias": 0.2049592743256678
+      },
+      "classroom_0026": {
+        "images": 2,
+        "raw_log_bias": 0.09986863713757813
+      },
+      "computer_lab_0001": {
+        "images": 3,
+        "raw_log_bias": -0.010955543757310407
+      },
+      "dining_room_0003": {
+        "images": 3,
+        "raw_log_bias": 0.1043334869953287
+      },
+      "dining_room_0005": {
+        "images": 2,
+        "raw_log_bias": 0.01031932075501178
+      },
+      "dining_room_0006": {
+        "images": 2,
+        "raw_log_bias": -0.018658404476065076
+      },
+      "dining_room_0009": {
+        "images": 2,
+        "raw_log_bias": 0.0731897020849229
+      },
+      "dining_room_0011": {
+        "images": 2,
+        "raw_log_bias": 0.0029369936304785016
+      },
+      "dining_room_0017": {
+        "images": 3,
+        "raw_log_bias": 0.09598351034811169
+      },
+      "dining_room_0018": {
+        "images": 5,
+        "raw_log_bias": 0.13422974419351433
+      },
+      "dining_room_0020": {
+        "images": 3,
+        "raw_log_bias": -0.05015529849929438
+      },
+      "dining_room_0021": {
+        "images": 3,
+        "raw_log_bias": 0.17567290869469576
+      },
+      "dining_room_0022": {
+        "images": 2,
+        "raw_log_bias": -0.008164960431336028
+      },
+      "dining_room_0025": {
+        "images": 5,
+        "raw_log_bias": -0.05229914252351721
+      },
+      "dining_room_0026": {
+        "images": 3,
+        "raw_log_bias": 0.08695440560904649
+      },
+      "dining_room_0030": {
+        "images": 4,
+        "raw_log_bias": 0.11307273079076496
+      },
+      "dining_room_0032": {
+        "images": 4,
+        "raw_log_bias": 0.0484607215056602
+      },
+      "dining_room_0035": {
+        "images": 3,
+        "raw_log_bias": 0.09066970546055901
+      },
+      "dining_room_0036": {
+        "images": 6,
+        "raw_log_bias": 0.07514569501154417
+      },
+      "dining_room_0038": {
+        "images": 3,
+        "raw_log_bias": 0.019922103986826877
+      },
+      "foyer_0001": {
+        "images": 2,
+        "raw_log_bias": 0.05637442533983275
+      },
+      "home_office_0001": {
+        "images": 4,
+        "raw_log_bias": 0.04433379069960752
+      },
+      "home_office_0002": {
+        "images": 4,
+        "raw_log_bias": 0.1338365965041846
+      },
+      "home_office_0003": {
+        "images": 2,
+        "raw_log_bias": 0.10087547991211272
+      },
+      "home_office_0009": {
+        "images": 3,
+        "raw_log_bias": 0.11268047820951632
+      },
+      "home_office_0010": {
+        "images": 4,
+        "raw_log_bias": 0.07390636325660865
+      },
+      "home_office_0012": {
+        "images": 3,
+        "raw_log_bias": 0.16136334632229066
+      },
+      "home_office_0014": {
+        "images": 4,
+        "raw_log_bias": 0.056930189452736896
+      },
+      "kitchen_0002": {
+        "images": 9,
+        "raw_log_bias": 0.13321629261019308
+      },
+      "kitchen_0004": {
+        "images": 2,
+        "raw_log_bias": 0.13983753535211108
+      },
+      "kitchen_0005": {
+        "images": 5,
+        "raw_log_bias": 0.21380307067068985
+      },
+      "kitchen_0007": {
+        "images": 4,
+        "raw_log_bias": 0.0065304981281380375
+      },
+      "kitchen_0009": {
+        "images": 1,
+        "raw_log_bias": 0.2790550539975452
+      },
+      "kitchen_0015": {
+        "images": 1,
+        "raw_log_bias": 0.22863865759777025
+      },
+      "kitchen_0021": {
+        "images": 3,
+        "raw_log_bias": 0.05950870191379518
+      },
+      "kitchen_0022": {
+        "images": 5,
+        "raw_log_bias": 0.013015072234140463
+      },
+      "kitchen_0023": {
+        "images": 5,
+        "raw_log_bias": 0.04289833370218071
+      },
+      "kitchen_0024": {
+        "images": 5,
+        "raw_log_bias": 0.04733211626246027
+      },
+      "kitchen_0025": {
+        "images": 3,
+        "raw_log_bias": 0.05132972901049545
+      },
+      "kitchen_0026": {
+        "images": 3,
+        "raw_log_bias": 0.06722107879533068
+      },
+      "kitchen_0027": {
+        "images": 5,
+        "raw_log_bias": -0.08114905427044336
+      },
+      "kitchen_0030": {
+        "images": 5,
+        "raw_log_bias": -0.03014731717833759
+      },
+      "kitchen_0032": {
+        "images": 5,
+        "raw_log_bias": 0.020482952663706706
+      },
+      "kitchen_0034": {
+        "images": 3,
+        "raw_log_bias": 0.09410626103056197
+      },
+      "kitchen_0038": {
+        "images": 4,
+        "raw_log_bias": 0.15593804494152902
+      },
+      "kitchen_0039": {
+        "images": 6,
+        "raw_log_bias": 0.005160348958608928
+      },
+      "kitchen_0040": {
+        "images": 4,
+        "raw_log_bias": 0.1096408029886067
+      },
+      "kitchen_0042": {
+        "images": 3,
+        "raw_log_bias": -0.04397961859806566
+      },
+      "kitchen_0044": {
+        "images": 6,
+        "raw_log_bias": 0.01874031784948605
+      },
+      "kitchen_0046": {
+        "images": 3,
+        "raw_log_bias": 0.005631648523589221
+      },
+      "kitchen_0054": {
+        "images": 3,
+        "raw_log_bias": 0.0594552817359301
+      },
+      "kitchen_0055": {
+        "images": 2,
+        "raw_log_bias": 0.13854963754648197
+      },
+      "kitchen_0056": {
+        "images": 4,
+        "raw_log_bias": 0.15210213684924342
+      },
+      "kitchen_0057": {
+        "images": 4,
+        "raw_log_bias": 0.04844454478952063
+      },
+      "kitchen_0058": {
+        "images": 3,
+        "raw_log_bias": 0.038424000490611496
+      },
+      "living_room_0002": {
+        "images": 1,
+        "raw_log_bias": 0.1622772475526563
+      },
+      "living_room_0003": {
+        "images": 5,
+        "raw_log_bias": 0.12479400812443628
+      },
+      "living_room_0008": {
+        "images": 2,
+        "raw_log_bias": 0.20865403975930796
+      },
+      "living_room_0009": {
+        "images": 1,
+        "raw_log_bias": 0.203578399299734
+      },
+      "living_room_0013": {
+        "images": 2,
+        "raw_log_bias": 0.15177855537333304
+      },
+      "living_room_0014": {
+        "images": 1,
+        "raw_log_bias": 0.1508686046681542
+      },
+      "living_room_0021": {
+        "images": 1,
+        "raw_log_bias": 0.31336140329077355
+      },
+      "living_room_0025": {
+        "images": 3,
+        "raw_log_bias": 0.018994808370207845
+      },
+      "living_room_0026": {
+        "images": 2,
+        "raw_log_bias": 0.012716535827041141
+      },
+      "living_room_0027": {
+        "images": 3,
+        "raw_log_bias": -0.2080792126552189
+      },
+      "living_room_0028": {
+        "images": 4,
+        "raw_log_bias": -0.09418591621073072
+      },
+      "living_room_0030": {
+        "images": 2,
+        "raw_log_bias": 0.0006624240189134663
+      },
+      "living_room_0031": {
+        "images": 3,
+        "raw_log_bias": 0.022561072616537725
+      },
+      "living_room_0034": {
+        "images": 5,
+        "raw_log_bias": 0.040671859260198374
+      },
+      "living_room_0036": {
+        "images": 3,
+        "raw_log_bias": 0.12163616473231083
+      },
+      "living_room_0041": {
+        "images": 4,
+        "raw_log_bias": 0.0006520755405296143
+      },
+      "living_room_0043": {
+        "images": 4,
+        "raw_log_bias": 0.1864116701340339
+      },
+      "living_room_0044": {
+        "images": 4,
+        "raw_log_bias": -0.002375432907306515
+      },
+      "living_room_0045": {
+        "images": 4,
+        "raw_log_bias": 0.04574306213364192
+      },
+      "living_room_0048": {
+        "images": 2,
+        "raw_log_bias": 0.19948454498591733
+      },
+      "living_room_0049": {
+        "images": 4,
+        "raw_log_bias": -0.0024423445792447727
+      },
+      "living_room_0051": {
+        "images": 4,
+        "raw_log_bias": -0.03074384587211549
+      },
+      "living_room_0052": {
+        "images": 2,
+        "raw_log_bias": 0.09506290125163719
+      },
+      "living_room_0053": {
+        "images": 3,
+        "raw_log_bias": 0.02903867319531758
+      },
+      "living_room_0054": {
+        "images": 2,
+        "raw_log_bias": 0.11680756331856906
+      },
+      "living_room_0056": {
+        "images": 1,
+        "raw_log_bias": -0.12507004630679608
+      },
+      "living_room_0057": {
+        "images": 2,
+        "raw_log_bias": -0.13851284129317054
+      },
+      "living_room_0059": {
+        "images": 4,
+        "raw_log_bias": -0.06015188162664531
+      },
+      "living_room_0060": {
+        "images": 2,
+        "raw_log_bias": 0.06139710934940714
+      },
+      "living_room_0061": {
+        "images": 1,
+        "raw_log_bias": -0.04648647829273611
+      },
+      "living_room_0064": {
+        "images": 1,
+        "raw_log_bias": 0.004502772845654152
+      },
+      "living_room_0066": {
+        "images": 1,
+        "raw_log_bias": 0.09873674635336802
+      },
+      "living_room_0072": {
+        "images": 1,
+        "raw_log_bias": 0.1280393439358919
+      },
+      "living_room_0075": {
+        "images": 2,
+        "raw_log_bias": -0.03166434770764856
+      },
+      "living_room_0076": {
+        "images": 1,
+        "raw_log_bias": 0.09624053447244556
+      },
+      "living_room_0079": {
+        "images": 3,
+        "raw_log_bias": 0.004333369430467404
+      },
+      "living_room_0080": {
+        "images": 3,
+        "raw_log_bias": -0.04330641907126931
+      },
+      "living_room_0081": {
+        "images": 5,
+        "raw_log_bias": 0.117898938657288
+      },
+      "living_room_0084": {
+        "images": 4,
+        "raw_log_bias": 0.08673713175178346
+      },
+      "living_room_0087": {
+        "images": 5,
+        "raw_log_bias": 0.03203449988079567
+      },
+      "office_0005": {
+        "images": 1,
+        "raw_log_bias": 0.014326728149448095
+      },
+      "office_0007": {
+        "images": 1,
+        "raw_log_bias": 0.20546085538651745
+      },
+      "office_0008": {
+        "images": 4,
+        "raw_log_bias": 0.049700214493386075
+      },
+      "office_0010": {
+        "images": 1,
+        "raw_log_bias": 0.11121110132467545
+      },
+      "office_0013": {
+        "images": 7,
+        "raw_log_bias": 0.13729273510008602
+      },
+      "office_0014": {
+        "images": 4,
+        "raw_log_bias": 0.07907987826856552
+      },
+      "office_0015": {
+        "images": 5,
+        "raw_log_bias": 0.09182492841593462
+      },
+      "office_0016": {
+        "images": 1,
+        "raw_log_bias": 0.197961910959804
+      },
+      "office_0017": {
+        "images": 1,
+        "raw_log_bias": 0.04826495594950322
+      },
+      "office_0020": {
+        "images": 2,
+        "raw_log_bias": 0.07798683086253065
+      },
+      "office_0022": {
+        "images": 5,
+        "raw_log_bias": 0.13781396136520427
+      },
+      "office_0027": {
+        "images": 6,
+        "raw_log_bias": 0.0908939111724895
+      },
+      "office_kitchen_0002": {
+        "images": 4,
+        "raw_log_bias": 0.030759887288936062
+      },
+      "playroom_0005": {
+        "images": 6,
+        "raw_log_bias": -0.007002070956509426
+      },
+      "playroom_0007": {
+        "images": 3,
+        "raw_log_bias": 0.036371199161843386
+      },
+      "playroom_0008": {
+        "images": 5,
+        "raw_log_bias": 0.08997563346210628
+      },
+      "reception_room_0003": {
+        "images": 5,
+        "raw_log_bias": -0.008709246887189303
+      },
+      "study_0001": {
+        "images": 5,
+        "raw_log_bias": 0.1847829281774868
+      },
+      "study_0002": {
+        "images": 4,
+        "raw_log_bias": 0.107351006477828
+      },
+      "study_0007": {
+        "images": 2,
+        "raw_log_bias": 0.07099544839173322
+      },
+      "study_room_0001": {
+        "images": 1,
+        "raw_log_bias": 0.2568353940087373
+      },
+      "study_room_0006": {
+        "images": 1,
+        "raw_log_bias": 0.3735709834982212
+      }
+    }
+  },
+  "nyuv2": {
+    "selected": 2580,
+    "scored": 2580,
+    "groups": 215,
+    "groups_raw_above_gt": 197,
+    "groups_raw_below_gt": 18,
+    "group_log_percentiles_10_50_90": [
+      0.00528413294444096,
+      0.07484065196307445,
+      0.1790062909831685
+    ],
+    "log_bias_scale": 0.9135672368132622,
+    "sample_image_equal": {
+      "raw_log_bias": 0.08424461710600636,
+      "raw_log_ci": [
+        0.07420708188399772,
+        0.09457262786936546
+      ],
+      "raw_bias_percent": 8.789497898440455,
+      "raw_ci_percent": [
+        7.702981576810029,
+        9.918899198857325
+      ],
+      "calibrated_bias_percent": -0.613479010619554,
+      "calibrated_ci_percent": [
+        -1.606084724323972,
+        0.4183050146555905
+      ]
+    },
+    "group_equal": {
+      "raw_log_bias": 0.08424461710600638,
+      "raw_log_ci": [
+        0.07420708188399773,
+        0.09457262786936545
+      ],
+      "raw_bias_percent": 8.789497898440457,
+      "raw_ci_percent": [
+        7.70298157681003,
+        9.918899198857323
+      ],
+      "calibrated_bias_percent": -0.6134790106195527,
+      "calibrated_ci_percent": [
+        -1.6060847243239706,
+        0.4183050146555891
+      ]
+    },
+    "group_equal_without_pioneer": null,
+    "groups_detail": {
+      "bathroom_0003": {
+        "images": 12,
+        "raw_log_bias": 0.15730653351194337
+      },
+      "bathroom_0004": {
+        "images": 12,
+        "raw_log_bias": 0.026104416246278062
+      },
+      "bathroom_0008": {
+        "images": 12,
+        "raw_log_bias": 0.17554952585952266
+      },
+      "bathroom_0009": {
+        "images": 12,
+        "raw_log_bias": 0.13372361553424375
+      },
+      "bathroom_0012": {
+        "images": 12,
+        "raw_log_bias": 0.1323318694360612
+      },
+      "bathroom_0015": {
+        "images": 12,
+        "raw_log_bias": 0.02660087330112813
+      },
+      "bathroom_0017": {
+        "images": 12,
+        "raw_log_bias": 0.06190392851453743
+      },
+      "bathroom_0018": {
+        "images": 12,
+        "raw_log_bias": -0.12909299548341324
+      },
+      "bathroom_0020": {
+        "images": 12,
+        "raw_log_bias": 0.09919890217942867
+      },
+      "bathroom_0021": {
+        "images": 12,
+        "raw_log_bias": 0.12053956216736848
+      },
+      "bathroom_0022": {
+        "images": 12,
+        "raw_log_bias": -0.06302489072087597
+      },
+      "bathroom_0025": {
+        "images": 12,
+        "raw_log_bias": -0.13444814136082292
+      },
+      "bathroom_0026": {
+        "images": 12,
+        "raw_log_bias": 0.012954590887963724
+      },
+      "bathroom_0029": {
+        "images": 12,
+        "raw_log_bias": 0.07894515365418826
+      },
+      "bathroom_0031": {
+        "images": 12,
+        "raw_log_bias": 0.02592862637847863
+      },
+      "bathroom_0036": {
+        "images": 12,
+        "raw_log_bias": 0.1837212789678111
+      },
+      "bathroom_0037": {
+        "images": 12,
+        "raw_log_bias": 0.05114377933887971
+      },
+      "bathroom_0038": {
+        "images": 12,
+        "raw_log_bias": 0.07102496233887835
+      },
+      "bathroom_0040": {
+        "images": 12,
+        "raw_log_bias": 0.0934734999898289
+      },
+      "bathroom_0043": {
+        "images": 12,
+        "raw_log_bias": 0.025753525891322297
+      },
+      "bathroom_0044": {
+        "images": 12,
+        "raw_log_bias": 0.03867739069906368
+      },
+      "bathroom_0046": {
+        "images": 12,
+        "raw_log_bias": 0.03808640414500101
+      },
+      "bathroom_0047": {
+        "images": 12,
+        "raw_log_bias": 0.1437453702840524
+      },
+      "bathroom_0052": {
+        "images": 12,
+        "raw_log_bias": 0.01920313287793211
+      },
+      "bathroom_0058": {
+        "images": 12,
+        "raw_log_bias": -0.07652880383326412
+      },
+      "bathroom_0060": {
+        "images": 12,
+        "raw_log_bias": -0.020777786094536305
+      },
+      "bedroom_0003": {
+        "images": 12,
+        "raw_log_bias": 0.21131383739112966
+      },
+      "bedroom_0005": {
+        "images": 12,
+        "raw_log_bias": 0.07938477084491187
+      },
+      "bedroom_0006": {
+        "images": 12,
+        "raw_log_bias": 0.15180091553211372
+      },
+      "bedroom_0007": {
+        "images": 12,
+        "raw_log_bias": 0.1905129679991445
+      },
+      "bedroom_0011": {
+        "images": 12,
+        "raw_log_bias": 0.12378656425033424
+      },
+      "bedroom_0013": {
+        "images": 12,
+        "raw_log_bias": 0.07127183505609488
+      },
+      "bedroom_0018": {
+        "images": 12,
+        "raw_log_bias": 0.17860432703402376
+      },
+      "bedroom_0022": {
+        "images": 12,
+        "raw_log_bias": 0.1923688045862403
+      },
+      "bedroom_0024": {
+        "images": 12,
+        "raw_log_bias": 0.16149184471559289
+      },
+      "bedroom_0027": {
+        "images": 12,
+        "raw_log_bias": -0.07049252615073315
+      },
+      "bedroom_0030": {
+        "images": 12,
+        "raw_log_bias": 0.05058163232603363
+      },
+      "bedroom_0032": {
+        "images": 12,
+        "raw_log_bias": 0.004028138291596978
+      },
+      "bedroom_0037": {
+        "images": 12,
+        "raw_log_bias": 0.019583279317389523
+      },
+      "bedroom_0043": {
+        "images": 12,
+        "raw_log_bias": 0.024779053005536667
+      },
+      "bedroom_0044": {
+        "images": 12,
+        "raw_log_bias": 0.062184983020466635
+      },
+      "bedroom_0046": {
+        "images": 12,
+        "raw_log_bias": 0.05793701374199627
+      },
+      "bedroom_0048": {
+        "images": 12,
+        "raw_log_bias": 0.05495501928403707
+      },
+      "bedroom_0049": {
+        "images": 12,
+        "raw_log_bias": -0.09101764309574716
+      },
+      "bedroom_0054": {
+        "images": 12,
+        "raw_log_bias": 0.11522509673133856
+      },
+      "bedroom_0055": {
+        "images": 12,
+        "raw_log_bias": 0.06331121519621738
+      },
+      "bedroom_0058": {
+        "images": 12,
+        "raw_log_bias": 0.06893939943341566
+      },
+      "bedroom_0061": {
+        "images": 12,
+        "raw_log_bias": 0.12434296254774346
+      },
+      "bedroom_0064": {
+        "images": 12,
+        "raw_log_bias": 0.05252338411944899
+      },
+      "bedroom_0068": {
+        "images": 12,
+        "raw_log_bias": 0.055555416439786
+      },
+      "bedroom_0070": {
+        "images": 12,
+        "raw_log_bias": 0.07855616417514961
+      },
+      "bedroom_0073": {
+        "images": 12,
+        "raw_log_bias": 0.07664752781527721
+      },
+      "bedroom_0075": {
+        "images": 12,
+        "raw_log_bias": 0.04682578875610507
+      },
+      "bedroom_0077": {
+        "images": 12,
+        "raw_log_bias": -0.08732388046340689
+      },
+      "bedroom_0083": {
+        "images": 12,
+        "raw_log_bias": 0.14482876785303758
+      },
+      "bedroom_0084": {
+        "images": 12,
+        "raw_log_bias": 0.09455093381655953
+      },
+      "bedroom_0085": {
+        "images": 12,
+        "raw_log_bias": 0.040748466065194146
+      },
+      "bedroom_0087": {
+        "images": 12,
+        "raw_log_bias": 0.10180681187849049
+      },
+      "bedroom_0088": {
+        "images": 12,
+        "raw_log_bias": 0.05260912301937395
+      },
+      "bedroom_0089": {
+        "images": 12,
+        "raw_log_bias": 0.0753775770236062
+      },
+      "bedroom_0091": {
+        "images": 12,
+        "raw_log_bias": -0.0038317440948262196
+      },
+      "bedroom_0092": {
+        "images": 12,
+        "raw_log_bias": 0.06547520356908954
+      },
+      "bedroom_0093": {
+        "images": 12,
+        "raw_log_bias": 0.02330926466010289
+      },
+      "bedroom_0095": {
+        "images": 12,
+        "raw_log_bias": 0.026898648626655582
+      },
+      "bedroom_0099": {
+        "images": 12,
+        "raw_log_bias": 0.0010538144141660072
+      },
+      "bedroom_0101": {
+        "images": 12,
+        "raw_log_bias": 0.1304699213202176
+      },
+      "bedroom_0102": {
+        "images": 12,
+        "raw_log_bias": 0.05548828879934508
+      },
+      "bedroom_0103": {
+        "images": 12,
+        "raw_log_bias": 0.12437799939556139
+      },
+      "bedroom_0105": {
+        "images": 12,
+        "raw_log_bias": 0.04158285041128537
+      },
+      "bedroom_0108": {
+        "images": 12,
+        "raw_log_bias": 0.07456098545401742
+      },
+      "bedroom_0109": {
+        "images": 12,
+        "raw_log_bias": 0.09692973043076956
+      },
+      "bedroom_0110": {
+        "images": 12,
+        "raw_log_bias": -0.06550240556474567
+      },
+      "bedroom_0111": {
+        "images": 12,
+        "raw_log_bias": 0.07484065196307445
+      },
+      "bedroom_0112": {
+        "images": 12,
+        "raw_log_bias": 0.06533256879442698
+      },
+      "bedroom_0114": {
+        "images": 12,
+        "raw_log_bias": -0.022564775100363085
+      },
+      "bedroom_0115": {
+        "images": 12,
+        "raw_log_bias": 0.0544411962612025
+      },
+      "bedroom_0117": {
+        "images": 12,
+        "raw_log_bias": 0.07804206952438712
+      },
+      "bedroom_0119": {
+        "images": 12,
+        "raw_log_bias": -0.00106770914545064
+      },
+      "bedroom_0121": {
+        "images": 12,
+        "raw_log_bias": 0.0590219407653288
+      },
+      "bedroom_0122": {
+        "images": 12,
+        "raw_log_bias": -0.036330419737526785
+      },
+      "bedroom_0123": {
+        "images": 12,
+        "raw_log_bias": 0.04775871710877622
+      },
+      "bedroom_0127": {
+        "images": 12,
+        "raw_log_bias": 0.07012658823784669
+      },
+      "bedroom_0128": {
+        "images": 12,
+        "raw_log_bias": 0.012198381134827884
+      },
+      "bedroom_0131": {
+        "images": 12,
+        "raw_log_bias": 0.16054257578652725
+      },
+      "bedroom_0133": {
+        "images": 12,
+        "raw_log_bias": 0.16139105171753726
+      },
+      "bedroom_0134": {
+        "images": 12,
+        "raw_log_bias": 0.11843187430168757
+      },
+      "bedroom_0135": {
+        "images": 12,
+        "raw_log_bias": 0.026292419672481065
+      },
+      "bedroom_0137": {
+        "images": 12,
+        "raw_log_bias": 0.009676710208464986
+      },
+      "bedroom_0139": {
+        "images": 12,
+        "raw_log_bias": 0.06635554220289619
+      },
+      "bookstore_0001": {
+        "images": 12,
+        "raw_log_bias": 0.2679989687061595
+      },
+      "classroom_0001": {
+        "images": 12,
+        "raw_log_bias": 0.2362697616063636
+      },
+      "classroom_0007": {
+        "images": 12,
+        "raw_log_bias": 0.058593266839214654
+      },
+      "classroom_0008": {
+        "images": 12,
+        "raw_log_bias": 0.17551637219109648
+      },
+      "classroom_0009": {
+        "images": 12,
+        "raw_log_bias": 0.11699068900843423
+      },
+      "classroom_0014": {
+        "images": 12,
+        "raw_log_bias": 0.13698361855489252
+      },
+      "classroom_0015": {
+        "images": 12,
+        "raw_log_bias": 0.11671219295715735
+      },
+      "classroom_0017": {
+        "images": 12,
+        "raw_log_bias": 0.13779180670078064
+      },
+      "classroom_0023": {
+        "images": 12,
+        "raw_log_bias": 0.2333932131785517
+      },
+      "classroom_0024": {
+        "images": 12,
+        "raw_log_bias": 0.1745102679598108
+      },
+      "classroom_0026": {
+        "images": 12,
+        "raw_log_bias": 0.15630407901094853
+      },
+      "computer_lab_0001": {
+        "images": 12,
+        "raw_log_bias": 0.025947994302914532
+      },
+      "dining_room_0003": {
+        "images": 12,
+        "raw_log_bias": 0.12860130501282177
+      },
+      "dining_room_0005": {
+        "images": 12,
+        "raw_log_bias": 0.07204140459216152
+      },
+      "dining_room_0006": {
+        "images": 12,
+        "raw_log_bias": -0.046767477823719684
+      },
+      "dining_room_0009": {
+        "images": 12,
+        "raw_log_bias": 0.09956462285964818
+      },
+      "dining_room_0011": {
+        "images": 12,
+        "raw_log_bias": 0.05545499301788106
+      },
+      "dining_room_0017": {
+        "images": 12,
+        "raw_log_bias": 0.2071782620403689
+      },
+      "dining_room_0018": {
+        "images": 12,
+        "raw_log_bias": 0.21053604162775874
+      },
+      "dining_room_0020": {
+        "images": 12,
+        "raw_log_bias": 0.05004193285122699
+      },
+      "dining_room_0021": {
+        "images": 12,
+        "raw_log_bias": 0.1611684804845535
+      },
+      "dining_room_0022": {
+        "images": 12,
+        "raw_log_bias": 0.006894878433080194
+      },
+      "dining_room_0025": {
+        "images": 12,
+        "raw_log_bias": 0.02932445241060531
+      },
+      "dining_room_0026": {
+        "images": 12,
+        "raw_log_bias": 0.07969900253147515
+      },
+      "dining_room_0030": {
+        "images": 12,
+        "raw_log_bias": 0.09721693741503022
+      },
+      "dining_room_0032": {
+        "images": 12,
+        "raw_log_bias": 0.03255757561269433
+      },
+      "dining_room_0035": {
+        "images": 12,
+        "raw_log_bias": 0.0863353126374344
+      },
+      "dining_room_0036": {
+        "images": 12,
+        "raw_log_bias": 0.04089652428665927
+      },
+      "dining_room_0038": {
+        "images": 12,
+        "raw_log_bias": 0.003884450891148146
+      },
+      "foyer_0001": {
+        "images": 12,
+        "raw_log_bias": 0.050263056232335825
+      },
+      "home_office_0001": {
+        "images": 12,
+        "raw_log_bias": 0.041071671518548195
+      },
+      "home_office_0002": {
+        "images": 12,
+        "raw_log_bias": 0.12041320663806036
+      },
+      "home_office_0003": {
+        "images": 12,
+        "raw_log_bias": 0.06400291376322793
+      },
+      "home_office_0009": {
+        "images": 12,
+        "raw_log_bias": 0.042864917139372766
+      },
+      "home_office_0010": {
+        "images": 12,
+        "raw_log_bias": 0.09250576468576972
+      },
+      "home_office_0012": {
+        "images": 12,
+        "raw_log_bias": 0.13923369546875825
+      },
+      "home_office_0014": {
+        "images": 12,
+        "raw_log_bias": 0.04923883517275989
+      },
+      "kitchen_0002": {
+        "images": 12,
+        "raw_log_bias": 0.13395968143435052
+      },
+      "kitchen_0004": {
+        "images": 12,
+        "raw_log_bias": 0.15995696201673537
+      },
+      "kitchen_0005": {
+        "images": 12,
+        "raw_log_bias": 0.1930266501125216
+      },
+      "kitchen_0007": {
+        "images": 12,
+        "raw_log_bias": 0.1075805367174864
+      },
+      "kitchen_0009": {
+        "images": 12,
+        "raw_log_bias": 0.2547679859937124
+      },
+      "kitchen_0015": {
+        "images": 12,
+        "raw_log_bias": 0.1728493395856013
+      },
+      "kitchen_0021": {
+        "images": 12,
+        "raw_log_bias": 0.03276069218086556
+      },
+      "kitchen_0022": {
+        "images": 12,
+        "raw_log_bias": 0.030050463724363378
+      },
+      "kitchen_0023": {
+        "images": 12,
+        "raw_log_bias": 0.00817068737933281
+      },
+      "kitchen_0024": {
+        "images": 12,
+        "raw_log_bias": 0.025017831209986578
+      },
+      "kitchen_0025": {
+        "images": 12,
+        "raw_log_bias": 0.04688229673357697
+      },
+      "kitchen_0026": {
+        "images": 12,
+        "raw_log_bias": 0.07465215252892582
+      },
+      "kitchen_0027": {
+        "images": 12,
+        "raw_log_bias": 0.02389975442049119
+      },
+      "kitchen_0030": {
+        "images": 12,
+        "raw_log_bias": 0.08735105495885252
+      },
+      "kitchen_0032": {
+        "images": 12,
+        "raw_log_bias": 0.1048945722316809
+      },
+      "kitchen_0034": {
+        "images": 12,
+        "raw_log_bias": 0.0700249079958054
+      },
+      "kitchen_0038": {
+        "images": 12,
+        "raw_log_bias": 0.2732389335947057
+      },
+      "kitchen_0039": {
+        "images": 12,
+        "raw_log_bias": 0.10091573094475444
+      },
+      "kitchen_0040": {
+        "images": 12,
+        "raw_log_bias": 0.1322598248053624
+      },
+      "kitchen_0042": {
+        "images": 12,
+        "raw_log_bias": -0.02893729873612584
+      },
+      "kitchen_0044": {
+        "images": 12,
+        "raw_log_bias": 0.015673732316532046
+      },
+      "kitchen_0046": {
+        "images": 12,
+        "raw_log_bias": 0.09453685948584449
+      },
+      "kitchen_0054": {
+        "images": 12,
+        "raw_log_bias": 0.12128180713707941
+      },
+      "kitchen_0055": {
+        "images": 12,
+        "raw_log_bias": 0.13512763558493382
+      },
+      "kitchen_0056": {
+        "images": 12,
+        "raw_log_bias": 0.12165466446920276
+      },
+      "kitchen_0057": {
+        "images": 12,
+        "raw_log_bias": 0.007093010592680297
+      },
+      "kitchen_0058": {
+        "images": 12,
+        "raw_log_bias": 0.03527592101899899
+      },
+      "living_room_0002": {
+        "images": 12,
+        "raw_log_bias": 0.15841141619229013
+      },
+      "living_room_0003": {
+        "images": 12,
+        "raw_log_bias": 0.10382738562262699
+      },
+      "living_room_0008": {
+        "images": 12,
+        "raw_log_bias": 0.14077983557783372
+      },
+      "living_room_0009": {
+        "images": 12,
+        "raw_log_bias": 0.2314282667970843
+      },
+      "living_room_0013": {
+        "images": 12,
+        "raw_log_bias": 0.16451228630638062
+      },
+      "living_room_0014": {
+        "images": 12,
+        "raw_log_bias": 0.13885485820043117
+      },
+      "living_room_0021": {
+        "images": 12,
+        "raw_log_bias": 0.16905250962873872
+      },
+      "living_room_0025": {
+        "images": 12,
+        "raw_log_bias": 0.059962548046542385
+      },
+      "living_room_0026": {
+        "images": 12,
+        "raw_log_bias": 0.0043592939672632775
+      },
+      "living_room_0027": {
+        "images": 12,
+        "raw_log_bias": -0.03584636789286689
+      },
+      "living_room_0028": {
+        "images": 12,
+        "raw_log_bias": -0.05310517414197199
+      },
+      "living_room_0030": {
+        "images": 12,
+        "raw_log_bias": 0.04304333890169559
+      },
+      "living_room_0031": {
+        "images": 12,
+        "raw_log_bias": 0.012144856065234778
+      },
+      "living_room_0034": {
+        "images": 12,
+        "raw_log_bias": 0.017195580532694436
+      },
+      "living_room_0036": {
+        "images": 12,
+        "raw_log_bias": 0.120138632070649
+      },
+      "living_room_0041": {
+        "images": 12,
+        "raw_log_bias": 0.008021843950393912
+      },
+      "living_room_0043": {
+        "images": 12,
+        "raw_log_bias": 0.19018272779969345
+      },
+      "living_room_0044": {
+        "images": 12,
+        "raw_log_bias": 0.085036294669688
+      },
+      "living_room_0045": {
+        "images": 12,
+        "raw_log_bias": 0.06166204745200505
+      },
+      "living_room_0048": {
+        "images": 12,
+        "raw_log_bias": 0.20326693974563836
+      },
+      "living_room_0049": {
+        "images": 12,
+        "raw_log_bias": 0.15689912121939517
+      },
+      "living_room_0051": {
+        "images": 12,
+        "raw_log_bias": 0.023077200945286175
+      },
+      "living_room_0052": {
+        "images": 12,
+        "raw_log_bias": 0.10745954244248057
+      },
+      "living_room_0053": {
+        "images": 12,
+        "raw_log_bias": 0.15637147298146628
+      },
+      "living_room_0054": {
+        "images": 12,
+        "raw_log_bias": 0.09592818695749743
+      },
+      "living_room_0056": {
+        "images": 12,
+        "raw_log_bias": -0.022315268744404242
+      },
+      "living_room_0057": {
+        "images": 12,
+        "raw_log_bias": 0.009707850317392313
+      },
+      "living_room_0059": {
+        "images": 12,
+        "raw_log_bias": 0.15478731817186567
+      },
+      "living_room_0060": {
+        "images": 12,
+        "raw_log_bias": 0.06090168708388504
+      },
+      "living_room_0061": {
+        "images": 12,
+        "raw_log_bias": 0.012552784219823367
+      },
+      "living_room_0064": {
+        "images": 12,
+        "raw_log_bias": 0.0626079577177322
+      },
+      "living_room_0066": {
+        "images": 12,
+        "raw_log_bias": 0.014578401622085305
+      },
+      "living_room_0072": {
+        "images": 12,
+        "raw_log_bias": 0.0899074688544827
+      },
+      "living_room_0075": {
+        "images": 12,
+        "raw_log_bias": 0.08365266723165699
+      },
+      "living_room_0076": {
+        "images": 12,
+        "raw_log_bias": 0.10297722269788158
+      },
+      "living_room_0079": {
+        "images": 12,
+        "raw_log_bias": 0.04583662946592828
+      },
+      "living_room_0080": {
+        "images": 12,
+        "raw_log_bias": 0.020292042342938448
+      },
+      "living_room_0081": {
+        "images": 12,
+        "raw_log_bias": 0.12849912748878906
+      },
+      "living_room_0084": {
+        "images": 12,
+        "raw_log_bias": 0.10274879532226633
+      },
+      "living_room_0087": {
+        "images": 12,
+        "raw_log_bias": 0.038346891570537646
+      },
+      "office_0005": {
+        "images": 12,
+        "raw_log_bias": 0.179274266949265
+      },
+      "office_0007": {
+        "images": 12,
+        "raw_log_bias": 0.24892698174730252
+      },
+      "office_0008": {
+        "images": 12,
+        "raw_log_bias": 0.2083516946428492
+      },
+      "office_0010": {
+        "images": 12,
+        "raw_log_bias": 0.12896400937601024
+      },
+      "office_0013": {
+        "images": 12,
+        "raw_log_bias": 0.15636828451614795
+      },
+      "office_0014": {
+        "images": 12,
+        "raw_log_bias": 0.19828124996157423
+      },
+      "office_0015": {
+        "images": 12,
+        "raw_log_bias": 0.13879206796850882
+      },
+      "office_0016": {
+        "images": 12,
+        "raw_log_bias": 0.24573229031107205
+      },
+      "office_0017": {
+        "images": 12,
+        "raw_log_bias": 0.1417970969230319
+      },
+      "office_0020": {
+        "images": 12,
+        "raw_log_bias": 0.07518275167775648
+      },
+      "office_0022": {
+        "images": 12,
+        "raw_log_bias": 0.10150193334243096
+      },
+      "office_0027": {
+        "images": 12,
+        "raw_log_bias": 0.10281652162902676
+      },
+      "office_kitchen_0002": {
+        "images": 12,
+        "raw_log_bias": 0.06114902794275121
+      },
+      "playroom_0005": {
+        "images": 12,
+        "raw_log_bias": 0.09097556986130584
+      },
+      "playroom_0007": {
+        "images": 12,
+        "raw_log_bias": 0.07147982747662081
+      },
+      "playroom_0008": {
+        "images": 12,
+        "raw_log_bias": 0.07100361878277744
+      },
+      "reception_room_0003": {
+        "images": 12,
+        "raw_log_bias": 0.006671391410207471
+      },
+      "study_0001": {
+        "images": 12,
+        "raw_log_bias": 0.14139341976600278
+      },
+      "study_0002": {
+        "images": 12,
+        "raw_log_bias": 0.11213272751826668
+      },
+      "study_0007": {
+        "images": 12,
+        "raw_log_bias": 0.05803355830909184
+      },
+      "study_room_0001": {
+        "images": 12,
+        "raw_log_bias": 0.3289989064775441
+      },
+      "study_room_0006": {
+        "images": 12,
+        "raw_log_bias": 0.30687204346029223
+      }
+    }
+  },
+  "tum": {
+    "selected": 396,
+    "scored": 395,
+    "groups": 33,
+    "groups_raw_above_gt": 20,
+    "groups_raw_below_gt": 13,
+    "group_log_percentiles_10_50_90": [
+      -0.3880522465712012,
+      0.015724967747775973,
+      0.15333668196152161
+    ],
+    "log_bias_scale": 0.9346841286531129,
+    "sample_image_equal": {
+      "raw_log_bias": -0.016893827687295988,
+      "raw_log_ci": [
+        -0.11763380501826509,
+        0.08299720540926753
+      ],
+      "raw_bias_percent": -1.6751927184903137,
+      "raw_ci_percent": [
+        -11.097845175683204,
+        8.653877211281225
+      ],
+      "calibrated_bias_percent": -8.097363181096869,
+      "calibrated_ci_percent": [
+        -16.90456688264932,
+        1.5570545460087122
+      ]
+    },
+    "group_equal": {
+      "raw_log_bias": -0.016345698364319594,
+      "raw_log_ci": [
+        -0.1173066303279913,
+        0.08350471442582129
+      ],
+      "raw_bias_percent": -1.6212832351087412,
+      "raw_ci_percent": [
+        -11.068753882005888,
+        8.709034028756697
+      ],
+      "calibrated_bias_percent": -8.046974842596223,
+      "calibrated_ci_percent": [
+        -16.877375712167144,
+        1.6086087478900537
+      ]
+    },
+    "group_equal_without_pioneer": {
+      "raw_log_bias": -0.0476311907717072,
+      "raw_log_ci": [
+        -0.13648713113738525,
+        0.028844600205024808
+      ],
+      "raw_bias_percent": -4.651462355530709,
+      "raw_ci_percent": [
+        -12.758245279105939,
+        2.926463453339995
+      ],
+      "calibrated_bias_percent": -10.879235173430686,
+      "calibrated_ci_percent": [
+        -18.456516506532537,
+        -3.796268191768437
+      ]
+    },
+    "groups_detail": {
+      "rgbd_dataset_freiburg1_360_validation": {
+        "images": 12,
+        "raw_log_bias": 0.028226980089654487
+      },
+      "rgbd_dataset_freiburg1_desk2_validation": {
+        "images": 12,
+        "raw_log_bias": -0.004712537355391164
+      },
+      "rgbd_dataset_freiburg1_desk_validation": {
+        "images": 12,
+        "raw_log_bias": -0.05985363300408191
+      },
+      "rgbd_dataset_freiburg1_plant_validation": {
+        "images": 12,
+        "raw_log_bias": 0.10628955900509217
+      },
+      "rgbd_dataset_freiburg1_room_validation": {
+        "images": 12,
+        "raw_log_bias": 0.004202422283807666
+      },
+      "rgbd_dataset_freiburg1_rpy_validation": {
+        "images": 12,
+        "raw_log_bias": -0.0010222462907382008
+      },
+      "rgbd_dataset_freiburg1_xyz_validation": {
+        "images": 12,
+        "raw_log_bias": 0.004485016555061513
+      },
+      "rgbd_dataset_freiburg2_360_hemisphere_validation": {
+        "images": 12,
+        "raw_log_bias": 0.09496390494783459
+      },
+      "rgbd_dataset_freiburg2_360_kidnap_validation": {
+        "images": 11,
+        "raw_log_bias": 0.20016538421135524
+      },
+      "rgbd_dataset_freiburg2_desk_validation": {
+        "images": 12,
+        "raw_log_bias": -0.06646320326585049
+      },
+      "rgbd_dataset_freiburg2_desk_with_person_validation": {
+        "images": 12,
+        "raw_log_bias": 0.04328445255393809
+      },
+      "rgbd_dataset_freiburg2_pioneer_360_validation": {
+        "images": 12,
+        "raw_log_bias": 0.984790058672084
+      },
+      "rgbd_dataset_freiburg2_rpy_validation": {
+        "images": 12,
+        "raw_log_bias": 0.026359538368668025
+      },
+      "rgbd_dataset_freiburg2_xyz_validation": {
+        "images": 12,
+        "raw_log_bias": 0.015724967747775973
+      },
+      "rgbd_dataset_freiburg3_cabinet_validation": {
+        "images": 12,
+        "raw_log_bias": -0.06896672520070629
+      },
+      "rgbd_dataset_freiburg3_large_cabinet_validation": {
+        "images": 12,
+        "raw_log_bias": -0.272424648736633
+      },
+      "rgbd_dataset_freiburg3_long_office_household_validation": {
+        "images": 12,
+        "raw_log_bias": -0.0285590700929735
+      },
+      "rgbd_dataset_freiburg3_nostructure_notexture_far_validation": {
+        "images": 12,
+        "raw_log_bias": -0.41695914602984324
+      },
+      "rgbd_dataset_freiburg3_nostructure_notexture_near_withloop_validation": {
+        "images": 12,
+        "raw_log_bias": -0.13586854623159295
+      },
+      "rgbd_dataset_freiburg3_nostructure_texture_far_validation": {
+        "images": 12,
+        "raw_log_bias": -0.8304552247566471
+      },
+      "rgbd_dataset_freiburg3_nostructure_texture_near_withloop_validation": {
+        "images": 12,
+        "raw_log_bias": -0.5902805542463962
+      },
+      "rgbd_dataset_freiburg3_sitting_halfsphere_validation": {
+        "images": 12,
+        "raw_log_bias": 0.1352828334684742
+      },
+      "rgbd_dataset_freiburg3_sitting_rpy_validation": {
+        "images": 12,
+        "raw_log_bias": 0.15785014408478346
+      },
+      "rgbd_dataset_freiburg3_sitting_static_validation": {
+        "images": 12,
+        "raw_log_bias": 0.09548524098929571
+      },
+      "rgbd_dataset_freiburg3_sitting_xyz_validation": {
+        "images": 12,
+        "raw_log_bias": 0.10482854111668881
+      },
+      "rgbd_dataset_freiburg3_structure_notexture_far_validation": {
+        "images": 12,
+        "raw_log_bias": 0.07180181767293746
+      },
+      "rgbd_dataset_freiburg3_structure_notexture_near_validation": {
+        "images": 12,
+        "raw_log_bias": 0.3753445800890089
+      },
+      "rgbd_dataset_freiburg3_structure_texture_far_validation": {
+        "images": 12,
+        "raw_log_bias": -0.5768473571906804
+      },
+      "rgbd_dataset_freiburg3_structure_texture_near_validation": {
+        "images": 12,
+        "raw_log_bias": -0.037487673459435045
+      },
+      "rgbd_dataset_freiburg3_walking_halfsphere_validation": {
+        "images": 12,
+        "raw_log_bias": 0.03350723364899406
+      },
+      "rgbd_dataset_freiburg3_walking_rpy_validation": {
+        "images": 12,
+        "raw_log_bias": 0.022014937559686976
+      },
+      "rgbd_dataset_freiburg3_walking_static_validation": {
+        "images": 12,
+        "raw_log_bias": 0.008186237671997778
+      },
+      "rgbd_dataset_freiburg3_walking_xyz_validation": {
+        "images": 12,
+        "raw_log_bias": 0.03769866910128381
+      }
+    }
+  }
+}
