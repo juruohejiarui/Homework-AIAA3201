@@ -62,7 +62,7 @@ A monocular depth model can recover plausible scene structure while systematical
 \section{Introduction}
 Rectified stereo recovers physical scale from the focal length and baseline. With a single RGB image, scale depends on appearance and learned priors. A pretrained model can recover structure while systematically misestimating distances. Independent frame predictions can also flicker along boundaries. A smoother sequence can still have larger metric error.
 
-We fit a scalar with the same relative-error objective used for evaluation and test on unseen images. Matched-strength and permutation controls test whether frozen features help assign scales to individual images. We repeat calibration on KITTI Eigen to assess whether its gains extend beyond indoor NYU.
+Our weighted-median scale minimizes unclipped, image-averaged AbsRel on development data. We evaluate the frozen scale on unseen images using the standard depth clipping protocol. Matched-strength and permutation controls test whether frozen features help assign scales to individual images. We repeat calibration on KITTI Eigen to assess whether its gains extend beyond indoor NYU.
 
 The auxiliary video study asks whether preceding frames improve current estimates. We compare deterministic flow fusion and a learned two-frame head and report depth accuracy and motion-compensated temporal error where RGB-D labels are available. The course clip has no depth labels. We compare relative predictions on the same frames with fixed display ranges and use the resulting depth for selective background blur.
 
