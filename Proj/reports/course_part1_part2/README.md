@@ -76,6 +76,6 @@ python -m depth_project.course report
 - [RGB / DA-V2 / VDA 三面板视频](video/rgb_da2_vda.mp4)
 - [RGB / DA-V2 视频](video/rgb_da2.mp4)
 - [RGB / VDA 视频](video/rgb_vda.mp4)
-- [全部原始预测与完整成果包（Release）](https://github.com/juruohejiarui/Homework-AIAA3201/releases/tag/course-part1-part2-20261114)
+- [全部原始预测与完整成果包（Release）](https://github.com/juruohejiarui/Homework-AIAA3201/releases/tag/project3-submission-20261211)
 
 逐场景立体结果见 [per_scene.csv](stereo/per_scene.csv)，NYU 全部654张逐图结果见 [per_image.csv](nyu/per_image.csv)。

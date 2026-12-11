@@ -8,7 +8,7 @@ from pathlib import Path
 import tarfile
 
 
-CACHE_COMPONENTS = {"cache", ".cache", "latent", "tables", "__pycache__", "node_modules"}
+CACHE_COMPONENTS = {".git", "cache", ".cache", "latent", "tables", "__pycache__", "node_modules"}
 
 
 def inventory(root):
@@ -82,6 +82,7 @@ class HashedReader:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("Proj/outputs"))
+    parser.add_argument("--checkpoints", type=Path, help="Also archive the standalone checkpoint directory")
     parser.add_argument("--destination", type=Path, required=True)
     parser.add_argument("--part-mib", type=int, default=512)
     args = parser.parse_args()
@@ -92,15 +93,24 @@ def main():
     if destination == root or root in destination.parents:
         parser.error("destination must be outside outputs")
     destination.mkdir(parents=True, exist_ok=True)
-    files, excluded = inventory(root)
+    roots = {"Proj/outputs": root}
+    if args.checkpoints is not None:
+        roots["Proj/checkpoints"] = args.checkpoints.resolve()
+    files, excluded = [], []
+    for prefix, source_root in roots.items():
+        if not source_root.is_dir() or destination == source_root or source_root in destination.parents:
+            parser.error(f"Invalid archive source or destination: {source_root}")
+        members, skipped = inventory(source_root)
+        files.extend((prefix + "/" + path.relative_to(source_root).as_posix(), path)
+                     for path in members)
+        excluded.extend({**entry, "path": prefix + "/" + entry["path"]} for entry in skipped)
     parts = Parts(destination, args.part_mib * 1024**2)
     entries = []
     print(f"Packaging {len(files)} regular files; excluded {len(excluded)} entries", flush=True)
     with gzip.GzipFile(filename="", mode="wb", fileobj=parts, compresslevel=3, mtime=0) as compressed:
         with tarfile.open(fileobj=compressed, mode="w|") as archive:
-            for index, path in enumerate(files, 1):
+            for index, (name, path) in enumerate(files, 1):
                 before = path.stat()
-                name = "Proj/outputs/" + path.relative_to(root).as_posix()
                 info = archive.gettarinfo(str(path), arcname=name)
                 if not info.isfile():
                     raise ValueError(f"File changed type: {path}")
@@ -116,7 +126,7 @@ def main():
                 if index % 2000 == 0 or index == len(files):
                     print(f"Archived {index}/{len(files)} files", flush=True)
     parts.finish_part()
-    manifest = {"schema": 1, "root": "Proj/outputs", "cache_components": sorted(CACHE_COMPONENTS),
+    manifest = {"schema": 2, "roots": list(roots), "cache_components": sorted(CACHE_COMPONENTS),
                 "included_count": len(entries), "included_bytes": sum(e["bytes"] for e in entries),
                 "assets": parts.assets, "excluded": excluded, "files": entries}
     (destination / "OUTPUTS_MANIFEST.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")

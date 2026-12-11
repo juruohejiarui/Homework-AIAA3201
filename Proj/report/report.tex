@@ -77,7 +77,6 @@ DPT introduced a transformer-based architecture for dense prediction \cite{ranft
 \paragraph{Consistency across frames.}
 Prior video-depth work has used geometric optimization across views \cite{luo2020,kopf2021}. RAFT uses recurrent updates to estimate dense flow \cite{teed2020}. Video Depth Anything predicts relative depth with temporal context \cite{chen2025vda}. Our auxiliary metric experiment uses adjacent frames, Farneb{\"a}ck motion \cite{farneback2003}, and a compact fusion head. This setup supports targeted tests of historical blending and correction.
 
-
 \section{Method}
 \subsection{Stereo and frozen depth baselines}
 \autoref{fig:pipeline} shows the experimental paths. On each rectified pair, we compute disparities with OpenCV StereoBM and StereoSGBM \cite{bradski2000,hirschmuller2008}. Dividing the fixed-point output by 16 gives disparity $d$ in pixels. For valid disparities with positive denominator, the left-camera depth in meters is
@@ -321,11 +320,18 @@ Frozen-feature Multi improves on the fixed control in NYU (paired 95\% interval 
 \paragraph{Where fixed scaling helps.}
 The typical raw predicted-to-target depth ratios of images helped versus hurt by the validation-selected fixed scale are 1.111 versus 0.976 on NYU and 1.049 versus 1.005 on KITTI. Routing gains over the fixed control are larger in the deepest than the shallowest quartile of images, grouped by median valid ground-truth depth. On KITTI, the Multi reduction from raw is larger on urban commercial streets (0.0204 AbsRel) than on wooded open roads (0.0040). Scene type, measured depth, and original prediction bias covary. The comparisons are descriptive within each protocol.
 
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\columnwidth]{video/figures/frame_034.png}
+\caption{Frame 34: RGB, DA-V2 Small, and VDA Small. Each method uses a fixed whole-clip display range.}
+\label{fig:clip}
+\end{figure}
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=\textwidth]{video/figures/frame_034.png}
-\caption{Required relative-depth comparison at frame 34. From left to right: RGB, independent Depth Anything V2-Small, and offline Video Depth Anything-Small. Both recover the track and the sky ordering, with differences around narrow supports. Each method's color range is fixed over the whole clip.}
-\label{fig:clip}
+\includegraphics[width=.88\textwidth]{coaster_residuals.png}\\[-.3ex]
+\includegraphics[width=.99\textwidth]{coaster_stability_residual.pdf}
+\caption{Roller-coaster stability. Top, left to right: RGB at frame 66 and heatmaps of absolute flow-aligned inverse-depth change from frame 66 to 67 for DA-V2 and VDA. The two maps use one color scale. Gray marks rejected correspondences. The dotted line in (a) indicates the shown pair, selected at the peak of the DA-V2 pair curve. All curves show the mean residual for a pair starting at the labeled frame. Panel (a) compares the relative-depth baselines. Panels (b) and (c) compare Raw, NYU-R, and TUM-R before and during the late peaks, using separate vertical scales. The fusion panels omit the startup pair 0$\to$1; full-clip means include all 69 pairs.}
+\label{fig:video-failure}
 \end{figure*}
 \begin{table*}[!t]
 \centering
@@ -349,13 +355,21 @@ TUM & Raw & .24272 & .82335 & 70.51\% & .04502\\
 \end{table*}
 
 \subsection{Required relative-depth video}
-Both models recover the track and distant sky (\autoref{fig:clip}). VDA often shows smoother contiguous supports, while thin bars still change thickness and the car edges retain artifacts. Dark sky and tree regions can saturate at the fixed display range. \autoref{fig:video-failure} shows consecutive frames around a challenging boundary.
+The depth renders in \autoref{fig:clip} show scene structure. The heatmaps in \autoref{fig:video-failure} instead show where predictions change after motion alignment. We warp frame $t+1$ to $t$ using shared RGB flow and average the absolute difference on round-trip-valid pixels. At 66$\to$67, DA-V2 shows stronger residuals around the crossing supports and the background under the right-hand track. VDA lowers the clip-average pair residual from 0.01708 to 0.01392 (18.5\%). We normalize each baseline's inverse depth by its own fixed clip-wide P5--P95 range.
 
 \subsection{Metric video: accuracy versus stability}
 
 On TUM, the weighted-median scale $s=0.889$ raises AbsRel from 0.24272 to 0.24560 and helps 11 of 33 recordings. It shifts the passing $\delta_1$ interval for the raw depth ratio from $(0.8,1.25)$ to $(0.8/s,1.25/s)$, pushing some already accurate pixels outside the threshold. The Mean gate improves over this anchor, but its advantage over Raw is uncertain and $\delta_1$ falls by 6.09 points. Two audited frames with nearly identical gate descriptors received scales near 0.898, though their ground-truth-optimal scales were 1.049 and 0.376. This illustrates both limited input information and the gate's restricted adjustment range.
 
 The selected heads improve AbsRel over their matched parents (\autoref{tab:video}), with paired 95\% intervals of $[-0.01182,-0.00558]$ on NYU and $[-0.06290,-0.02349]$ on TUM. Still, 35.4\% and 26.5\% of frames degrade relative to the corresponding parent. The fixed half-history rule gives the lowest temporal error in the table but slightly increases NYU AbsRel. With Raw plus the residual head, 101 of 215 NYU rooms improve AbsRel and worsen temporal error. Averaging can damp variation and can also import stale or misaligned depth.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.86\textwidth]{failures/stereo_zoom.png}\\[-.3ex]
+\includegraphics[width=.86\textwidth]{failures/nyu_zoom.png}
+\caption{Difficult labeled cases. Top: Middlebury PianoL and a close view of SGBM failures near weak or repetitive texture and small structures. Red marks invalid predictions. Bottom: NYU image \#469, showing the RGB doorway, filled ground truth, raw metric depth, and AbsRel. A scalar cannot recover missing depth structure behind the doorway.}
+\label{fig:failures}
+\end{figure*}
 
 \begin{table}[!htb]
 \centering
@@ -378,46 +392,34 @@ Full & .11177 & .03518 & .37741 & .03312\\
 We zero the correction or the blend weight of an already fitted head (\autoref{tab:outputs}). Blending alone reduces temporal error and makes a smaller improvement to metric accuracy. Correction alone makes the larger improvement to AbsRel, but introduces more temporal variation. The direction of these temporal effects is consistent across all 12 development heads per dataset. The correction-only output still uses two-frame features. An equal-capacity head trained on single frames would be needed to determine how much of the accuracy gain depends on the preceding frame.
 
 \section{Failure Analysis}
-\begin{figure*}[!t]
-\centering
-\includegraphics[width=.86\textwidth]{failures/stereo_zoom.png}\\[-.3ex]
-\includegraphics[width=.86\textwidth]{failures/nyu_zoom.png}
-\caption{Difficult labeled cases. Top: Middlebury PianoL and a close view of SGBM failures near weak or repetitive texture and small structures. Red marks invalid predictions. Bottom: NYU image \#469, showing the RGB doorway, filled ground truth, raw metric depth, and AbsRel. A scalar cannot recover missing depth structure behind the doorway.}
-\label{fig:failures}
-\end{figure*}
 
-\begin{figure}[!tb]
-\centering
-\includegraphics[width=.55\columnwidth]{failures/video_zoom.png}
-\caption{A local region across frames 33--37. Columns show RGB, frame-wise relative depth, and video relative depth. Intersecting bars and moving boundaries remain challenging.}
-\label{fig:video-failure}
-\end{figure}
 
 
 \paragraph{Stereo: ambiguous correspondence.}
-PianoL has the largest SGBM valid-pixel MAE among the 15 scenes (6.81 pixels). Repeated keyboard texture admits competing matches, and the wall has little texture. The right side of the RGB crop also has narrowly spaced boundaries. \autoref{fig:failures} shows invalid spans and erroneous disparities together. The observed error would give an incomplete picture without the valid-pixel fraction.
+On PianoL, SGBM reaches 6.81 pixels MAE, the highest of the 15 scenes. Repeated keys and weak wall texture cause ambiguous matches. \autoref{fig:failures} shows both incorrect disparities and invalid regions.
 
-\paragraph{Static depth: scale and local geometry.}
-NYU \#469 has raw AbsRel of 0.675 and a median prediction-to-target ratio of about 1.45 in the valid crop. The model preserves the gross doorway layout but smooths depth variation behind it. Calibration can reduce the global overestimate while leaving the missing local structure. Transparent and reflective surfaces introduce another ambiguity. In NYU \#35 the glass region has a target median of 6.18 m and a predicted median of 4.70 m. The neighboring frame of the door has much closer agreement (5.02 versus 4.93 m). The glass-region target is consistent with observations behind the glass. A single multiplier cannot correct this discrepancy independently of the door frame.
-
-\paragraph{Video: motion, thin structures, and domain shift.}
-Thin supports change appearance at occlusions (\autoref{fig:video-failure}). On the transfer clip, NYU-R lowers the shared-scale temporal proxy from 0.04411 to 0.03545, while TUM-R raises it to 0.05056. TUM-U averages 88.5\% history weight on usable pixels and peaks one frame later than Raw, consistent with lag. TUM-R averages a $-9.9$\% correction, near its lower bound. When its validity mask switches, pixels can abruptly revert to Raw. These unlabeled observations cannot establish metric accuracy.
-
-\section{Depth-Aware Application}
-\begin{figure}[!tb]
+\begin{figure}[!htb]
 \centering
 \includegraphics[width=\columnwidth]{application.jpg}
 \caption{Depth-aware background blur on supplied frame 34. Left: original RGB. Center: Video Depth Anything-Small relative inverse depth. Right: stronger blur for distant regions with detail preserved on nearer parts of the track.}
 \label{fig:application}
 \end{figure}
 
+\paragraph{Static depth: scale and local geometry.}
+NYU \#469 has raw AbsRel 0.675 and a median predicted-to-target ratio of 1.45. Scaling can reduce the global overestimate but leaves the blurred structure behind the doorway. In NYU \#35 the glass region has target 6.18 m and prediction 4.70 m, compared with 5.02 and 4.93 m at the door frame. One scalar cannot correct both regions independently.
+
+\paragraph{Video: motion, thin structures, and domain shift.}
+For fusion we convert metric depth to inverse depth and use the same Raw P5--P95 range for every curve in \autoref{fig:video-failure}(b--c). Distinct vertical ranges make early differences visible while preserving the late peaks. NYU-R reduces the average pair residual from 0.04411 to 0.03545, while TUM-R increases it to 0.05056. TUM-R averages a $-9.9$\% correction, so a mask change can cause an abrupt reversion to Raw. Real motion and flow error also contribute to these unlabeled proxies. The normalization differs across model families, limiting comparisons to each panel.
+
+\section{Depth-Aware Application}
+
 On frame 34, we map VDA inverse depth to background weight using a smooth ramp (\autoref{fig:application}). The weight is one at or below 0.75 and zero at or above 2.6, in relative-depth units. A seven-pixel Gaussian blurs background-weighted RGB at $640\times360$. Dividing by blurred weights before compositing reduces foreground color bleed. Near track detail is retained, while distant supports and clouds soften. Misclassified foreground bars may also blur. The effect uses saved predictions.
 
 \section{Reproducibility}
-The public repository contains configurations in \texttt{Proj/configs/explore\_b}, the \href{https://github.com/juruohejiarui/Homework-AIAA3201/tree/main/Proj/reports/course_part1_part2}{baseline archive} and its \href{https://github.com/juruohejiarui/Homework-AIAA3201/releases/tag/course-part1-part2-20261114}{prediction release}, and the \href{https://github.com/juruohejiarui/Homework-AIAA3201/blob/main/Proj/reports/part3_b/retrospective_20261129/06_full_static_matrix.md}{full NYU and KITTI matrix}. The application figure is reproducible from the saved VDA output and the compositing script.
+The public repository contains configurations in \texttt{Proj/configs/explore\_b}, the \href{https://github.com/juruohejiarui/Homework-AIAA3201/tree/main/Proj/reports/course_part1_part2}{baseline archive} and its \href{https://github.com/juruohejiarui/Homework-AIAA3201/releases/tag/project3-submission-20261211}{prediction release}, and the \href{https://github.com/juruohejiarui/Homework-AIAA3201/blob/main/Proj/reports/part3_b/retrospective_20261129/06_full_static_matrix.md}{full NYU and KITTI matrix}. The application figure is reproducible from the saved VDA output and the compositing script.
 
 \section{Conclusion}
-A training-fitted scalar reduces metric error on both indoor NYU and outdoor KITTI Eigen. Image-level frozen features yield the clearest gains on NYU, while spatial scaling gives the lowest KITTI AbsRel among the displayed methods. The weaker transfer to TUM points to differences in the direction and magnitude of raw scale error across recordings. For RGB-D video, two-frame fusion improves metric accuracy relative to matched parents, while fixed-weight flow fusion better suppresses temporal error. Output interventions trace these effects to the correction and historical blend, respectively. An equal-capacity single-frame control, additional fusion seeds, and a dedicated correspondence-mask intervention would clarify which remaining gains depend on temporal information.
+Global scaling improves metric depth on NYU and KITTI. Image-level routing has the clearest benefit on NYU, while spatial scaling achieves the lowest displayed KITTI AbsRel. Two-frame fusion improves metric accuracy, and fixed-weight flow fusion better suppresses temporal changes. A single-frame head of equal capacity, additional seeds, and a mask ablation would help isolate the contribution of temporal information.
 
 \clearpage
 {\small

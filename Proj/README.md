@@ -1,8 +1,33 @@
-# 单目米制深度与视频一致性
+# Project 3: Monocular Metric Depth Estimation and Video Consistency
 
-- [Part 1 / Part 2 正式结果与复现命令](reports/course_part1_part2/README.md)
-- [Part 1 / Part 2 难例与连续帧分析](reports/course_part1_part2/analysis.md)
-- [Part 3 单图校准](reports/part3_b/single_image.md)
-- [Part 3 两帧校准与融合](reports/part3_b/two_frame.md)
+[Final report (PDF)](report/report.pdf) · [LaTeX source](report/report.tex) · [Complete results and checkpoints](https://github.com/juruohejiarui/Homework-AIAA3201/releases/tag/project3-submission-20261211)
 
-方向 B 的实验代码在 `src/explore_b/`，协议配置在 `configs/explore_b/`，测试在 `tests/explore_b/`。方向 A 的代码、配置与实验记录见[方向 A 归档](.archive/exploration_a_20261118/README.md)。过程文档见[历史归档](.archive/project_history_20261118/README.md)。
+## Demos
+
+Both demos show the same 70 available frames of the supplied roller-coaster video at 24 fps.
+
+1. [Relative depth baselines: RGB / Depth Anything V2 Small / Video Depth Anything Small](reports/course_part1_part2/video/rgb_da2_vda.mp4). Each model uses a fixed display range over the entire clip.
+2. [Residual two-frame fusion: RGB / NYU-R / TUM-R](reports/part3_b/video_results_20261207/media/rgb_nyu_r_tum_r.mp4). The two heads are trained separately on NYU H5 and TUM RGB-D and use a shared display range in this demo.
+
+The [depth-aware background blur](report/figures/depth_of_field.png) is the application output. The [video evaluation notes](reports/part3_b/video_results_20261207/temporal_analysis.md) document the stability metrics and full fusion comparison.
+
+## Download the complete results
+
+The [consolidated GitHub Release](https://github.com/juruohejiarui/Homework-AIAA3201/releases/tag/project3-submission-20261211) contains final and intermediate results, predictions, per-sample scores, training and evaluation logs, learned checkpoints, and frozen front-end weights. Reusable computation caches and external dataset links are excluded. The manifest records the contents and exclusions.
+
+Download every archive part, the manifest, and the checksum file to one directory. Verify and extract there:
+
+~~~sh
+sha256sum -c SHA256SUMS
+cat outputs-no-cache.tar.gz.part-* | tar -xz -C /path/to/repository
+~~~
+
+This restores files under Proj/outputs and Proj/checkpoints. Obtain source datasets separately using the links in the [data protocols](reports/part3_b/retrospective_20261129/01_protocols_and_splits.md).
+
+## Reproduce the experiments
+
+- [Parts 1 and 2: data, dependencies, checkpoints, commands, and results](reports/course_part1_part2/README.md)
+- [Part 3: static calibration, video fusion, and full evaluation](reports/part3_b/README.md)
+- [Part 3: training and evaluation commands](reports/part3_b/video_training.md) and [frozen results and reproduction](reports/part3_b/video_results_20261207/reproduce.md)
+
+The Direction B implementation, configurations, and tests live in src/explore_b, configs/explore_b, and tests/explore_b. Earlier experiments are documented in the [project archive](.archive/project_history_20261118/README.md).
