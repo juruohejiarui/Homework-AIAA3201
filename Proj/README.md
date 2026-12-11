@@ -26,6 +26,8 @@ This restores files under Proj/outputs and Proj/checkpoints. Obtain source datas
 
 ## Reproduce the experiments
 
+Initialize the pinned model repositories with `git submodule update --init --recursive`. The reported runs used Python 3.13, CUDA-enabled PyTorch, OpenCV, and FFmpeg. See [the recorded Python environment](requirements.txt) for package versions. Install a PyTorch build for your CUDA runtime and use a compatible FlashAttention build if needed; the recorded wheel path refers to the original machine. Restore the model weights to `Proj/checkpoints` before running GPU inference.
+
 - [Parts 1 and 2: data, dependencies, checkpoints, commands, and results](reports/course_part1_part2/README.md)
 - [Part 3: static calibration, video fusion, and full evaluation](reports/part3_b/README.md)
 - [Part 3: training and evaluation commands](reports/part3_b/video_training.md) and [frozen results and reproduction](reports/part3_b/video_results_20261207/reproduce.md)
