@@ -15,14 +15,14 @@ The [depth-aware background blur](report/figures/depth_of_field.png) is the appl
 
 The [consolidated GitHub Release](https://github.com/juruohejiarui/Homework-AIAA3201/releases/tag/project3-submission-20261211) contains final and intermediate results, predictions, per-sample scores, training and evaluation logs, learned checkpoints, and frozen front-end weights. Reusable computation caches and external dataset links are excluded. The manifest records the contents and exclusions.
 
-Download every archive part, the manifest, and the checksum file to one directory. Verify and extract there:
+Download SHA256SUMS and all assets named in it to one directory. Verify the downloads, then extract the consolidated archive there:
 
 ~~~sh
 sha256sum -c SHA256SUMS
 cat outputs-no-cache.tar.gz.part-* | tar -xz -C /path/to/repository
 ~~~
 
-This restores files under Proj/outputs and Proj/checkpoints. Obtain source datasets separately using the links in the [data protocols](reports/part3_b/retrospective_20261129/01_protocols_and_splits.md).
+This restores files under Proj/outputs and Proj/checkpoints. The separately listed historical NYU MAT ZIPs retain the original depth predictions from the first calibration experiment. Obtain source datasets separately using the links in the [data protocols](reports/part3_b/retrospective_20261129/01_protocols_and_splits.md).
 
 ## Reproduce the experiments
 
